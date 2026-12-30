@@ -41,4 +41,24 @@ vm.runInNewContext(fs.readFileSync('src/bootstrap.js','utf8')+';boot(keys)',{
   discoverLanguages, start:(k,packs)=>{found=createCatalog(k,packs)}
 });
 assert.deepEqual([...found.languages.keys()],['en','xx']);
+// Repeat startup against a real temporary external directory without rebuilding.
+const base = path.resolve('.work');
+fs.mkdirSync(base,{recursive:true});
+const root = fs.mkdtempSync(path.join(base,'packs-'));
+const dir = path.join(root,'languages');
+const boot = () => vm.runInNewContext(fs.readFileSync('src/bootstrap.js','utf8')+';boot(keys)',{
+  keys, require, process:{execPath:path.join(root,'nw.exe')}, discoverLanguages,
+  start:(k,packs)=>{found=createCatalog(k,packs)}
+});
+try {
+  fs.mkdirSync(dir);
+  boot();
+  assert.deepEqual([...found.languages.keys()],['en']);
+  fs.writeFileSync(path.join(dir,'xx.json'),JSON.stringify(sample));
+  fs.writeFileSync(path.join(dir,'zz.json'),Buffer.from([0xff]));
+  boot();
+  assert.deepEqual([...found.languages.keys()],['en','xx']);
+} finally {
+  if(path.dirname(fs.realpathSync(root))===fs.realpathSync(base)) fs.rmSync(root,{recursive:true});
+}
 console.log('Catalog PASS', catalog.languages.size, 'languages including English');
