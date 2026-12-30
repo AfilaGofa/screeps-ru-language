@@ -3,6 +3,7 @@
 . "$PSScriptRoot/discovery.ps1"
 . "$PSScriptRoot/compatibility.ps1"
 . "$PSScriptRoot/package.ps1"
+. "$PSScriptRoot/client.ps1"
 
 function Show-ScreepsStatus($Folder) {
     try {
@@ -18,8 +19,10 @@ Write-Host 'Установленная игра доступна только д
 try { $folder = Find-Screeps } catch { $folder = $null }
 Show-ScreepsStatus $folder
 while ($true) {
-    Write-Host '[1] Установить в новый тестовый пакет (без изменения игры)'
-    Write-Host '[2] Проверить совместимость   [3] Указать папку игры   [0] Выход'
+    Write-Host '[1] Установить в изолированную копию пакета Screeps'
+    Write-Host '[2] Проверить совместимость'
+    Write-Host '[3] Указать папку игры'
+    Write-Host '[0] Выход'
     $choice = Read-Host 'Выберите действие'
     if ($null -eq $choice) { break }
     $choice = $choice.Trim()
@@ -27,9 +30,9 @@ while ($true) {
     switch ($choice) {
         '1' {
             try {
-                $result = Invoke-PackageTrial
-                Write-Host "Тестовая установка проверена в .test-output/$(Split-Path $result -Leaf)"
-                Write-Host 'Это собственный тестовый архив. Установка в Steam не выполнялась.'
+                $result = New-ClientCopy $folder
+                Write-Host "Пакет проверен в .work/$(Split-Path $result -Leaf)"
+                Write-Host 'Изменена только локальная копия. Steam запускает исходный клиент.'
             } catch { Write-Host "Испытание остановлено. $($_.Exception.Message)" }
         }
         '2' { Show-ScreepsStatus $folder }
