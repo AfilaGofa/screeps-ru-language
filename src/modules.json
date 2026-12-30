@@ -1,0 +1,7 @@
+[
+  "core/catalog.js",
+  "localization/adapter.js",
+  "ui/menu.js",
+  "core/start.js",
+  "bootstrap.js"
+]

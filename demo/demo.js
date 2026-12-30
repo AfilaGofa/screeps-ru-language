@@ -10,7 +10,7 @@ function rebuild() {
 rebuild();
 document.querySelector('#redraw').onclick = rebuild;
 document.querySelector('#remove').onclick = () => {
-  window.screepsRu?.stop?.();
+  window[Symbol.for('screeps-ru-language')]?.stop();
   document.querySelector('#remove').disabled = true;
 };
 document.querySelector('.exit').onclick = () => {

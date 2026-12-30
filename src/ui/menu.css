@@ -1,4 +1,6 @@
-.ru-selector button { color:#ced5e0; background:#242730; border:0; text-align:left; font:inherit; padding:11px 16px; width:100%; cursor:pointer }
-.ru-selector button:hover,.ru-selector button[aria-pressed=true] { color:#a0ed72; background:#303840 }
-.ru-selector [lang] { padding-left:32px }
-.ru-selector [aria-pressed=true]::after { content:' ✓' }
+.ru-selector button {display:block;width:100%;font:inherit;color:inherit;background:transparent;border:0;text-align:left;cursor:pointer;padding:10px 16px;overflow-wrap:anywhere}
+.ru-selector button:hover {background:rgba(255,255,255,.07)}
+.ru-selector [lang] {padding-left:28px}
+.ru-selector [aria-pressed=true]::after {content:' ✓'}
+.ru-selector > div {max-height:35vh;overflow:auto}
+.ru-selector > div[hidden] {display:none}

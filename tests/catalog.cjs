@@ -26,4 +26,19 @@ const other = createCatalog(keys,[['xx.json',()=>'\uFEFF'+JSON.stringify(sample)
 assert.equal(other.text('xx','menu.world','World'),'<b>Test</b>');
 assert.equal(other.text('xx','menu.messages','Messages'),'Messages');
 assert.equal(other.text('en','menu.world','World'),'World');
+const modules = require('../src/modules.json').map(f=>fs.readFileSync('src/'+f,'utf8')).join('\n');
+const used = new Set([...modules.matchAll(/'(menu\.\w+|simulation\.\w+)'/g)].map(m=>m[1]));
+assert.deepEqual([...used].sort(),Object.keys(keys).sort());
+const fake = {
+  readdirSync:()=>['xx.json','de.json','fr.json','bad.js'].map(name=>({name,isFile:()=>true})),
+  statSync:()=>({size:100}),
+  readFileSync:file=>file.endsWith('xx.json') ? Buffer.from(JSON.stringify(sample)) :
+    file.endsWith('de.json') ? Buffer.from([255]) : Buffer.from('{')
+};
+let found;
+vm.runInNewContext(fs.readFileSync('src/bootstrap.js','utf8')+';boot(keys)',{
+  keys, require:id=>id==='fs'?fake:path, process:{execPath:'nw.exe'},
+  discoverLanguages, start:(k,packs)=>{found=createCatalog(k,packs)}
+});
+assert.deepEqual([...found.languages.keys()],['en','xx']);
 console.log('Catalog PASS', catalog.languages.size, 'languages including English');

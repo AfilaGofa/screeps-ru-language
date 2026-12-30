@@ -1,27 +1,38 @@
-screepsRu.createMenu = change => {
+function createMenu(catalog, change) {
   const box = document.createElement('div');
   box.className = 'ru-selector';
-  box.innerHTML = '<button class="menu__item" aria-expanded="false">Language</button>' +
-    '<div hidden><button lang="en">English</button><button lang="ru">Русский</button></div>';
-  const [toggle, choices] = box.children;
+  const choices = document.createElement('div');
+  function button(parent, caption, click) {
+    const b = document.createElement('button');
+    b.className = 'menu__item';
+    b.type = 'button';
+    b.textContent = caption;
+    b.onclick = click;
+    parent.append(b);
+    return b;
+  }
   function open(value) {
-    toggle.setAttribute('aria-expanded', String(value));
+    toggle.setAttribute('aria-expanded',String(value));
     choices.hidden = !value;
   }
-  toggle.onclick = () => open(choices.hidden);
-  box.onkeydown = e => {
-    if (e.key === 'Escape') { open(false); toggle.focus(); }
+  const toggle = button(box,'Language',() => open(choices.hidden));
+  box.append(choices);
+  open(false);
+  box.onkeydown = event => {
+    if (event.key === 'Escape') { open(false); toggle.focus(); }
   };
-  for (const button of choices.children) button.onclick = () => {
-    change(button.lang);
-    open(false);
-    toggle.focus();
-  };
+  for (const [code, pack] of catalog.languages) {
+    button(choices,pack.name,() => {
+      change(code);
+      open(false);
+      toggle.focus();
+    }).lang = code;
+  }
   return {
     box,
-    render(lang) {
-      toggle.textContent = lang === 'ru' ? screepsRu.labels['menu.Language'] : 'Language';
-      for (const b of choices.children) b.setAttribute('aria-pressed', b.lang === lang);
+    render(code, caption) {
+      toggle.textContent = caption;
+      for (const b of choices.children) b.setAttribute('aria-pressed',String(b.lang === code));
     }
   };
-};
+}
