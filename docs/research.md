@@ -1,16 +1,16 @@
-# Исследование Steam-клиента
+# Клиент 464350
 
-В реестре SteamPath и InstallLocation для Steam App 464350 согласуются с libraryfolders.vdf. В D:\Steam\steamapps\appmanifest_464350.acf указан build 27660370. Каталог D:\Steam\steamapps\common\Screeps исследован только чтением. Повторять проверку после обновлений.
+Исследование чтением. SteamPath, steamapps/libraryfolders.vdf и appmanifest_464350.acf определяют каталог установки. Build 27660370, nw.dll 0.103.1, package.nw в формате ZIP, packageVersion 254. Одна версия манифеста недостаточна. В nw_index.html предусмотрено самостоятельное обновление через временный пакет .new.
 
-- nw.exe, nw.dll версии 0.103.1, ZIP package.nw с packageVersion 254. Поле main в package.json указывает на nw_index.html, переход ведёт к index.html#!/nw-menu. Загружаются build.min.js и app2/runtime, polyfills, main.
-- vendor/angular/angular.js содержит версию 1.5.11. В app2/main.js Angular Core 8.2.14. В app-menu пункт Change server обусловлен isNw, маршрут /nw-menu. Далее группа News и социальных ссылок. Ссылки содержат .menu__item, вложенную колонку и привязку item.label.
-- components/game/room/room.html использует ng:if, ng:show и динамические heading для блоков simulation, cursor, construct. History и Simulation Room различаются. Выход связан с top.sim. Итоговый DOM заголовков в запущенной игре ещё не проверен.
-- В коде встречаются LocalStorage и localStorage.setItem. Ключ стенда независим. Подписи меню и комнаты заданы по-английски. Общего каталога перевода интерфейса и документированной точки подключения расширений Steam-клиента не найдено. Наличие locales у среды исполнения не доказывает поддержку перевода игры.
+package.json → nw_index.html → index.html#!/nw-menu. В конце index.html после build.min.js идут runtime, polyfills и app2/main.js. Предложенная точка загрузки отдельного модуля — перед закрытием body после main.js. В nw_index.html используются Node fs и каталог process.execPath. Доступность Node в основном документе нужно проверить отдельно.
 
-## Каналы распространения
+| Область | Источник внутри пакета | Наблюдение |
+|---|---|---|
+| Меню | app2/main.js | Angular 8.2.14, app-menu, MenuComponent, item.label. Change server зависит от isNw, маршрут /nw-menu перед News |
+| Инвентарь | components/top/top.html и app2/5.js | Несколько представлений. Не считать обычным пунктом нового меню |
+| Симуляция | components/game/room/room.html и build.min.js | AngularJS 1.5.11, appAsideBlock, шаблон room-aside-block-template, AsideBlock.heading рядом с иконкой. History отличается от Simulation Room. Выход ведёт к top.sim |
+| Строительство | components/game/room/room.html | Заголовок и tooltip требуют разных ключей |
+| Объекты | components/game/room/properties/storage.html | Подписи отделены от данных владельца |
+| Сообщения | components/profile/messages/respondent/respondent.html | Данные сервера, исключить из перевода |
 
-[Мастерская](https://steamcommunity.com/app/464350/workshop/) обозначена Screeps Server Mods & Bots. [Анонс разработчиков](https://blog.screeps.com/2016/11/Steam-Workshop-is-available-/) описывает публикацию пакета сначала в npm, затем в Workshop. Подписками управляют через Steam и лаунчер сервера, моды загружаются на стороне частного сервера. См. [репозиторий сервера](https://github.com/screeps/screeps). Фактическая установка пакета не проводилась. Требование npm относится к описанной схеме, стенду npm не нужен для запуска.
-
-[Документация](https://docs.screeps.com/) и [сторонние инструменты](https://docs.screeps.com/third-party.html) описывают браузерные расширения, в том числе ScreepsSC и пользовательские скрипты. Подтверждённого аналога русификатора для этого Steam-билда не найдено. Прямой просмотр [организации GitHub](https://github.com/screeps/) через веб-инструмент был недоступен. Поиск не исчерпывающий.
-
-[Условия Screeps](https://docs.screeps.com/tos.html) запрещают нарушать нормальную работу игры. [Соглашение Steam](https://store.steampowered.com/subscriber_agreement/) в разделах 2 и 4 ограничивает перевод, модификацию и вмешательство в интерфейс без соответствующего разрешения или применимого исключения. Публичный каталог модов сам по себе такого разрешения для клиента не подтверждает. Запросить у разработчиков разрешённый механизм загрузки и условия распространения. Согласие владельца ПК отдельно обязательно для изменений. GitHub Releases не снимает ограничений.
+Проверенной штатной точки загрузки словарей не обнаружено. Статический анализ не подтверждает работу в игре. До отдельного согласования и проверки допустимости клиент только читается. См. [условия Screeps](https://docs.screeps.com/tos.html) и [условия Steam](https://store.steampowered.com/subscriber_agreement/).
