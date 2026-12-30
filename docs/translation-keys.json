@@ -1,0 +1,42 @@
+{
+  "menu.overview": {
+    "source": "Overview",
+    "context": "Обзор аккаунта"
+  },
+  "menu.world": {
+    "source": "World",
+    "context": "Карта мира"
+  },
+  "menu.documentation": {
+    "source": "Documentation",
+    "context": "Ссылка на документацию"
+  },
+  "menu.training": {
+    "source": "Training",
+    "context": "Раздел обучения"
+  },
+  "menu.messages": {
+    "source": "Messages",
+    "context": "Переход к переписке"
+  },
+  "menu.changeServer": {
+    "source": "Change server",
+    "context": "Действие выбора сервера"
+  },
+  "menu.news": {
+    "source": "News",
+    "context": "Ссылка на новости"
+  },
+  "menu.language": {
+    "source": "Language",
+    "context": "Раскрыть список языков интерфейса"
+  },
+  "simulation.title": {
+    "source": "Simulation Room",
+    "context": "Заголовок панели вне просмотра истории"
+  },
+  "simulation.leave": {
+    "source": "Leave simulation",
+    "context": "Действие выхода из симуляции"
+  }
+}

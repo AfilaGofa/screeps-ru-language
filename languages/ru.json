@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "code": "ru",
+    "name": "Русский"
+  },
+  "translations": {
+    "menu.overview": "Обзор",
+    "menu.world": "Мир",
+    "menu.documentation": "Документация",
+    "menu.training": "Обучение",
+    "menu.messages": "Сообщения",
+    "menu.changeServer": "Сменить сервер",
+    "menu.news": "Новости",
+    "menu.language": "Язык",
+    "simulation.title": "Комната симуляции",
+    "simulation.leave": "Выйти из симуляции"
+  }
+}

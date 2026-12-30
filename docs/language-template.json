@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "code": "xx",
+    "name": "Language name"
+  },
+  "translations": {
+    "menu.overview": "Overview",
+    "menu.world": "World",
+    "menu.documentation": "Documentation",
+    "menu.training": "Training",
+    "menu.messages": "Messages",
+    "menu.changeServer": "Change server",
+    "menu.news": "News",
+    "menu.language": "Language",
+    "simulation.title": "Simulation Room",
+    "simulation.leave": "Leave simulation"
+  }
+}
