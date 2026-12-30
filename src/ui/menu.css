@@ -1,0 +1,4 @@
+.ru-selector button { color:#ced5e0; background:#242730; border:0; text-align:left; font:inherit; padding:11px 16px; width:100%; cursor:pointer }
+.ru-selector button:hover,.ru-selector button[aria-pressed=true] { color:#a0ed72; background:#303840 }
+.ru-selector [lang] { padding-left:32px }
+.ru-selector [aria-pressed=true]::after { content:' ✓' }

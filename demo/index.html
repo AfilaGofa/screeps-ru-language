@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>Screeps RU · Demo</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../src/ui/menu.css">
+<body>
+<app-menu>
+<strong>SCREEPS <em>RU</em></strong>
+<nav></nav>
+<footer>Discord　 GitHub</footer>
+</app-menu>
+<main data-demo-room>
+<header><h2 class="simulation"><span data-heading>Simulation Room</span></h2>
+<div class="simulation"><button ng-href="top.sim" class="exit">Leave simulation</button></div></header>
+<section>
+<canvas width="500" height="500"></canvas>
+<aside></aside>
+</section>
+<article><b data-label>Console</b>　<span data-label>Memory</span><pre>creep.say("World");</pre></article>
+<footer><button id="redraw" data-label>Redraw</button> <button id="remove" data-label>Remove</button>　 DEMO</footer>
+</main>
+<script src="demo.js"></script>
+<script src="../locales/ru.js"></script>
+<script src="../src/ui/menu.js"></script>
+<script src="../src/localization/adapter.js"></script>
+<script src="../src/core/start.js"></script>
+</body></html>
