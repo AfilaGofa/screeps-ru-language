@@ -35,3 +35,15 @@ coverage/
 backups/
 Screeps/
 steamapps/
+
+/AGENTS.md
+/ARCHITECTURE.md
+/CHANGELOG.md
+/ROADMAP.md
+/demo/
+/tests/
+/tools/
+/docs/release-notes.md
+/docs/research.md
+/docs/testing.md
+/installer/README.md
