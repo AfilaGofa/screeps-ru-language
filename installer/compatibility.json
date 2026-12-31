@@ -1,5 +1,52 @@
 {
   "steamBuild": "27660370",
   "packageVersion": 254,
-  "sha256": "D22E0BD1CDFFFAD9B2F71FEFD1000D71AEE5832515F6984F006B4EDE44CF19D4"
+  "sha256": "D22E0BD1CDFFFAD9B2F71FEFD1000D71AEE5832515F6984F006B4EDE44CF19D4",
+  "index": "0165b4b9f506574c81c0895459c4e2d76ceb70ea929fd856f5d7bc12685c8abc",
+  "layouts": [
+    [
+      "357e775f2dcedaef23d9470e7e573cbfa1e6771dc3182af560b6606770336f34",
+      "e21b8f989798311c2abc736e5ba8ddf1598dd38ba1b8e2df9d1120b6872fc4aa"
+    ],
+    [
+      "cb4dc5a031c1a7dc1c50ff6a8877bd6875d11839c4544b29bc8e7b979a0a173d",
+      "32ee8d4892f2ba3692790ba1c52acc10a805f7e0d62b442e7f0486eec2f8f128"
+    ],
+    [
+      "cb4dc5a031c1a7dc1c50ff6a8877bd6875d11839c4544b29bc8e7b979a0a173d",
+      "6de57f44d29e9e922a6772f7e2793e70a50cddaa3435f0778ad908076e5793e4"
+    ]
+  ],
+  "versions": [
+    {
+      "from": "V07",
+      "js": "839fcc0540133eaa1effba3901ba1818681f51c82696fe4fe011ccd17ed6b436",
+      "css": "505bc873cfc6aa39580c410e21df2647403aa35295f5e367db992254b647cf42",
+      "ru": "9e9c0f4e2ed19c681061cc812bf83d5f6054c9c7b7a1b48f2a084942dbace382"
+    },
+    {
+      "from": "V08",
+      "js": "ae95f11c59ada811e49784f99bd5fe8fe3937539c0ece025f82935e6cbf90bd0",
+      "css": "653fa6ffdb32087f1225a89154d891e143a5d72bb35fbfb63f57e44f3df02561",
+      "ru": "49d5d933aef141ea17af54c30e3b7b8a20c7d369b2045ea9f5c871a192126ae8"
+    },
+    {
+      "from": "V09",
+      "js": "52f59c235550efb3aec12694ba04a7c1facb734f8386d4bb2deba0b7276afcd6",
+      "css": "f2b10a9b022a7114b5963f6ae0339302354f351f8052eb10c0fae4daa6aa8938",
+      "ru": "21cae398429d815e7d8cfa65d3132d92666db1f86f17cc3f95ece73d67ea23d5"
+    },
+    {
+      "from": "V10",
+      "js": "d79dd7abb333c38f114e9dd1b4fb1d5730fcf7f61b2104e95d678a174020da81",
+      "css": "f2b10a9b022a7114b5963f6ae0339302354f351f8052eb10c0fae4daa6aa8938",
+      "ru": "48edcd5def67c89e76d180f7214921dd9a882c3b31838cb26fbcdcdf06e95cc1"
+    },
+    {
+      "from": "V12",
+      "js": "d124e2b722c3424b39e696a90f16d9ae046bf25fdf63bd442645c94f3050a810",
+      "css": "23f89494560c70fdfe7781dd2d50e960ecc0fd611ba4001dadea649f945bdaf0",
+      "ru": "f87a6b7c38e3eee4aefcf2b8b0080e4848eeecb8c296e3cde24708e80c26697c"
+    }
+  ]
 }
