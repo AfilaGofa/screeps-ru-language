@@ -4082,5 +4082,2401 @@
   "tip.construct": {
     "source": "Construct",
     "context": "Кнопка выбора строительства"
+  },
+  "start.text_1eb3443": {
+    "source": "Требования к комнате:",
+    "context": "Выбор стартовой комнаты",
+    "match": "48-1eb3443"
+  },
+  "start.text_1f3sjd3": {
+    "source": "Комната свободна, в ней есть контроллер, который можно захватить, и источники энергии. Найдите подходящую комнату на карте, войдите в неё и щёлкните по свободной клетке, чтобы разместить первый спавн.",
+    "context": "Выбор стартовой комнаты",
+    "match": "207-1f3sjd3"
+  },
+  "start.welcomeToThe": {
+    "source": "Welcome to the",
+    "context": "Выбор стартовой комнаты"
+  },
+  "start.chooseARoomToFoundYourColony": {
+    "source": "Choose a room to found your colony.",
+    "context": "Выбор стартовой комнаты"
+  },
+  "start.firstTime": {
+    "source": "First time?",
+    "context": "Выбор стартовой комнаты"
+  },
+  "start.seeTipsHowToChoose": {
+    "source": "See tips how to choose",
+    "context": "Выбор стартовой комнаты"
+  },
+  "room.placeYourSpawn": {
+    "source": "Place your spawn",
+    "context": "Комната"
+  },
+  "room.speedNumberTicks": {
+    "source": "Speed: {number} tick/s",
+    "context": "Комната"
+  },
+  "room.roomRoom_1b5dbm7": {
+    "source": "Room {room}",
+    "context": "Комната"
+  },
+  "room.reservation": {
+    "source": "Reservation:",
+    "context": "Комната"
+  },
+  "dialog.create": {
+    "source": "Create",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.newUpdateIsAvailablePleaseRestart": {
+    "source": "New update is available, please restart.",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.newUpdateIsAvailable": {
+    "source": "New update is available",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.convert": {
+    "source": "Convert",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.gotIt": {
+    "source": "Got it",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.backEdit": {
+    "source": "Back edit",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.deactivate": {
+    "source": "Deactivate",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.dataLengthHasExceeded100KBLimit": {
+    "source": "Data length has exceeded 100 KB limit.",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_o7gbvd": {
+    "source": "Можно создать до 30 веток. Чтобы клонировать ветку, удалите одну из существующих.",
+    "context": "Подтверждения и предупреждения",
+    "match": "99-o7gbvd"
+  },
+  "dialog.thisActionCannotBeUndoneAreYouSure": {
+    "source": "This action cannot be undone! Are you sure?",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.delete": {
+    "source": "Delete",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_1aypviw": {
+    "source": "При смене ветки несохранённые изменения в текущей ветке будут потеряны. Продолжить?",
+    "context": "Подтверждения и предупреждения",
+    "match": "106-1aypviw"
+  },
+  "dialog.inDevelopment": {
+    "source": "In Development",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_z5xvdi": {
+    "source": "Будет потрачена одна активация безопасного режима. Продолжить?",
+    "context": "Подтверждения и предупреждения",
+    "match": "67-z5xvdi"
+  },
+  "dialog.text_yrl03p": {
+    "source": "Безопасный режим уже действует в другой комнате. Одновременно его можно включить только в одной комнате.",
+    "context": "Подтверждения и предупреждения",
+    "match": "99-yrl03p"
+  },
+  "dialog.text_1n23t6d": {
+    "source": "В этой комнате нет контроллера. Без него нельзя захватить комнату и строить в ней. Выберите другую комнату.",
+    "context": "Подтверждения и предупреждения",
+    "match": "180-1n23t6d"
+  },
+  "dialog.text_sqlrgu": {
+    "source": "Другой игрок уже захватил контроллер этой комнаты. Выберите другую комнату.",
+    "context": "Подтверждения и предупреждения",
+    "match": "145-sqlrgu"
+  },
+  "dialog.text_qgdbxt": {
+    "source": "В комнате нет контроллера. Без него нельзя захватить комнату и строить в ней.",
+    "context": "Подтверждения и предупреждения",
+    "match": "147-qgdbxt"
+  },
+  "dialog.youCannotCreateMoreThan10000Flags": {
+    "source": "You cannot create more than 10,000 flags.",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_1fft6kd": {
+    "source": "Слишком много стройплощадок. Лимит на игрока — 100.",
+    "context": "Подтверждения и предупреждения",
+    "match": "97-1fft6kd"
+  },
+  "dialog.text_srz7id": {
+    "source": "Чтобы создать захватчиков, нужно владеть комнатой или зарезервировать её.",
+    "context": "Подтверждения и предупреждения",
+    "match": "55-srz7id"
+  },
+  "dialog.text_h28snv": {
+    "source": "Нельзя разрушить сооружение, пока в комнате есть вражеские крипы.",
+    "context": "Подтверждения и предупреждения",
+    "match": "77-h28snv"
+  },
+  "dialog.doYouWantToTurnOffTipsOfTheDay": {
+    "source": "Do you want to turn off tips of the day?",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_1bw1sej": {
+    "source": "Для публикации на форуме укажите почту в настройках аккаунта.",
+    "context": "Подтверждения и предупреждения",
+    "match": "69-1bw1sej"
+  },
+  "dialog.text_e7u5b6": {
+    "source": "Отвязать аккаунт GitHub?",
+    "context": "Подтверждения и предупреждения",
+    "match": "49-e7u5b6"
+  },
+  "dialog.text_1zzn2d": {
+    "source": "Отвязать аккаунт Steam?",
+    "context": "Подтверждения и предупреждения",
+    "match": "48-1zzn2d"
+  },
+  "dialog.pleaseSpecifyYourEmailAddressFirst": {
+    "source": "Please specify your e-mail address first.",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.warning_fh2d8v": {
+    "source": "Warning",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_hqeshc": {
+    "source": "Все скрипты в вашем аккаунте Screeps будут перезаписаны. Продолжить?",
+    "context": "Подтверждения и предупреждения",
+    "match": "87-hqeshc"
+  },
+  "dialog.doYouWantToCancelYourSubscription": {
+    "source": "Do you want to cancel your subscription?",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_ffr04e": {
+    "source": "Не удалось войти в Steam. Перезапустите Steam и повторите попытку.",
+    "context": "Подтверждения и предупреждения",
+    "match": "91-ffr04e"
+  },
+  "dialog.notResponding": {
+    "source": "Not Responding",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_1i9bvyn": {
+    "source": "Скрипт не отвечает. Остановить его?",
+    "context": "Подтверждения и предупреждения",
+    "match": "59-1i9bvyn"
+  },
+  "dialog.terminate": {
+    "source": "Terminate",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.wait": {
+    "source": "Wait",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_exyc80": {
+    "source": "Скрипт сохранится, но прогресс симуляции будет потерян. Продолжить?",
+    "context": "Подтверждения и предупреждения",
+    "match": "83-exyc80"
+  },
+  "dialog.text_uk1ez9": {
+    "source": "Скрипты на сервере изменились. Заменить локальные скрипты версиями с сервера?",
+    "context": "Подтверждения и предупреждения",
+    "match": "120-uk1ez9"
+  },
+  "dialog.replace": {
+    "source": "Replace",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.alwaysReplaceWithoutAsking": {
+    "source": "Always replace without asking",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_18lecry": {
+    "source": "Скрипты на сервере изменились. Заменить локальные скрипты версиями с сервера? Локальные изменения будут ПОТЕРЯНЫ!",
+    "context": "Подтверждения и предупреждения",
+    "match": "153-18lecry"
+  },
+  "dialog.underConstruction": {
+    "source": "Under construction",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_dwlo3f": {
+    "source": "Сервер на обслуживании. Повторите попытку позже.",
+    "context": "Подтверждения и предупреждения",
+    "match": "48-dwlo3f"
+  },
+  "dialog.save": {
+    "source": "Save",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.welcomeToTheArena": {
+    "source": "Welcome to the Arena!",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.start": {
+    "source": "Start",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.scoreTableForSeason": {
+    "source": "Score table for season",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.yourSuggestionHasBeenSentThankYou": {
+    "source": "Your suggestion has been sent. Thank you!",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.okey": {
+    "source": "Okey",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.activate": {
+    "source": "Activate",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.accessToSeason": {
+    "source": "Access to Season",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.unlockCPUInPTRActivated": {
+    "source": "Unlock CPU in PTR activated",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_6ntlql": {
+    "source": "Не удалось подключиться. Проверьте настройки сети и повторите попытку.",
+    "context": "Подтверждения и предупреждения",
+    "match": "83-6ntlql"
+  },
+  "dialog.text_pkwboz": {
+    "source": "Версия клиента несовместима с версией сервера.",
+    "context": "Подтверждения и предупреждения",
+    "match": "61-pkwboz"
+  },
+  "dialog.text_qmgypd": {
+    "source": "На сервере идут технические работы. Повторите попытку позже.",
+    "context": "Подтверждения и предупреждения",
+    "match": "66-qmgypd"
+  },
+  "dialog.openStatusPage": {
+    "source": "Open status page",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_1bg4rjr": {
+    "source": "Неверный пароль сервера. Доступ запрещён.",
+    "context": "Подтверждения и предупреждения",
+    "match": "57-1bg4rjr"
+  },
+  "dialog.text_pii0b8": {
+    "source": "Ошибка подключения к серверу. Повторите попытку позже.",
+    "context": "Подтверждения и предупреждения",
+    "match": "73-pii0b8"
+  },
+  "dialog.yourGlobalPowerLevelHasBeenUpgraded": {
+    "source": "Your Global Power Level has been upgraded!",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.managePowerCreeps": {
+    "source": "Manage Power Creeps",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.doYouReallyWantToProceed": {
+    "source": "Do you really want to proceed?",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_8p21v5": {
+    "source": "Вы собираетесь перезаписать всё дерево Memory. Это может вернуть уже изменённые переменные к устаревшим значениям. Лучше отслеживать и сохранять только нужную ветку.",
+    "context": "Подтверждения и предупреждения",
+    "match": "256-8p21v5"
+  },
+  "dialog.text_r8u9zv": {
+    "source": "Чтобы редактировать скрипты в своей среде разработки, откройте эту папку:",
+    "context": "Подтверждения и предупреждения",
+    "match": "65-r8u9zv"
+  },
+  "dialog.weHaveSentAConfirmationEmailToYou": {
+    "source": "We have sent a confirmation e-mail to you.",
+    "context": "Подтверждения и предупреждения"
+  },
+  "dialog.text_1szxuyn": {
+    "source": "Откройте письмо и перейдите по ссылке.",
+    "context": "Подтверждения и предупреждения",
+    "match": "48-1szxuyn"
+  },
+  "trade.inventory": {
+    "source": "Inventory",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.text_13ct9i0": {
+    "source": "Здесь хранятся временные ресурсы вашего аккаунта.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "83-13ct9i0"
+  },
+  "trade.sale": {
+    "source": "Sale!",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.itemShop": {
+    "source": "Item Shop",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.steamInventory": {
+    "source": "Steam inventory",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.thisAction": {
+    "source": "This action",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.canNotBeUndone": {
+    "source": "can not be undone",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youGot": {
+    "source": "You got",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.pixels": {
+    "source": "pixels.",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.convert": {
+    "source": "Convert",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.cancel": {
+    "source": "Cancel",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.gotIt": {
+    "source": "Got it",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.activeIn": {
+    "source": "Active in",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.globalActive": {
+    "source": "Global active",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.notActive": {
+    "source": "Not active",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.type": {
+    "source": "Type",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.theme": {
+    "source": "Theme",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.sort": {
+    "source": "Sort",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.room": {
+    "source": "room",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youHaveNoDecorationsYet": {
+    "source": "You have no decorations yet",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.get": {
+    "source": "Get",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.andPixelizeYourFirstDecoration": {
+    "source": "and pixelize your first decoration!",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.noDecorationsFoundUsingThisCriteria": {
+    "source": "No decorations found using this criteria",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.pleaseChooseDifferentFilteringOptions": {
+    "source": "Please choose different filtering options",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.selectAll": {
+    "source": "Select all",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.deactivate": {
+    "source": "Deactivate",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.transferToSteam": {
+    "source": "Transfer to Steam",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.convertToPixels": {
+    "source": "Convert to pixels",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.dragToTakeFromSteam": {
+    "source": "Drag to take from Steam",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.pixelizationProgress": {
+    "source": "Pixelization progress",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.howToGetPixels": {
+    "source": "How to get pixels?",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.accessKeys": {
+    "source": "Access keys",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.pixels_gnthzg": {
+    "source": "Pixels",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.cPUUnlock": {
+    "source": "CPU Unlock",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.steamCommunityMarket": {
+    "source": "Steam Community Market",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.dragToTransferToSteam": {
+    "source": "Drag to Transfer to Steam",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.draggedDecorationsWillBeDeactivated": {
+    "source": "Dragged decorations will be deactivated.",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.refresh": {
+    "source": "Refresh",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.date": {
+    "source": "Date",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.shard": {
+    "source": "Shard",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.tick": {
+    "source": "Tick",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.description": {
+    "source": "Description",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.change": {
+    "source": "Change",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.balance": {
+    "source": "Balance",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.resourcesBoughtViaMarketOrder": {
+    "source": "Resources bought via market order",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.resourcesSoldViaMarketOrder": {
+    "source": "Resources sold via market order",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.marketFee": {
+    "source": "Market fee",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.newer": {
+    "source": "Newer",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.older": {
+    "source": "Older",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.yourMarketHistoryIsEmpty": {
+    "source": "Your market history is empty",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.market": {
+    "source": "Market",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.text_9zgu3q": {
+    "source": "На рынке можно автоматически торговать ресурсами с другими игроками.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "66-9zgu3q"
+  },
+  "trade.learnMore": {
+    "source": "Learn more",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.allOrders": {
+    "source": "All orders",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.myOrders": {
+    "source": "My orders",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.history": {
+    "source": "History",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.backToResourcesList": {
+    "source": "Back to resources list",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.text_11b5eyq": {
+    "source": "Этот предмет даёт 60 дней подписки на CPU. Купить или активировать жетоны можно на",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "115-11b5eyq"
+  },
+  "trade.thisPage": {
+    "source": "this page",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.targetRoom": {
+    "source": "Target room:",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.selling": {
+    "source": "Selling",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.orderID": {
+    "source": "Order ID",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.price": {
+    "source": "Price",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.available": {
+    "source": "Available",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.remaining": {
+    "source": "Remaining",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.room_1f3jkpm": {
+    "source": "Room",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.range": {
+    "source": "Range",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.noOrders": {
+    "source": "No orders",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.buying": {
+    "source": "Buying",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.priceHistory": {
+    "source": "Price history",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.transactions": {
+    "source": "Transactions",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.totalVolume": {
+    "source": "Total volume",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.resource": {
+    "source": "Resource",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.active": {
+    "source": "Active",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.total": {
+    "source": "Total",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youHaveNoOrdersCreateAnOrderUsingThe": {
+    "source": "You have no orders. Create an order using the",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.chooseResource": {
+    "source": "Choose resource:",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.text_exnqo1": {
+    "source": "Эту иконку можно сделать эмблемой аккаунта.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "47-exnqo1"
+  },
+  "trade.text_1bnicn5": {
+    "source": "Этим изображением можно украсить крипов.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "47-1bnicn5"
+  },
+  "trade.text_oros8d": {
+    "source": "Это изображение можно нанести на стены как граффити.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "48-oros8d"
+  },
+  "trade.text_zt2yvn": {
+    "source": "Текстура стен для всей комнаты.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "53-zt2yvn"
+  },
+  "trade.text_1lbrh89": {
+    "source": "Текстура пола для всей комнаты.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "54-1lbrh89"
+  },
+  "trade.text_ysxnhz": {
+    "source": "Текстура для всей комнаты.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "48-ysxnhz"
+  },
+  "trade.text_ed0tat": {
+    "source": "Этим изображением можно украсить объекты.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "48-ed0tat"
+  },
+  "trade.pixelizationIsAvailable": {
+    "source": "Pixelization is available",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youNeed": {
+    "source": "You need",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.toPixelizeOneDecoration": {
+    "source": "to pixelize one decoration.",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.restrictByTheme": {
+    "source": "Restrict by theme",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.text_1hozd8s": {
+    "source": "Украшения только из этого набора за повышенную цену.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "78-1hozd8s"
+  },
+  "trade.text_gm7a2a": {
+    "source": "Украшения только из этого набора без доплаты.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "67-gm7a2a"
+  },
+  "trade.text_l4j65o": {
+    "source": "Поздравляем! Новые украшения готовы!",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "52-l4j65o"
+  },
+  "trade.activate": {
+    "source": "Activate",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.noRoomsFoundUsingThisCriteria": {
+    "source": "No rooms found using this criteria",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youDontHaveRoomsOnThisShard": {
+    "source": "You don't have rooms on this shard",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youDontHaveRooms": {
+    "source": "You don't have rooms",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.myRooms": {
+    "source": "My rooms",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.reservedRooms": {
+    "source": "Reserved rooms",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.thisRoomAlreadyHasAnActiveDecoration": {
+    "source": "This room already has an active decoration",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.location": {
+    "source": "Location",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.size": {
+    "source": "Size",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.rotate": {
+    "source": "Rotate",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.flip": {
+    "source": "Flip",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.text_hrv7cj": {
+    "source": "Поздравляем с покупкой украшений!",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "66-hrv7cj"
+  },
+  "trade.activateNow": {
+    "source": "Activate now",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.convertBackTo": {
+    "source": "Convert back to",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youCanConvertItBackTo": {
+    "source": "You can convert it back to",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.afterDeactivation": {
+    "source": "after deactivation",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.filters": {
+    "source": "Filters",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youCanEnterMultipleFilters": {
+    "source": "You can enter multiple filters.",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.color": {
+    "source": "Color",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.display": {
+    "source": "Display",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.animation": {
+    "source": "Animation",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.chooseRoom": {
+    "source": "Choose room",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.rawResources": {
+    "source": "Raw resources",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.factoryProduction": {
+    "source": "Factory production",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.level1": {
+    "source": "Level 1",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.level2": {
+    "source": "Level 2",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.level3": {
+    "source": "Level 3",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.level4": {
+    "source": "Level 4",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.level5": {
+    "source": "Level 5",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.labProduction": {
+    "source": "Lab production",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.tier1": {
+    "source": "Tier 1",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.tier2": {
+    "source": "Tier 2",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.tier3": {
+    "source": "Tier 3",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.noData": {
+    "source": "No data",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youHaveNoOrders": {
+    "source": "You have no orders",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.createAnOrderUsingThe": {
+    "source": "Create an order using the",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.no": {
+    "source": "No",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.yes": {
+    "source": "Yes",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.expiresIn": {
+    "source": "Expires in",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.expired": {
+    "source": "expired",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.priceAvgStddev": {
+    "source": "Price (avg ± stddev)",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.expandAll": {
+    "source": "Expand all",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.collapseAll": {
+    "source": "Collapse all",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.feeType": {
+    "source": "Fee type",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.createOrder": {
+    "source": "Create order",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.refund": {
+    "source": "Refund",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.changePrice": {
+    "source": "Change price",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.extendOrder": {
+    "source": "Extend order",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.owner": {
+    "source": "Owner",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.dealer": {
+    "source": "Dealer",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.addAmount": {
+    "source": "Add amount",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.resources": {
+    "source": "Resources",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.enterYourCouponCode": {
+    "source": "Enter your coupon code",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.code": {
+    "source": "Code",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.requiredField": {
+    "source": "Required Field",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.couponCodeIsNotValid": {
+    "source": "Coupon code is not valid",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.unknownError": {
+    "source": "Unknown error",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.ok": {
+    "source": "Ok",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.youHave": {
+    "source": "You have",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.howManyDaysToActivate": {
+    "source": "How many days to activate?",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.activateFor": {
+    "source": "Activate for",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.buyMoreKeys": {
+    "source": "Buy more keys",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.cPUDiscount": {
+    "source": "CPU Discount",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.freeThemes": {
+    "source": "Free Themes",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.premiumQuality": {
+    "source": "Premium Quality",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.activated": {
+    "source": "Activated",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.buy": {
+    "source": "Buy",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.accessKeys_ip6ooh": {
+    "source": "Access Keys",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.ingameMarket": {
+    "source": "In-game Market",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.unlimitedAccessKeys": {
+    "source": "Unlimited Access Keys",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.text_1kx93zw": {
+    "source": "Открывает полный доступ к CPU на один день.",
+    "context": "Рынок, история операций и инвентарь",
+    "match": "66-1kx93zw"
+  },
+  "trade.getFullCPUPermanently": {
+    "source": "Get full CPU permanently",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.withNoTimeLimit": {
+    "source": "with no time limit",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.lifetimeCPUUnlock": {
+    "source": "Lifetime CPU Unlock.",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.lifetimeCPUUnlock_15gxths": {
+    "source": "Lifetime CPU Unlock",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.generatePixelsIngame": {
+    "source": "Generate pixels in-game",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.usingCommand": {
+    "source": "using command",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.thisWillConsumeCPUFromYourBucket": {
+    "source": "This will consume CPU from your bucket:",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.standard": {
+    "source": "Standard",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.learnMoreAboutCPU": {
+    "source": "Learn more about CPU.",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.select": {
+    "source": "Select",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.takingFromSteam": {
+    "source": "Taking from Steam...",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.transferingToSteam": {
+    "source": "Transfering to Steam...",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "trade.underDevelopment": {
+    "source": "🚧 Under Development",
+    "context": "Рынок, история операций и инвентарь"
+  },
+  "account.off": {
+    "source": "Off",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.mem": {
+    "source": "Mem:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.yourCPUIsDisabled": {
+    "source": "Your CPU is disabled!",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.unlockYourCPUHere": {
+    "source": "Unlock your CPU here",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.yourCPUIsLimited": {
+    "source": "Your CPU is limited",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.left": {
+    "source": "left",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.manageCPU": {
+    "source": "Manage CPU",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.newSubscriptionAvailable": {
+    "source": "New subscription available!",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.learnMore": {
+    "source": "Learn more",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.respawn": {
+    "source": "Respawn",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.viewProfile": {
+    "source": "View profile",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.manageAccount": {
+    "source": "Manage account",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.signOut": {
+    "source": "Sign out",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.signIn": {
+    "source": "Sign in",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.orRegister": {
+    "source": "or register",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.backToMainRealm": {
+    "source": "Back to main realm",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.mainMenu": {
+    "source": "Main menu",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.overview": {
+    "source": "Overview",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.world": {
+    "source": "World",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.market": {
+    "source": "Market",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.inventory": {
+    "source": "Inventory",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.messages": {
+    "source": "Messages",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.seasonsOverview": {
+    "source": "Seasons Overview",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.simulation": {
+    "source": "Simulation",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.documentation": {
+    "source": "Documentation",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.tutorial": {
+    "source": "Tutorial",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.blog": {
+    "source": "Blog",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.chat": {
+    "source": "Chat",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.news": {
+    "source": "News",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.reportAProblem": {
+    "source": "Report a problem",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.otherResources": {
+    "source": "Other resources",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.publicTestRealm": {
+    "source": "Public Test Realm",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.termsOfService": {
+    "source": "Terms of Service",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.privacyPolicy": {
+    "source": "Privacy Policy",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.account": {
+    "source": "Account",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.playerName": {
+    "source": "Player name",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.badge": {
+    "source": "Badge",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.email": {
+    "source": "E-mail",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.password": {
+    "source": "Password",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.authTokens": {
+    "source": "Auth tokens",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.cPUUnlock": {
+    "source": "CPU Unlock",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.notifications": {
+    "source": "Notifications",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_98uxh4": {
+    "source": "Получайте уведомления о событиях в игре.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "59-98uxh4"
+  },
+  "account.notificationsEnabled": {
+    "source": "Notifications enabled",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.sendInterval": {
+    "source": "Send interval",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.sendWhenOnline": {
+    "source": "Send when online",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.notifyOnErrors": {
+    "source": "Notify on errors",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.notifyOnNewMessages": {
+    "source": "Notify on new messages",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_1f1nlbx": {
+    "source": "Привяжите Steam, чтобы играть в браузере и через Steam с одного аккаунта.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "91-1f1nlbx"
+  },
+  "account.lINKTOSTEAM": {
+    "source": "LINK TO STEAM",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.steamUser": {
+    "source": "Steam user",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.steamProfileLinkVisible": {
+    "source": "Steam profile link visible",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_1556i4w": {
+    "source": "Привяжите GitHub, чтобы автоматически загружать код в Screeps из своих репозиториев.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "109-1556i4w"
+  },
+  "account.lINKTOGITHUB": {
+    "source": "LINK TO GITHUB",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.gitHubUser": {
+    "source": "GitHub user",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.syncFromRepository": {
+    "source": "Sync from repository",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.notSet": {
+    "source": "Not set",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_i478jh": {
+    "source": "Как отправлять скрипты с компьютера",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "46-i478jh"
+  },
+  "account.token": {
+    "source": "Token:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.proceed": {
+    "source": "Proceed",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.successYouCanCloseThisWindowNow": {
+    "source": "Success! You can close this window now.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.userNotFound": {
+    "source": "User not found",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.runtime": {
+    "source": "Runtime",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_u251cm": {
+    "source": "Здесь можно настроить выполнение скрипта.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "62-u251cm"
+  },
+  "account.virtualMachine": {
+    "source": "Virtual machine",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.gitHubIntegration": {
+    "source": "GitHub Integration",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.syncFrom": {
+    "source": "Sync from:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.selectRepository": {
+    "source": "Select repository",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.folder": {
+    "source": "Folder",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.cancel": {
+    "source": "Cancel",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.reset": {
+    "source": "Reset",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.sync": {
+    "source": "Sync",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.changeEmail": {
+    "source": "Change e-mail",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.newEmail": {
+    "source": "New e-mail",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.mustBeAValidEmailAddress": {
+    "source": "Must be a valid e-mail address.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.thisEmailIsAlreadyUsedByAnotherUser": {
+    "source": "This e-mail is already used by another user.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.save": {
+    "source": "Save",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.authTokens_ey91p7": {
+    "source": "Auth Tokens",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_mloa7r": {
+    "source": "Создавайте токены доступа к Web API для внешних инструментов. Токены позволяют входить без CAPTCHA. Частота запросов ограничена.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "164-mloa7r"
+  },
+  "account.remove": {
+    "source": "Remove",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.turnOffRateLimitingFor2Hours": {
+    "source": "Turn off rate limiting for 2 hours",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.fullAccess": {
+    "source": "Full access",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.addNewAuthToken": {
+    "source": "Add new auth token",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.descriptionOptional": {
+    "source": "Description (optional)",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.onlySelectedEndpoints": {
+    "source": "Only selected endpoints:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.webSocketsConsole": {
+    "source": "WebSockets (console)",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.webSocketsRooms": {
+    "source": "WebSockets (rooms)",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.memorySegments": {
+    "source": "Memory segments",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_1j12tb6": {
+    "source": "Перечислите ID сегментов Memory через запятую.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "110-1j12tb6"
+  },
+  "account.generateToken": {
+    "source": "Generate token",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.cPUUnlock_5xsbzf": {
+    "source": "CPU Unlock:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.lifetime": {
+    "source": "Lifetime",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.active": {
+    "source": "Active",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.inactive": {
+    "source": "Inactive",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.nextRenewal": {
+    "source": "Next renewal:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.viewOnSteam": {
+    "source": "View on Steam",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.order": {
+    "source": "Order",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.cancelSubscription": {
+    "source": "Cancel subscription",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.youHaveGot": {
+    "source": "You have got",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_9w7c3": {
+    "source": "игрового времени по подписке",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "142-9w7c3"
+  },
+  "account.activate": {
+    "source": "Activate",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.statsPeriod": {
+    "source": "Stats Period",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.1Hour": {
+    "source": "1 hour",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.24Hours": {
+    "source": "24 hours",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.7Days": {
+    "source": "7 days",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.globalControlLevel": {
+    "source": "Global Control Level",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.rooms": {
+    "source": "Rooms:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.noRank": {
+    "source": "No rank",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.viewLeaderboard": {
+    "source": "View leaderboard",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.leaderboards": {
+    "source": "Leaderboards",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.notAvailable": {
+    "source": "not available",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.globalPowerLevel": {
+    "source": "Global Power Level",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.managePowerCreeps": {
+    "source": "Manage Power Creeps",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.graph": {
+    "source": "Graph:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.listView": {
+    "source": "List view",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.gridView": {
+    "source": "Grid view",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.roomOverview": {
+    "source": "Room Overview",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.viewRoom": {
+    "source": "View room",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.manageYourCPU": {
+    "source": "Manage your CPU",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.cPUCredits": {
+    "source": "CPU Credits",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.cPULimit": {
+    "source": "CPU limit",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.1Day": {
+    "source": "1 day",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.credits": {
+    "source": "Credits",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.getMore": {
+    "source": "Get more",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.cPULimit_43ikk6": {
+    "source": "CPU Limit",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.blocked": {
+    "source": "Blocked",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.change": {
+    "source": "Change",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.daysLeft": {
+    "source": "Days Left",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.nextChargeDate": {
+    "source": "Next charge date:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.control": {
+    "source": "Control",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.points": {
+    "source": "points",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.tick": {
+    "source": "tick",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.energy": {
+    "source": "Energy",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.harvested": {
+    "source": "harvested",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.onConstruct": {
+    "source": "on construct",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.onCreeps": {
+    "source": "on creeps",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.creeps": {
+    "source": "Creeps",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.produced": {
+    "source": "produced",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.lost": {
+    "source": "lost",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.power": {
+    "source": "Power",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.processed": {
+    "source": "processed",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.chooseYourSymbol": {
+    "source": "Choose your symbol:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.shape": {
+    "source": "Shape",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.flip": {
+    "source": "Flip",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.color1": {
+    "source": "Color 1",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.color2": {
+    "source": "Color 2",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.color3": {
+    "source": "Color 3",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.randomBadge": {
+    "source": "Random badge",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.changeSymbol": {
+    "source": "Change symbol",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.viewSteamProfile": {
+    "source": "View Steam profile",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.myOverview": {
+    "source": "My overview",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.sendMessage": {
+    "source": "Send message",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.currentMonth": {
+    "source": "Current month",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.showAll": {
+    "source": "Show all",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.hide": {
+    "source": "Hide",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.noMessagesHereYet": {
+    "source": "No messages here yet.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_fx9m9": {
+    "source": "Чтобы написать игроку, откройте его профиль.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "64-fx9m9"
+  },
+  "account.viewUserProfile": {
+    "source": "View user profile",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.noMessagesYet": {
+    "source": "No messages yet",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.enterNewMessage": {
+    "source": "Enter new message...",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.send": {
+    "source": "Send",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.youCanUse": {
+    "source": "You can use",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.changePassword": {
+    "source": "Change password",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.oldPassword": {
+    "source": "Old Password",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.yourCurrentPassword": {
+    "source": "Your current password.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.newPassword": {
+    "source": "New Password",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_1e3h7uo": {
+    "source": "Минимум 8 символов.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "112-1e3h7uo"
+  },
+  "account.minimum8Characters": {
+    "source": "Minimum 8 characters.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.text_1dgwcth": {
+    "source": "Добавьте хотя бы одну цифру.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "46-1dgwcth"
+  },
+  "account.text_bi01cf": {
+    "source": "Добавьте хотя бы один символ, кроме цифр.",
+    "context": "Аккаунт, сообщения и статистика",
+    "match": "50-bi01cf"
+  },
+  "account.confirmPassword": {
+    "source": "Confirm Password",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.onceAgainPlease": {
+    "source": "Once again please.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.passwordDoesntMatch": {
+    "source": "Password doesn't match.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.owner": {
+    "source": "Owner:",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.none": {
+    "source": "None",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.graph_qexq07": {
+    "source": "Graph",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.energyHarvested": {
+    "source": "Energy harvested",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.constructionPoints": {
+    "source": "Construction points",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.controlPoints": {
+    "source": "Control points",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.energySpentOnCreeps": {
+    "source": "Energy spent on creeps",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.creepsProduced": {
+    "source": "Creeps produced",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.creepsLost": {
+    "source": "Creeps lost",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.seasonalWorld": {
+    "source": "Seasonal World",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.rank": {
+    "source": "rank",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.yes": {
+    "source": "Yes",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.no": {
+    "source": "No",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.immediately": {
+    "source": "Immediately",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.never": {
+    "source": "Never",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.roomRoom": {
+    "source": "Room {room}",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.everyNumberMin": {
+    "source": "Every {number} min",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.everyNumberHours": {
+    "source": "Every {number} hours",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.every1Hour": {
+    "source": "Every 1 hour",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.every3Days": {
+    "source": "Every 3 days",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.numberHours": {
+    "source": "{number} hours",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.numberMin": {
+    "source": "{number} min",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.3Days": {
+    "source": "3 days",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.sharedLegacy": {
+    "source": "Shared (legacy)",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.isolated": {
+    "source": "Isolated",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.yourCPUIsLimited_3g5ax8": {
+    "source": "Your CPU is limited.",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "account.toFormatYourMessage": {
+    "source": "to format your message",
+    "context": "Аккаунт, сообщения и статистика"
+  },
+  "social.seasons": {
+    "source": "Seasons",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.chronicle": {
+    "source": "Chronicle",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.rating": {
+    "source": "Rating",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.archive": {
+    "source": "Archive",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.players": {
+    "source": "Players:",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.myRank": {
+    "source": "My rank",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.of": {
+    "source": "of",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.searchByName": {
+    "source": "Search by name",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.rank": {
+    "source": "Rank",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.player": {
+    "source": "Player",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.score": {
+    "source": "Score",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.scoreTableForSeason": {
+    "source": "Score table for season",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.featuredPosts": {
+    "source": "Featured posts",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.suggestAPost": {
+    "source": "Suggest a post",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.viewAllSeasonPlayers": {
+    "source": "View all season players",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.suggestedBy": {
+    "source": "Suggested by",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.enterYourMessage": {
+    "source": "Enter your message",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.send": {
+    "source": "Send",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.cancel": {
+    "source": "Cancel",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.reportAProblem": {
+    "source": "Report a problem",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.text_ivd2t0": {
+    "source": "Перед отправкой формы обратите внимание:",
+    "context": "Сезоны и обратная связь",
+    "match": "60-ivd2t0"
+  },
+  "social.youCanUseOur": {
+    "source": "You can use our",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.slackChat": {
+    "source": "Slack chat",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.text_2lmw18": {
+    "source": "и получите быстрый ответ от сообщества.",
+    "context": "Сезоны и обратная связь",
+    "match": "66-2lmw18"
+  },
+  "social.pleaseLeaveYourFeatureRequestIn": {
+    "source": "Please leave your feature request in",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.thisForumSection": {
+    "source": "this forum section",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.whereOtherPlayersCanJoinItsDiscussion": {
+    "source": "where other players can join its discussion.",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.text_10ry4d2": {
+    "source": "При сообщении об ошибке укажите клиент и ОС, приложите снимок экрана или видео с ошибкой.",
+    "context": "Сезоны и обратная связь",
+    "match": "111-10ry4d2"
+  },
+  "social.yourEmailAddress": {
+    "source": "Your email address",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.urgent": {
+    "source": "Urgent",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.text_1u57y67": {
+    "source": "Отметьте только при необходимости срочной помощи, например если аккаунт не работает.",
+    "context": "Сезоны и обратная связь",
+    "match": "164-1u57y67"
+  },
+  "social.subject": {
+    "source": "Subject",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.description": {
+    "source": "Description",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.yourClientAndOSVersion": {
+    "source": "Your client and OS version",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.submit": {
+    "source": "Submit",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.yourRequestHasBeenSuccessfullySubmitted": {
+    "source": "Your request has been successfully submitted.",
+    "context": "Сезоны и обратная связь"
+  },
+  "social.seasonsArchive": {
+    "source": "Seasons archive",
+    "context": "Сезоны и обратная связь"
+  },
+  "powers.requiredField": {
+    "source": "Required Field",
+    "context": "Силовые крипы"
+  },
+  "powers.text_mrkvr5": {
+    "source": "Максимальная длина имени — 50 символов",
+    "context": "Силовые крипы",
+    "match": "55-mrkvr5"
+  },
+  "powers.backToOverview": {
+    "source": "Back to Overview",
+    "context": "Силовые крипы"
+  },
+  "powers.powerCreeps": {
+    "source": "Power creeps",
+    "context": "Силовые крипы"
+  },
+  "powers.back": {
+    "source": "Back",
+    "context": "Силовые крипы"
+  },
+  "powers.text_1h0d9b8": {
+    "source": "Отменить это действие можно только удалив крипа.",
+    "context": "Силовые крипы",
+    "match": "56-1h0d9b8"
+  },
+  "powers.doYouWantToProceedAndUse": {
+    "source": "Do you want to proceed and use",
+    "context": "Силовые крипы"
+  },
+  "powers.forThisCreep": {
+    "source": "for this creep?",
+    "context": "Силовые крипы"
+  },
+  "powers.yes": {
+    "source": "Yes",
+    "context": "Силовые крипы"
+  },
+  "powers.no": {
+    "source": "No",
+    "context": "Силовые крипы"
+  },
+  "powers.youHaveReachedTheMaximumCreepLevel": {
+    "source": "You have reached the maximum creep level",
+    "context": "Силовые крипы"
+  },
+  "powers.close": {
+    "source": "Close",
+    "context": "Силовые крипы"
+  },
+  "powers.doYouReallyWantToResetAllChanges": {
+    "source": "Do you really want to reset all changes?",
+    "context": "Силовые крипы"
+  },
+  "powers.createCreep": {
+    "source": "Create creep",
+    "context": "Силовые крипы"
+  },
+  "powers.selectClass": {
+    "source": "Select class",
+    "context": "Силовые крипы"
+  },
+  "powers.text_182inm1": {
+    "source": "Обычно работает в тылу на вашей базе, но может проводить диверсии в наступлении.",
+    "context": "Силовые крипы",
+    "match": "110-182inm1"
+  },
+  "powers.text_3ws1uf": {
+    "source": "Лучше всего работает в команде. Воздействует как на союзных, так и на вражеских обычных крипов.",
+    "context": "Силовые крипы",
+    "match": "140-3ws1uf"
+  },
+  "powers.underDevelopment": {
+    "source": "(Under development)",
+    "context": "Силовые крипы"
+  },
+  "powers.text_12aypof": {
+    "source": "Предпочитает работать один. Благодаря навыкам эффективен в экономике, обороне и нападении.",
+    "context": "Силовые крипы",
+    "match": "155-12aypof"
+  },
+  "powers.powerCreeps_lieodg": {
+    "source": "Power Creeps",
+    "context": "Силовые крипы"
+  },
+  "powers.youHaveNoPowerCreepsYet": {
+    "source": "You have no Power Creeps yet.",
+    "context": "Силовые крипы"
+  },
+  "powers.text_2crcw7": {
+    "source": "Для создания силового крипа нужен один свободный уровень силы.",
+    "context": "Силовые крипы",
+    "match": "72-2crcw7"
+  },
+  "powers.learnMore": {
+    "source": "Learn more",
+    "context": "Силовые крипы"
+  },
+  "powers.experimentationPeriodActive": {
+    "source": "Experimentation period active:",
+    "context": "Силовые крипы"
+  },
+  "powers.createNewCreep": {
+    "source": "Create new creep",
+    "context": "Силовые крипы"
+  },
+  "powers.doYouReallyWantToDeleteThisCreep": {
+    "source": "Do you really want to delete this creep?",
+    "context": "Силовые крипы"
+  },
+  "powers.youWill": {
+    "source": "You will",
+    "context": "Силовые крипы"
+  },
+  "powers.lose1PowerLevel": {
+    "source": "lose 1 Power Level",
+    "context": "Силовые крипы"
+  },
+  "powers.inYourAccount": {
+    "source": "in your account!",
+    "context": "Силовые крипы"
+  },
+  "powers.thisCreepWillBeDeletedSoon": {
+    "source": "This creep will be deleted soon",
+    "context": "Силовые крипы"
+  },
+  "powers.cancelDeletion": {
+    "source": "Cancel deletion",
+    "context": "Силовые крипы"
+  },
+  "powers.thisCreepIsBeingDeleted": {
+    "source": "This creep is being deleted",
+    "context": "Силовые крипы"
+  },
+  "powers.doYouReallyWantToRenameThisCreep": {
+    "source": "Do you really want to rename this creep?",
+    "context": "Силовые крипы"
+  },
+  "powers.cannotBeSpawned": {
+    "source": "cannot be spawned:",
+    "context": "Силовые крипы"
+  },
+  "powers.left": {
+    "source": "left)",
+    "context": "Силовые крипы"
+  },
+  "powers.notSpawned": {
+    "source": "not spawned",
+    "context": "Силовые крипы"
+  },
+  "powers.in": {
+    "source": "in",
+    "context": "Силовые крипы"
+  },
+  "powers.globalPowerLevel": {
+    "source": "Global Power Level:",
+    "context": "Силовые крипы"
+  },
+  "powers.powerEraOnScreepsHasBegun": {
+    "source": "Power Era on Screeps has begun!",
+    "context": "Силовые крипы"
+  },
+  "powers.theFirstPowerCreepClassIs": {
+    "source": "The first Power Creep class is",
+    "context": "Силовые крипы"
+  },
+  "powers.availableNowOperator": {
+    "source": "available now: Operator",
+    "context": "Силовые крипы"
+  },
+  "powers.text_ez0or8": {
+    "source": "Повысьте глобальный уровень силы до 3 прямо сейчас,",
+    "context": "Силовые крипы",
+    "match": "48-ez0or8"
+  },
+  "powers.toSpawnYourFirstPowerCreep": {
+    "source": "to spawn your first Power Creep!",
+    "context": "Силовые крипы"
+  },
+  "powers.jumpIntoPowerEra": {
+    "source": "Jump into Power Era",
+    "context": "Силовые крипы"
+  },
+  "powers.managePowerCreeps": {
+    "source": "Manage Power Creeps",
+    "context": "Силовые крипы"
+  },
+  "powers.readBlogPost": {
+    "source": "Read blog post",
+    "context": "Силовые крипы"
+  },
+  "powers.youNeedToHaveAPowerSpawnInTheWorld": {
+    "source": "You need to have a Power Spawn in the world.",
+    "context": "Силовые крипы"
+  },
+  "powers.yourPowerLevelShouldBeLessThan3": {
+    "source": "Your Power Level should be less than 3.",
+    "context": "Силовые крипы"
+  },
+  "powers.theOfferIsLimited": {
+    "source": "The offer is limited:",
+    "context": "Силовые крипы"
+  },
+  "powers.remaining": {
+    "source": "remaining.",
+    "context": "Силовые крипы"
+  },
+  "powers.generate": {
+    "source": "Generate",
+    "context": "Силовые крипы"
+  },
+  "powers.opsResourceUnits": {
+    "source": "ops resource units.",
+    "context": "Силовые крипы"
+  },
+  "powers.reduceSpawnTimeBy": {
+    "source": "Reduce spawn time by",
+    "context": "Силовые крипы"
+  },
+  "powers.increaseDamageRepairAndHealAmountBy": {
+    "source": "Increase damage, repair and heal amount by",
+    "context": "Силовые крипы"
+  },
+  "powers.increaseCapacityBy": {
+    "source": "Increase capacity by",
+    "context": "Силовые крипы"
+  },
+  "powers.units": {
+    "source": "units.",
+    "context": "Силовые крипы"
+  },
+  "powers.increaseReactionAmountBy": {
+    "source": "Increase reaction amount by",
+    "context": "Силовые крипы"
+  },
+  "powers.instantlyFill": {
+    "source": "Instantly fill",
+    "context": "Силовые крипы"
+  },
+  "powers.text_5gmbyn": {
+    "source": "всех расширений в комнате энергией из выбранного контейнера, хранилища или терминала.",
+    "context": "Силовые крипы",
+    "match": "103-5gmbyn"
+  },
+  "powers.grantUnlimitedRange": {
+    "source": "Grant unlimited range.",
+    "context": "Силовые крипы"
+  },
+  "powers.decreaseTransferEnergyCostAndCooldownBy": {
+    "source": "Decrease transfer energy cost and cooldown by",
+    "context": "Силовые крипы"
+  },
+  "powers.pauseSpawningProcess": {
+    "source": "Pause spawning process.",
+    "context": "Силовые крипы"
+  },
+  "powers.reduceEffectivenessBy": {
+    "source": "Reduce effectiveness by",
+    "context": "Силовые крипы"
+  },
+  "powers.pauseEnergyRegeneration": {
+    "source": "Pause energy regeneration.",
+    "context": "Силовые крипы"
+  },
+  "powers.text_17rygp5": {
+    "source": "Создать на этой клетке временный редут без возможности ремонта с запасом",
+    "context": "Силовые крипы",
+    "match": "75-17rygp5"
+  },
+  "powers.text_1my1uk1": {
+    "source": "очков прочности. Нельзя разместить поверх другого редута.",
+    "context": "Силовые крипы",
+    "match": "47-1my1uk1"
+  },
+  "powers.regenerate": {
+    "source": "Regenerate",
+    "context": "Силовые крипы"
+  },
+  "powers.text_hf830m": {
+    "source": "Запретить изъятие ресурсов из терминала.",
+    "context": "Силовые крипы",
+    "match": "46-hf830m"
+  },
+  "powers.text_atbdau": {
+    "source": "Защитить стену или редут от всех атак и способностей крипов.",
+    "context": "Силовые крипы",
+    "match": "73-atbdau"
+  },
+  "powers.text_1k4kmil": {
+    "source": "Ускорить переработку силы в силовом спавне на",
+    "context": "Силовые крипы",
+    "match": "51-1k4kmil"
+  },
+  "powers.unitsPerTick": {
+    "source": "units per tick.",
+    "context": "Силовые крипы"
+  },
+  "powers.text_vrjq7y": {
+    "source": "Увеличить лимит энергии на улучшение контроллера 8-го уровня за тик на",
+    "context": "Силовые крипы",
+    "match": "93-vrjq7y"
+  },
+  "powers.energyUnits": {
+    "source": "energy units.",
+    "context": "Силовые крипы"
+  },
+  "powers.text_ko9bze": {
+    "source": "Уровень фабрики навсегда станет равным уровню способности. Изменить его нельзя. Для продления эффекта повторно примените эту же способность.",
+    "context": "Силовые крипы",
+    "match": "193-ko9bze"
+  },
+  "powers.effectDuration": {
+    "source": "Effect duration",
+    "context": "Силовые крипы"
+  },
+  "powers.ticks": {
+    "source": "ticks.",
+    "context": "Силовые крипы"
+  },
+  "powers.noCooldown": {
+    "source": "No cooldown.",
+    "context": "Силовые крипы"
+  },
+  "powers.consumes": {
+    "source": "Consumes",
+    "context": "Силовые крипы"
+  },
+  "powers.requiredCreepLevel": {
+    "source": "Required creep level:",
+    "context": "Силовые крипы"
+  },
+  "powers.requiredLevel": {
+    "source": "Required level",
+    "context": "Силовые крипы"
+  },
+  "powers.save": {
+    "source": "Save",
+    "context": "Силовые крипы"
+  },
+  "powers.upgrade": {
+    "source": "Upgrade",
+    "context": "Силовые крипы"
+  },
+  "powers.lvlLevel": {
+    "source": "Lvl {level}",
+    "context": "Силовые крипы"
+  },
+  "powers.effectDurationTickTicks": {
+    "source": "Effect duration {tick} ticks.",
+    "context": "Силовые крипы"
+  },
+  "powers.cooldownTickTicks": {
+    "source": "Cooldown {tick} ticks.",
+    "context": "Силовые крипы"
+  },
+  "powers.rangeCountSquares": {
+    "source": "Range {count} squares.",
+    "context": "Силовые крипы"
+  },
+  "server.host": {
+    "source": "Host",
+    "context": "Выбор сервера"
+  },
+  "server.port": {
+    "source": "Port",
+    "context": "Выбор сервера"
+  },
+  "server.serverPassword": {
+    "source": "Server password",
+    "context": "Выбор сервера"
+  },
+  "server.saveServer": {
+    "source": "Save server",
+    "context": "Выбор сервера"
+  },
+  "server.serverName": {
+    "source": "Server name",
+    "context": "Выбор сервера"
+  },
+  "server.connect": {
+    "source": "Connect",
+    "context": "Выбор сервера"
+  },
+  "server.players": {
+    "source": "players",
+    "context": "Выбор сервера"
+  },
+  "server.startServer": {
+    "source": "Start server",
+    "context": "Выбор сервера"
   }
 }

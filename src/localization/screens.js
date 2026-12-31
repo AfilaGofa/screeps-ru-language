@@ -7,17 +7,27 @@ function signature(value) {
 // Long passages use a signature of normalized source text plus the screen scope.
 // Keep the original text node, all inline markup, and Angular bindings intact.
 const screenScopes = {
+  social: 'app-seasons,app-seasons-rating,app-seasons-chronicle,app-suggest-post,app-seasons-archive,app2-report-problem',
+  server: 'app-nw-server-item,app-nw-server-form,app-nw-server-start',
+  powers: 'app-power-base,app-power-creeps,app-power-creep,app-power-level-tool,app-power-info,app-power,app-power-creep-tool,app-power-creep-types,app-power-creeps-available,app-creep-name-field',
+  start: 'app-welcome,app-tips,app-dlg-welcome,app-dlg-tips',
+  account: 'header.navbar,.navbar-profile,section.profile,.profile-cpu,section.account,.account-block,app\\:account-edit-page,app-account-edit-page,.messages-index,.messages-respondent,.game-overview,.game-overview-room,app2-profile-seasonal-world,.profile-stats,.timeline-stats',
+  trade: '.market,.market-all-orders-resource,.market-my-orders,.market-history,app2-market,app-market,app-history,app-market-my-orders,app-market-all-orders,app-market-resource-orders,app-dlg-resource-orders,app-market-order-details,app-inventory-section-header,app-decorations-base,app-decorations-items,app-decoration,app-decoration-pixelization,app-decoration-convertation-list,app-inventory-steam,app-inventory-resource-keys,app-inventory-resource-unlock,app-inventory-resource-pixels,app-inventory-transfer,app-inventory-success-buy,app-store-pixel,app-store-access-key,app-store-cpu-unlock,app-get-access,app-coupon,app-toast-taking-from-steam,app-toast-transfering-to-steam,app-toast-under-development',
   lesson: '[app-tutorial-content],.tutorial-content',
   modes: 'app-enter-base,enter-dice',
   sim: 'app-simulation-mode,app-tutorial-steps,app-tutorial-alert,.game-lobby,.lobby-generic,.lobby-survival,.lobby-arena,.lobby-power',
-  map: 'app-world-map-base,app-world-preferences,app-world-tooltip,.world-map,scw-shards,scw-shards-item,scw-shards-item-x,scw-shards-access,.shards,.lobby-world,.dlg-world-activation,.dlg-world-respawn,.choose-map',
-  room: 'section.room,.dlg-creep,.dlg-flag,.dlg-display-options',
+  map: '.__room-name,.--ui > .__owner,.--ui > .__stats,.--ui > .__sign,app-world-map-base,app-world-preferences,app-world-tooltip,.world-map,scw-shards,scw-shards-item,scw-shards-item-x,scw-shards-access,.shards,.lobby-world,.dlg-world-activation,.dlg-world-respawn,.choose-map',
+  room: '.room-message,.speed,section.room,.dlg-creep,.dlg-flag,.dlg-display-options',
   editor: '.editor-panel,.dlg-clone-branch',
-  dialog: '.modal-body.alert,.modal-footer,.modal-header,.dlg-name,app-dlg-alert',
+  dialog: '.modal-footer,.modal-header,.dlg-name,app-dlg-alert,app-dlg-confirm,app-alert,app-confirm,.dlg-select,.modal-body.alert',
   tip: '.tooltip-inner,.mat-tooltip,.mat-option-text,.mat-mdc-option .mdc-list-item__primary-text'
 };
 const screenSelector = Object.values(screenScopes).join(',');
-const excluded = 'code,pre,script,style,textarea,[contenteditable],.ace_editor,.editor,.console-messages-list,'+
+const excluded = 'app-seasons-post h3,app-seasons-post article,app-seasons-rating .__username,app-seasons-archive a span,app-nw-server-item .__name,app-power-creep ._name,._confirm.--save > div:first-child,'+
+  '.message-item,.message-text,.message-author,.messages-index .message,.messages-respondent h1,.profile-title h1,'+
+  '.account-auth-tokens__token-key,.account-auth-tokens__token-description,div.account-option .value,'+
+  '[ng\\:click*="unlink"] .value,[app\\:click-animated*="GitHubRepo"] .value,app-transaction-user-at-room,'+
+  'code,pre,script,style,[contenteditable],.ace_editor,.editor,.console-messages-list,'+
   '.console-message,.console-input,.memory-watch-value,.memory-segment-content,.memory-watch-editing .editor,'+
   '.branch-name,.controller-sign__text,.controller-sign__author,.__sign-author,.player-name,.username,'+
   '.room-decoration,[ng\\:if="Me()"][value],[ng-if="Me()"][value],.console-out,.console-in,.console-error,'+
@@ -32,7 +42,7 @@ const roomControls = 'label,button,md-button,md\\:button,.md-button,.md-label,.a
   '.room-controls,.room-message text,.history-no-data,.subscribe-error,'+
   '.history-info,.speed,.room-novice,.room-respawn,.room-disabled,.room-protected,.dlg-display-options,'+
   '.dlg-creep,.dlg-flag,.effects,.body-header,.invasion,.cursor,.room-decorations';
-const attributes = ['title','placeholder','aria-label','uib-tooltip','data-uib-tooltip'];
+const attributes = ['title','placeholder','aria-label','uib-tooltip','data-uib-tooltip','mattooltip','alt'];
 const normalizeSource = text => text.replace(/\s+/g,' ').trim();
 
 function attachScreens(keys, translate) {
@@ -55,6 +65,9 @@ function attachScreens(keys, translate) {
   }
   function allowed(el,group) {
     if (el.closest(excluded)) return false;
+    if (group === 'social' && el.closest('app-seasons-post') && !el.matches('footer,.__author')) return false;
+    if (group === 'account' && el.closest('.account-block.github .dropdown-menu,.account-block.github ui\\:drop-select')) return false;
+    if (group === 'account' && el.matches('a[href*="/profile/"],.account-block.github option,.account-block.github md-option')) return false;
     if (group === 'editor') return el.matches('a[role=tab],.nav-tabs a') ||
       (!!el.closest(editorSlots) && !el.closest('.module-item:not(.main) > span,.memory-watch-path,.memory-watch-expression input'));
     if (group === 'room') {
@@ -92,7 +105,11 @@ function attachScreens(keys, translate) {
       if (!id && document.querySelector('section.room,.editor-panel')) id=lookup('room',text)||lookup('editor',text);
     }
     if (!id && group === 'map' && el.closest('.__stats')) id=lookup('room',text)||lookup('map',text.replace(/:$/,''));
-    if (!id && group === 'dialog' && el.closest('.dlg-clone-branch')) id=lookup('editor',text);
+    if (!id && group === 'dialog') {
+      if (el.closest('.dlg-clone-branch')) id=lookup('editor',text);
+      if (el.closest('.dlg-select')) id=lookup('account',text);
+    }
+    if (!id && group==='tip' && document.querySelector('section.account,.account-block,.game-overview')) id=lookup('account',text);
     let replacement;
     if (id) {
       replacement=translate(id,raw);
@@ -127,7 +144,7 @@ function attachScreens(keys, translate) {
     const el = node.nodeType === 3 ? node.parentElement : node;
     if (!el || el.nodeType !== 1) return;
     if (node.nodeType === 3) {
-      if (allowed(el,group)) translateValue(node,'',group,el);
+      if (!el.matches('textarea') && allowed(el,group)) translateValue(node,'',group,el);
       return;
     }
     if (el.closest(excluded)) return;

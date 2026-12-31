@@ -8,10 +8,11 @@
 
 function Show-ScreepsStatus($Folder) {
     try {
+        Write-Host "Папка игры: $Folder"
         $status = Get-ScreepsStatus $Folder
         Write-Host "Steam Build: $($status.Build)    Версия клиента: $($status.Version)"
         if ($status.Managed) { Write-Host 'Русификатор установлен. Доступно повторное применение.' }
-        elseif ($status.Known) { Write-Host 'Исходный клиент. Доступна только изолированная сборка.' }
+        elseif ($status.Known) { Write-Host 'Исходный клиент. Можно установить русификатор.' }
         else { Write-Host 'Неизвестная версия, изменённый пакет или обновление. Установка недоступна.' }
     } catch { Write-Host "Проверка не выполнена. $($_.Exception.Message)" }
 }
@@ -20,10 +21,9 @@ Write-Host '=== Screeps — Russian Language ==='
 try { $folder = Find-Screeps } catch { $folder = $null }
 Show-ScreepsStatus $folder
 while ($true) {
-    Write-Host '[1] Обновить установленный русификатор'
+    Write-Host '[1] Установить или обновить русификатор'
     Write-Host '[2] Проверить совместимость'
     Write-Host '[3] Указать папку игры'
-    Write-Host '[4] Подготовить изолированную копию'
     Write-Host '[0] Выход'
     $choice = Read-Host 'Выберите действие'
     if ($null -eq $choice) { break }
@@ -33,10 +33,9 @@ while ($true) {
         '1' {
             try {
                 Update-ScreepsLanguage $folder
-            } catch { Write-Host "Обновление остановлено. $($_.Exception.Message)" }
+            } catch { Write-Host "Установка остановлена. $($_.Exception.Message)" }
         }
         '2' { Show-ScreepsStatus $folder }
-        '4' { try { Write-Host (New-ClientCopy $folder) } catch { Write-Host $_.Exception.Message } }
         '3' {
             $folder = (Read-Host 'Каталог Screeps').Trim().Trim('"')
             Show-ScreepsStatus $folder

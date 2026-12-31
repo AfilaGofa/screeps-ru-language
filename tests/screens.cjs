@@ -88,7 +88,38 @@ async function run(){
     assert.equal(await page.locator('section.room button').first().getAttribute('uib-tooltip'),'Строить');
     await page.evaluate(()=>document.querySelector('app-world-map-base').insertAdjacentHTML('beforeend','<label>Energy harvested</label>'));
     assert.equal(await page.locator('app-world-map-base > label').textContent(),'Добыто энергии');
+    const sample = '<app-power-creep><h6 class="_name">Save</h6><button>Upgrade</button></app-power-creep>'+
+      '<app-seasons>Rating</app-seasons><app-nw-server-item><div class="__name">Host</div><button>Connect</button></app-nw-server-item>'+
+      '<app-welcome>First time?</app-welcome><app-market>My orders</app-market>'+
+      '<app-inventory-section-header>Inventory</app-inventory-section-header><header class="navbar"><b>Mem:</b><i>Respawn</i></header>'+
+      '<section class="account"><label>Notifications</label><div class="account-option"><div class="value">World</div></div></section>'+
+      '<section class="messages-respondent"><div class="message-text">Send</div><button>Send</button><textarea placeholder="Enter new message..."></textarea></section>'+
+      '<div class="modal-body alert">Replace</div><div class="speed">Speed: 1 tick/s</div>'+
+      '<svg class="room-message"><text>Place your spawn</text></svg>'+
+      '<app-world-tooltip><div class="--ui"><div class="__room-name">Room W1N3</div><div class="__owner"><label>Reservation:</label></div>'+
+      '<div class="__stats"><label>Power enabled:</label></div><div class="__sign"><div class="__sign-text"><label>Sign:</label>Room</div></div></div></app-world-tooltip>';
+    assert.ok(data.dialogs.length>=4);
+    const original = await page.evaluate(({html,dialogs})=>{
+      const el=document.createElement('div');el.id='late';el.innerHTML=html;
+      for(const text of dialogs){
+        const prompt=document.createElement('div');
+        prompt.className='modal-body alert prompt';
+        prompt.textContent=text;
+        el.prepend(prompt);
+      }
+      document.body.append(el);return el.innerHTML;
+    },{html:sample,dialogs:data.dialogs});
+    const late=page.locator('#late');
+    for(const text of await late.locator('.prompt').allTextContents()) assert.match(text,/[а-я]/i);
+    const result=await late.textContent();
+    for(const word of ['SaveУлучшить','Рейтинг','HostПодключиться','Мои заявки','Инвентарь','Память','Возродиться','Уведомления','World','SendОтправить','Заменить','Скорость: 1 тик/с','Разместите спавн','Комната W1N3'])assert.ok(result.includes(word),result);
+    assert.doesNotMatch(result,/First time|Reservation|Power enabled|Sign:/);
+    assert.match(result,/Room$/);
+    assert.equal(await late.locator('textarea').getAttribute('placeholder'),'Введите сообщение…');
+    await late.locator('.speed').evaluate(el=>el.firstChild.data='Speed: 0.5 tick/s');
+    assert.equal(await late.locator('.speed').textContent(),'Скорость: 0.5 тик/с');
     await select('en');
+    assert.equal(await late.innerHTML(),original.replace('1 tick','0.5 tick'));
     assert.equal(await page.evaluate(()=>lessonNodes.every(e=>e.node.data===e.original)),true);
     assert.equal(await page.locator('.construction-available').first().textContent(),'Available: 8');
     assert.equal(await page.locator('app-world-map-base > label').textContent(),'Energy harvested');

@@ -1,4 +1,4 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
 . "$PSScriptRoot/../installer/discovery.ps1"
 . "$PSScriptRoot/../installer/compatibility.ps1"
@@ -12,6 +12,8 @@ try {
         }
     }
     $room = Read-ArchiveText $zip 'components/game/room/room.html'
-    $result = @{lessons=$lessons; room=$room}
+    $build = Read-ArchiveText $zip 'build.min.js'
+    $dialogs = @([regex]::Matches($build,'"(Your remote scripts have been changed\.|Your script will be saved,|The Controller in this room is already captured)[^"]+"') | ForEach-Object { $_.Value.Trim('"') } | Sort-Object -Unique)
+    $result = @{lessons=$lessons; room=$room; dialogs=$dialogs}
     [Console]::Write(($result | ConvertTo-Json -Compress))
 } finally { $zip.Dispose() }
