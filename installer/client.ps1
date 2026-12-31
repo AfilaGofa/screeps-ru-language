@@ -1,4 +1,4 @@
-﻿# V07: use the actual package format, but only publish into a fresh private workspace.
+﻿# Always rebuild from the untouched original.
 function Get-EntryDigest($Entry) {
     $stream = $Entry.Open()
     $sha = [Security.Cryptography.SHA256]::Create()
@@ -42,10 +42,10 @@ function New-ClientCopy([string]$Folder) {
     if (!$state.Known) { throw 'Неизвестная версия или изменённый пакет' }
     $source = Join-Path $Folder 'package.nw'
     $null = Get-PrivateDirectory 'backups'
-    $backupDir = Get-PrivateDirectory "backups/$($state.Hash)"
+    $backupDir = Get-PrivateDirectory "backups/$($state.Original)"
     $backup = Join-Path $backupDir 'package.nw'
-    if (![IO.File]::Exists($backup)) { [IO.File]::Copy($source,$backup) }
-    if ((Get-FileHash -LiteralPath $backup).Hash -ne $state.Hash) { throw 'Неверная резервная копия' }
+    if (!$state.Managed -and ![IO.File]::Exists($backup)) { [IO.File]::Copy($source,$backup) }
+    if ((Get-FileHash -LiteralPath $backup).Hash -ne $state.Original) { throw 'Неверная резервная копия' }
 
     $work = Get-PrivateDirectory '.work'
     $id = 'client-' + [guid]::NewGuid().ToString('N')
@@ -82,19 +82,19 @@ function New-ClientCopy([string]$Folder) {
         }
         if (!(Get-ChildItem -LiteralPath $languages -File)) { throw 'Нет языковых файлов' }
         Confirm-TrialClosed
-        if ((Get-FileHash -LiteralPath $package).Hash -ne $state.Hash -or !(Get-ScreepsStatus $Folder).Known) {
+        if ((Get-FileHash -LiteralPath $package).Hash -ne $state.Original -or !(Get-ScreepsStatus $Folder).Known) {
             throw 'Исходный клиент изменился во время подготовки'
         }
         [IO.File]::Replace($tmp,$package,$rollback)
         if ((Get-FileHash -LiteralPath $package).Hash -ne $after) { throw 'Ошибка итоговой проверки' }
         $record = [ordered]@{mode='offline-copy'; build=$state.Build; version=$state.Version
-            original=$state.Hash; installed=$after; unchanged=$count}
+            original=$state.Original; installed=$after; unchanged=$count}
         [IO.File]::WriteAllText("$dir/installation.json",($record | ConvertTo-Json),[Text.UTF8Encoding]::new($false))
         [IO.File]::Delete($rollback)
         Write-Host "Сверено неизменённых ресурсов: $count"
         return $dir
     } catch {
-        if ([IO.File]::Exists($rollback) -and (Get-FileHash -LiteralPath $rollback).Hash -eq $state.Hash -and
+        if ([IO.File]::Exists($rollback) -and (Get-FileHash -LiteralPath $rollback).Hash -eq $state.Original -and
             (Get-FileHash -LiteralPath $package).Hash -eq $after) {
             [IO.File]::Replace($rollback,$package,"$dir/failed.tmp")
         }

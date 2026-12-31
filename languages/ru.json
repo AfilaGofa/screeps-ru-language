@@ -13,6 +13,22 @@
     "menu.news": "Новости",
     "menu.language": "Язык",
     "simulation.title": "Комната симуляции",
-    "simulation.leave": "Выйти из симуляции"
+    "simulation.leave": "Выйти из симуляции",
+    "menu.inventory": "Инвентарь",
+    "menu.market": "Рынок",
+    "menu.switchSeason": "Перейти в сезонный мир",
+    "menu.switchPersistent": "Перейти в постоянный мир",
+    "menu.season": "Сезонный мир",
+    "menu.persistent": "Постоянный мир",
+    "menu.switch": "Перейти в",
+    "menu.sale": "Акция!",
+    "menu.new": "Новое!",
+    "menu.terms": "Условия использования",
+    "menu.privacy": "Политика конфиденциальности",
+    "menu.report": "Сообщить о проблеме",
+    "menu.ptr": "Тестовый мир",
+    "menu.chronicle": "Хроника",
+    "menu.seasonChronicle": "Хроника сезона",
+    "menu.navigation": "Главное меню"
   }
 }

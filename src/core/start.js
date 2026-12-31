@@ -8,7 +8,7 @@ function start(keys, files) {
     const saved = localStorage.getItem(storage);
     if (catalog.languages.has(saved)) code = saved;
   } catch {}
-  const translate = id => catalog.text(code,id,keys[id].source);
+  const translate = (id,source=keys[id].source) => catalog.text(code,id,source);
   const menu = createMenu(catalog, next => {
     code = next;
     try { localStorage.setItem(storage,code); } catch {}
@@ -19,6 +19,7 @@ function start(keys, files) {
   const adapters = attachAdapters(keys,translate,menu.box);
   window[handle] = {stop() {
     code = 'en';
+    menu.close();
     adapters.close();
     try { localStorage.removeItem(storage); } catch {}
     delete window[handle];

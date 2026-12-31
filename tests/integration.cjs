@@ -20,7 +20,13 @@ async function run(){
       '<!doctype html><main><div ng-if="visible" class="simulation">'+
       '<button class="aside-block-header" ng-click="clicks.value=clicks.value+1"><i></i>{{heading}}</button>'+
       '<button ng-href="#!/sim">Leave simulation</button></div></main>'+
-      '<app-menu><a class="menu__item"><div class="--column"><div>Change server</div></div></a></app-menu>'}));
+      '<app-menu><nav aria-label="Main Navigation"><ol>'+
+      '<li><a class="menu__item">Inventory<div class="__badge">sale!</div></a></li>'+
+      '<li><a class="menu__item">Market</a></li>'+
+      '<li><div class="__template"><app-compile-content><span>Persistent world:</span> <b>shard3</b></app-compile-content></div></li>'+
+      '<li><button class="menu__item">Switch to Season world</button></li>'+
+      '<li><a class="menu__item"><div class="--column"><div>Change server</div></div></a></li>'+
+      '</ol></nav><footer><a class="menu__item">Terms of Service</a><a class="menu__item">Privacy policy</a></footer></app-menu>'}));
     await page.goto('http://fixture.invalid/');
     await page.addScriptTag({content:angular});
     const packs = {'ru.json':fs.readFileSync(path.join(path.dirname(file),'languages/ru.json'),'utf8'),
@@ -37,6 +43,12 @@ async function run(){
         readFileSync:p=>new TextEncoder().encode(packs[p.split('/').pop()])
       };
     },packs);
+    await page.evaluate(()=>{
+      window.closeCount=0;
+      document.addEventListener('click',()=>window.closeCount++,true);
+      document.querySelector('app-menu').addEventListener('click',()=>window.closeCount++);
+    });
+    await page.addStyleTag({path:'src/ui/menu.css'});
     await page.addScriptTag({path:file});
     await page.addScriptTag({path:file});
     const toggle = page.locator('.ru-selector > button');
@@ -47,10 +59,20 @@ async function run(){
       await toggle.click();
       await page.locator('.ru-selector [lang='+code+']').click();
     }
+    assert.equal(await toggle.evaluate(b=>getComputedStyle(b).color),'rgba(236, 239, 255, 0.8)');
     await select('xx');
     assert.equal(await toggle.textContent(),'<b>Test</b>');
     assert.equal(await toggle.locator('b').count(),0);
     await select('ru');
+    assert.equal(await page.evaluate(()=>window.closeCount),0);
+    assert.equal(await toggle.evaluate(b=>b.matches(':focus')),true);
+    assert.deepEqual(await page.locator('footer a').allTextContents(),['Условия использования','Политика конфиденциальности']);
+    assert.deepEqual(await page.locator('ol > li:not(.ru-selector)').allTextContents(),
+      ['ИнвентарьАкция!','Рынок','Постоянный мир: shard3','Перейти в сезонный мир','Сменить сервер']);
+    await page.locator('.__badge').evaluate(b=>{b.textContent='NEW!'});
+    assert.equal(await page.locator('.__badge').textContent(),'Новое!');
+    await page.getByText('Рынок',{exact:true}).click();
+    assert.equal(await page.evaluate(()=>window.closeCount),2);
     assert.equal(await header.innerText(),'Комната симуляции');
     await header.click();
     assert.equal(await page.evaluate(()=>fixture.clicks.value),1);
@@ -62,10 +84,15 @@ async function run(){
     });
     await page.getByText('Комната симуляции').waitFor();
     assert.equal(await header.locator('i').count(),1);
+    const clicks = await page.evaluate(()=>window.closeCount);
     await select('en');
+    assert.equal(await page.evaluate(()=>window.closeCount),clicks);
+    assert.equal(await page.locator('.__badge').textContent(),'NEW!');
+    assert.equal(await page.locator('.__template').textContent(),'Persistent world: shard3');
     assert.equal(await header.innerText(),'Simulation Room');
     assert.deepEqual(errors,[]);
     console.log('AngularJS panel and packaged bootstrap PASS');
+    await require('./angular-menu.cjs')(browser,file,process.argv[3]);
   } finally {await browser.close()}
 }
 run().catch(e=>{console.error(e);process.exitCode=1});

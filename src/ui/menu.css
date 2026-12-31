@@ -1,6 +1,19 @@
-.ru-selector button {display:block;width:100%;font:inherit;color:inherit;background:transparent;border:0;text-align:left;cursor:pointer;padding:10px 16px;overflow-wrap:anywhere}
-.ru-selector button:hover {background:rgba(255,255,255,.07)}
-.ru-selector [lang] {padding-left:28px}
-.ru-selector [aria-pressed=true]::after {content:' ✓'}
-.ru-selector > div {max-height:35vh;overflow:auto}
-.ru-selector > div[hidden] {display:none}
+app-menu .ru-selector {list-style:none;flex:none;position:relative;max-width:220px}
+app-menu .ru-selector button.menu__item {
+  display:flex;align-items:center;width:100%;min-height:42px;box-sizing:border-box;
+  background:transparent;border:none;text-align:left;cursor:pointer;
+  font:inherit;color:rgba(236,239,255,.8);padding:6px 0 6px 50px;
+  overflow-wrap:anywhere;transition:color .2s ease-out
+}
+app-menu .ru-selector button.menu__item:hover,
+app-menu .ru-selector button.menu__item:focus {color:#5973ff}
+app-menu .ru-selector [lang].menu__item {box-sizing:border-box;padding-left:66px;min-height:42px}
+app-menu .ru-selector [aria-pressed=true]::after {content:'✓';margin-left:8px}
+app-menu .ru-selector > div {max-height:35vh;overflow:auto}
+app-menu .ru-selector > div[hidden] {display:none}
+app-menu footer.srl-wrap {flex-wrap:wrap;white-space:normal;flex-shrink:0}
+app-menu footer.srl-wrap a.menu__item {white-space:normal;max-width:100%;height:auto;max-height:none;min-height:20px}
+app-menu footer.srl-wrap a.menu__item + a::before {display:none}
+app-menu .menu__item.srl-wrap {max-height:none;white-space:normal}
+app-menu .menu__item.srl-wrap .__badge {flex-shrink:0}
+app-menu .menu__item.srl-wrap .--column {min-width:0;overflow-wrap:anywhere}

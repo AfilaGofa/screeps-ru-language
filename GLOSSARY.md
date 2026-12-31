@@ -33,6 +33,12 @@
 | Commit | Отправить код |
 | Language | Язык |
 | News | Новости |
+| SALE! | Акция! |
+| NEW! | Новое! |
+| Terms of Service | Условия использования |
+| Privacy policy | Политика конфиденциальности |
+| Report a problem | Сообщить о проблеме |
+| Public Test Realm | Тестовый мир |
 | Construct (подсказка действия) | Строить |
 
 Simulation Room и Simulation room имеют один перевод. Spawn здесь обозначает сооружение, Commit — действие в редакторе. Идентификаторы API остаются без изменений.

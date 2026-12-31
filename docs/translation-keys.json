@@ -38,5 +38,69 @@
   "simulation.leave": {
     "source": "Leave simulation",
     "context": "Действие выхода из симуляции"
+  },
+  "menu.inventory": {
+    "source": "Inventory",
+    "context": "Переход к инвентарю"
+  },
+  "menu.market": {
+    "source": "Market",
+    "context": "Переход на рынок"
+  },
+  "menu.switchSeason": {
+    "source": "Switch to Season world",
+    "context": "Действие смены мира"
+  },
+  "menu.switchPersistent": {
+    "source": "Switch to Persistent world",
+    "context": "Вернуться в основной мир"
+  },
+  "menu.season": {
+    "source": "Season world",
+    "context": "Название мира, может предшествовать номеру сезона"
+  },
+  "menu.persistent": {
+    "source": "Persistent world",
+    "context": "Подпись текущего мира"
+  },
+  "menu.switch": {
+    "source": "Switch to",
+    "context": "Начало действия перед отдельным названием мира"
+  },
+  "menu.sale": {
+    "source": "sale!",
+    "context": "Короткая отметка скидки, регистр задаёт интерфейс"
+  },
+  "menu.new": {
+    "source": "new!",
+    "context": "Короткая отметка обновления"
+  },
+  "menu.terms": {
+    "source": "Terms of Service",
+    "context": "Ссылка на условия сервиса"
+  },
+  "menu.privacy": {
+    "source": "Privacy policy",
+    "context": "Ссылка на правила обработки данных"
+  },
+  "menu.report": {
+    "source": "Report a problem",
+    "context": "Обращение в поддержку"
+  },
+  "menu.ptr": {
+    "source": "Public Test Realm",
+    "context": "Публичная тестовая среда"
+  },
+  "menu.chronicle": {
+    "source": "Chronicle",
+    "context": "Сезонная хроника"
+  },
+  "menu.seasonChronicle": {
+    "source": "Season Chronicle",
+    "context": "Переход к хронике сезона"
+  },
+  "menu.navigation": {
+    "source": "Main Navigation",
+    "context": "Доступное имя навигации"
   }
 }

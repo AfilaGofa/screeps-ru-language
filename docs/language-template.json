@@ -13,6 +13,22 @@
     "menu.news": "News",
     "menu.language": "Language",
     "simulation.title": "Simulation Room",
-    "simulation.leave": "Leave simulation"
+    "simulation.leave": "Leave simulation",
+    "menu.inventory": "Inventory",
+    "menu.market": "Market",
+    "menu.switchSeason": "Switch to Season world",
+    "menu.switchPersistent": "Switch to Persistent world",
+    "menu.season": "Season world",
+    "menu.persistent": "Persistent world",
+    "menu.switch": "Switch to",
+    "menu.sale": "sale!",
+    "menu.new": "new!",
+    "menu.terms": "Terms of Service",
+    "menu.privacy": "Privacy policy",
+    "menu.report": "Report a problem",
+    "menu.ptr": "Public Test Realm",
+    "menu.chronicle": "Chronicle",
+    "menu.seasonChronicle": "Season Chronicle",
+    "menu.navigation": "Main Navigation"
   }
 }
