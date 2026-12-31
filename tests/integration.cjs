@@ -68,7 +68,7 @@ async function run(){
     assert.equal(await toggle.evaluate(b=>b.matches(':focus')),true);
     assert.deepEqual(await page.locator('footer a').allTextContents(),['Условия использования','Политика конфиденциальности']);
     assert.deepEqual(await page.locator('ol > li:not(.ru-selector)').allTextContents(),
-      ['ИнвентарьАкция!','Рынок','Постоянный мир: shard3','Перейти в сезонный мир','Сменить сервер']);
+      ['ИнвентарьАкция!','Рынок','Постоянный мир: shard3','В сезонный мир','Сменить сервер']);
     await page.locator('.__badge').evaluate(b=>{b.textContent='NEW!'});
     assert.equal(await page.locator('.__badge').textContent(),'Новое!');
     await page.getByText('Рынок',{exact:true}).click();

@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 const keys = require('../docs/translation-keys.json');
+assert.equal(new Set(Object.keys(keys).map(key=>key.toLowerCase())).size,Object.keys(keys).length);
 const template = require('../docs/language-template.json');
 const context = {TextDecoder};
 vm.runInNewContext(fs.readFileSync('src/core/catalog.js','utf8'),context);
@@ -28,7 +29,18 @@ assert.equal(other.text('xx','menu.messages','Messages'),'Messages');
 assert.equal(other.text('en','menu.world','World'),'World');
 const modules = require('../src/modules.json').map(f=>fs.readFileSync('src/'+f,'utf8')).join('\n');
 const used = new Set([...modules.matchAll(/'(menu\.\w+|simulation\.\w+)'/g)].map(m=>m[1]));
-assert.deepEqual([...used].sort(),Object.keys(keys).sort());
+const screens = {};
+vm.runInNewContext(modules+'; this.groups=screenScopes',screens);
+const identifiers=new Set();
+for(const [id,entry] of Object.entries(keys)){
+  if(used.has(id)) continue;
+  const group=id.split('.')[0];
+  assert.ok(screens.groups[group],id);
+  const token=group+':'+(entry.match||screens.signature(entry.source));
+  assert.ok(!identifiers.has(token),id);
+  identifiers.add(token);
+}
+for(const id of used) assert.ok(keys[id],id);
 const fake = {
   readdirSync:()=>['xx.json','de.json','fr.json','bad.js'].map(name=>({name,isFile:()=>true})),
   statSync:()=>({size:100}),

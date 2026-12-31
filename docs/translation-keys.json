@@ -102,5 +102,3985 @@
   "menu.navigation": {
     "source": "Main Navigation",
     "context": "Доступное имя навигации"
+  },
+  "modes.publicTestRealm": {
+    "source": "Public Test Realm",
+    "context": "Выбор режима"
+  },
+  "modes.enter": {
+    "source": "Enter",
+    "context": "Выбор режима"
+  },
+  "modes.unlockCpuFor7Days": {
+    "source": "Unlock CPU for 7 days",
+    "context": "Выбор режима"
+  },
+  "modes.learnMore": {
+    "source": "Learn more",
+    "context": "Выбор режима"
+  },
+  "modes.persistentWorld": {
+    "source": "Persistent World",
+    "context": "Выбор режима"
+  },
+  "modes.developYourColonyAndMakeYourMark": {
+    "source": "Develop your colony and make your mark",
+    "context": "Выбор режима"
+  },
+  "modes.text4snzdh": {
+    "source": "огромного мира, который живёт непрерывно.",
+    "context": "Выбор режима",
+    "match": "46-4snzdh"
+  },
+  "modes.text1rrmfil": {
+    "source": "Чтобы начать игру в постоянном мире, нужна лицензия Steam или полный доступ к CPU.",
+    "context": "Выбор режима",
+    "match": "87-1rrmfil"
+  },
+  "modes.steamLicense": {
+    "source": "Steam license",
+    "context": "Выбор режима"
+  },
+  "modes.text1f6x6lb": {
+    "source": "Бессрочная лицензия Steam даёт 20 единиц CPU",
+    "context": "Выбор режима",
+    "match": "61-1f6x6lb"
+  },
+  "modes.cpuUnlocks": {
+    "source": "CPU Unlocks",
+    "context": "Выбор режима"
+  },
+  "modes.text1i8dz7c": {
+    "source": "Каждая открывает полный доступ к CPU на сутки",
+    "context": "Выбор режима",
+    "match": "42-1i8dz7c"
+  },
+  "modes.seasonalWorld": {
+    "source": "Seasonal World",
+    "context": "Выбор режима"
+  },
+  "modes.startFromACleanSlate": {
+    "source": "Start from a clean slate",
+    "context": "Выбор режима"
+  },
+  "modes.onEqualFootingWithOtherPlayers": {
+    "source": "on equal footing with other players",
+    "context": "Выбор режима"
+  },
+  "modes.andCompeteForValuableRewards": {
+    "source": "and compete for valuable rewards.",
+    "context": "Выбор режима"
+  },
+  "modes.startsIn": {
+    "source": "Starts in",
+    "context": "Выбор режима"
+  },
+  "modes.theNextSeasonIs": {
+    "source": "The next season is",
+    "context": "Выбор режима"
+  },
+  "modes.comingSoon": {
+    "source": "coming soon!",
+    "context": "Выбор режима"
+  },
+  "modes.left": {
+    "source": "left",
+    "context": "Выбор режима"
+  },
+  "modes.viewDetails": {
+    "source": "View details",
+    "context": "Выбор режима"
+  },
+  "modes.season1": {
+    "source": "Season #1",
+    "context": "Выбор режима"
+  },
+  "modes.december12020February12021": {
+    "source": "(December 1, 2020 — February 1, 2021)",
+    "context": "Выбор режима"
+  },
+  "modes.textnc0d57": {
+    "source": "В начале сезона создаётся пустой мир. У всех игроков GCL и GPL равны 1, а лимит CPU равен 100. В комнатах время от времени появляются случайные ресурсы. Чтобы заработать очки, доставляйте их в особые сооружения в комнатах на перекрёстках. Сначала придётся пробиться через мощные стены вокруг этих сооружений. Сезонные награды получат игроки, собравшие больше всего ресурсов.",
+    "context": "Выбор режима",
+    "match": "438-nc0d57"
+  },
+  "modes.rewards": {
+    "source": "Rewards",
+    "context": "Выбор режима"
+  },
+  "modes.accessKeys": {
+    "source": "Access Keys",
+    "context": "Выбор режима"
+  },
+  "modes.pixels": {
+    "source": "Pixels",
+    "context": "Выбор режима"
+  },
+  "modes.seasonWallFloorDecoration": {
+    "source": "Season Wall+Floor Decoration",
+    "context": "Выбор режима"
+  },
+  "modes.seasonControllerDecoration": {
+    "source": "Season Controller Decoration",
+    "context": "Выбор режима"
+  },
+  "modes.seasonGraffitiDecoration": {
+    "source": "Season Graffiti Decoration",
+    "context": "Выбор режима"
+  },
+  "modes.seasonAccessCost": {
+    "source": "Season access cost",
+    "context": "Выбор режима"
+  },
+  "modes.current": {
+    "source": "current",
+    "context": "Выбор режима"
+  },
+  "modes.current_1dw4k8q": {
+    "source": "Current",
+    "context": "Выбор режима"
+  },
+  "modes.accessKey": {
+    "source": "Access Key",
+    "context": "Выбор режима"
+  },
+  "modes.unlockCpuInPtrActivated": {
+    "source": "Unlock CPU in PTR activated",
+    "context": "Выбор режима"
+  },
+  "modes.activate": {
+    "source": "Activate",
+    "context": "Выбор режима"
+  },
+  "modes.seasonalServer": {
+    "source": "Seasonal server",
+    "context": "Выбор режима"
+  },
+  "modes.getAccess": {
+    "source": "Get Access",
+    "context": "Выбор режима"
+  },
+  "modes.seasonWorld": {
+    "source": "Season world",
+    "context": "Выбор режима"
+  },
+  "modes.comingSoon_14ho4vt": {
+    "source": "Coming soon",
+    "context": "Выбор режима"
+  },
+  "modes.loading": {
+    "source": "Loading...",
+    "context": "Выбор режима"
+  },
+  "sim.loadingReplay": {
+    "source": "Loading replay...",
+    "context": "Симуляция"
+  },
+  "sim.replayNotFound": {
+    "source": "Replay not found",
+    "context": "Симуляция"
+  },
+  "sim.roomNotFound": {
+    "source": "Room not found",
+    "context": "Симуляция"
+  },
+  "sim.text1fdalk5": {
+    "source": "Сражайтесь за энергию и очки на небольшой арене.",
+    "context": "Симуляция",
+    "match": "71-1fdalk5"
+  },
+  "sim.yourRank": {
+    "source": "YOUR RANK",
+    "context": "Симуляция"
+  },
+  "sim.season": {
+    "source": "Season:",
+    "context": "Симуляция"
+  },
+  "sim.searchByName": {
+    "source": "Search by name",
+    "context": "Симуляция"
+  },
+  "sim.rank": {
+    "source": "Rank",
+    "context": "Симуляция"
+  },
+  "sim.player": {
+    "source": "Player",
+    "context": "Симуляция"
+  },
+  "sim.score": {
+    "source": "Score",
+    "context": "Симуляция"
+  },
+  "sim.noResultsYet": {
+    "source": "No results yet",
+    "context": "Симуляция"
+  },
+  "sim.firstPage": {
+    "source": "First page",
+    "context": "Симуляция"
+  },
+  "sim.previousPage": {
+    "source": "Previous page",
+    "context": "Симуляция"
+  },
+  "sim.nextPage": {
+    "source": "Next page",
+    "context": "Симуляция"
+  },
+  "sim.lastPage": {
+    "source": "Last page",
+    "context": "Симуляция"
+  },
+  "sim.world": {
+    "source": "World",
+    "context": "Симуляция"
+  },
+  "sim.textkdlch3": {
+    "source": "Займите территорию в огромном, постоянно растущем мире. Развивайте колонию и соперничайте с другими игроками за контроль над территориями.",
+    "context": "Симуляция",
+    "match": "157-kdlch3"
+  },
+  "sim.earlyPreviewStartsOnMay20": {
+    "source": "EARLY PREVIEW STARTS ON MAY 20",
+    "context": "Симуляция"
+  },
+  "sim.survival": {
+    "source": "Survival",
+    "context": "Симуляция"
+  },
+  "sim.text5datro": {
+    "source": "Отражайте волны атак крипов под управлением компьютера и продержитесь как можно дольше.",
+    "context": "Симуляция",
+    "match": "75-5datro"
+  },
+  "sim.temporarilyDisabled": {
+    "source": "Temporarily disabled",
+    "context": "Симуляция"
+  },
+  "sim.duel": {
+    "source": "Duel",
+    "context": "Симуляция"
+  },
+  "sim.textzbei6l": {
+    "source": "Сразитесь со случайным соперником один на один до победы.",
+    "context": "Симуляция",
+    "match": "65-zbei6l"
+  },
+  "sim.inDevelopment": {
+    "source": "In Development",
+    "context": "Симуляция"
+  },
+  "sim.powerRank": {
+    "source": "Power Rank",
+    "context": "Симуляция"
+  },
+  "sim.text1252w5c": {
+    "source": "Рейтинг по количеству силы за месяц. Очки начисляются за переработку силы в спавнах силы.",
+    "context": "Симуляция",
+    "match": "113-1252w5c"
+  },
+  "sim.text731hxw": {
+    "source": "В конце месяца рейтинг обнуляется.",
+    "context": "Симуляция",
+    "match": "44-731hxw"
+  },
+  "sim.learnMore": {
+    "source": "Learn more",
+    "context": "Симуляция"
+  },
+  "sim.powerPoints": {
+    "source": "Power points",
+    "context": "Симуляция"
+  },
+  "sim.text1vmy5qp": {
+    "source": "Отражайте волны атак компьютерных крипов и продержитесь как можно дольше.",
+    "context": "Симуляция",
+    "match": "85-1vmy5qp"
+  },
+  "sim.viewReplay": {
+    "source": "View replay",
+    "context": "Симуляция"
+  },
+  "sim.justGettingStarted": {
+    "source": "Just getting started?",
+    "context": "Симуляция"
+  },
+  "sim.startTutorial": {
+    "source": "Start tutorial",
+    "context": "Симуляция"
+  },
+  "sim.simulationMode": {
+    "source": "Simulation mode",
+    "context": "Симуляция"
+  },
+  "sim.textea9btq": {
+    "source": "Скрипт выполняется на вашем компьютере, поэтому вы можете приостанавливать его и отлаживать.",
+    "context": "Симуляция",
+    "match": "113-ea9btq"
+  },
+  "sim.tutorial": {
+    "source": "Tutorial",
+    "context": "Симуляция"
+  },
+  "sim.learnBasicGameConceptsStepByStep": {
+    "source": "Learn basic game concepts step by step.",
+    "context": "Симуляция"
+  },
+  "sim.viewScriptsOnGithub": {
+    "source": "View scripts on GitHub",
+    "context": "Симуляция"
+  },
+  "sim.training": {
+    "source": "Training",
+    "context": "Симуляция"
+  },
+  "sim.tryYourScriptsInASimulatedRoom": {
+    "source": "Try your scripts in a simulated room",
+    "context": "Симуляция"
+  },
+  "sim.withThePredefinedLayout": {
+    "source": "with the predefined layout.",
+    "context": "Симуляция"
+  },
+  "sim.custom": {
+    "source": "Custom",
+    "context": "Симуляция"
+  },
+  "sim.text15j8saz": {
+    "source": "Изменяйте рельеф, создавайте любые объекты и проверяйте скрипты, управляя сразу двумя виртуальными игроками.",
+    "context": "Симуляция",
+    "match": "104-15j8saz"
+  },
+  "sim.donTKnowHowToCodeInJavascript": {
+    "source": "Don't know how to code in JavaScript?",
+    "context": "Симуляция"
+  },
+  "sim.checkOutThisFreeInteractiveCourse": {
+    "source": "Check out this free interactive course!",
+    "context": "Симуляция"
+  },
+  "sim.gameUiAndBasicScripting": {
+    "source": "Game UI and basic scripting",
+    "context": "Симуляция"
+  },
+  "sim.upgradingController": {
+    "source": "Upgrading controller",
+    "context": "Симуляция"
+  },
+  "sim.buildingStructures": {
+    "source": "Building structures",
+    "context": "Симуляция"
+  },
+  "sim.autoSpawningCreeps": {
+    "source": "Auto-spawning creeps",
+    "context": "Симуляция"
+  },
+  "sim.defendingYourRoom": {
+    "source": "Defending your room",
+    "context": "Симуляция"
+  },
+  "sim.start": {
+    "source": "Start",
+    "context": "Симуляция"
+  },
+  "sim.continue": {
+    "source": "Continue",
+    "context": "Симуляция"
+  },
+  "sim.back": {
+    "source": "Back",
+    "context": "Симуляция"
+  },
+  "sim.next": {
+    "source": "Next",
+    "context": "Симуляция"
+  },
+  "sim.close": {
+    "source": "Close",
+    "context": "Симуляция"
+  },
+  "map.selectMap": {
+    "source": "Select Map",
+    "context": "Карта и шарды"
+  },
+  "map.theWorldModeActivation": {
+    "source": "The World Mode activation",
+    "context": "Карта и шарды"
+  },
+  "map.textrrsgip": {
+    "source": "Мировой режим находится в закрытом раннем доступе.",
+    "context": "Карта и шарды",
+    "match": "53-rrsgip"
+  },
+  "map.text13yd85d": {
+    "source": "Введите код активации, чтобы начать игру:",
+    "context": "Карта и шарды",
+    "match": "73-13yd85d"
+  },
+  "map.otherwisePleaseFillInThe": {
+    "source": "Otherwise, please fill in the",
+    "context": "Карта и шарды"
+  },
+  "map.requestForm": {
+    "source": "request form",
+    "context": "Карта и шарды"
+  },
+  "map.text2yx4v9": {
+    "source": "— мы пригласим новых игроков по мере расширения серверов.",
+    "context": "Карта и шарды",
+    "match": "51-2yx4v9"
+  },
+  "map.text1n0g7a4": {
+    "source": "Цель раннего доступа — проверить и отладить игру до публичного запуска. Сообщайте о найденных ошибках.",
+    "context": "Карта и шарды",
+    "match": "159-1n0g7a4"
+  },
+  "map.texto43fn4": {
+    "source": "Перед публичным запуском все данные мира будут сброшены.",
+    "context": "Карта и шарды",
+    "match": "97-o43fn4"
+  },
+  "map.cancel": {
+    "source": "Cancel",
+    "context": "Карта и шарды"
+  },
+  "map.ok": {
+    "source": "OK",
+    "context": "Карта и шарды"
+  },
+  "map.code": {
+    "source": "Code",
+    "context": "Карта и шарды"
+  },
+  "map.expansionRank": {
+    "source": "Expansion Rank",
+    "context": "Карта и шарды"
+  },
+  "map.texttb0m1r": {
+    "source": "Рейтинг расширения владений за месяц. Очки начисляются за улучшение любого вашего контроллера.",
+    "context": "Карта и шарды",
+    "match": "114-tb0m1r"
+  },
+  "map.text731hxw": {
+    "source": "В конце месяца рейтинг обнуляется.",
+    "context": "Карта и шарды",
+    "match": "44-731hxw"
+  },
+  "map.yourRank": {
+    "source": "YOUR RANK",
+    "context": "Карта и шарды"
+  },
+  "map.searchByName": {
+    "source": "Search by name",
+    "context": "Карта и шарды"
+  },
+  "map.rank": {
+    "source": "Rank",
+    "context": "Карта и шарды"
+  },
+  "map.player": {
+    "source": "Player",
+    "context": "Карта и шарды"
+  },
+  "map.controlPoints": {
+    "source": "Control points",
+    "context": "Карта и шарды"
+  },
+  "map.noResultsYet": {
+    "source": "No results yet",
+    "context": "Карта и шарды"
+  },
+  "map.firstPage": {
+    "source": "First page",
+    "context": "Карта и шарды"
+  },
+  "map.previousPage": {
+    "source": "Previous page",
+    "context": "Карта и шарды"
+  },
+  "map.nextPage": {
+    "source": "Next page",
+    "context": "Карта и шарды"
+  },
+  "map.lastPage": {
+    "source": "Last page",
+    "context": "Карта и шарды"
+  },
+  "map.shards": {
+    "source": "Shards",
+    "context": "Карта и шарды"
+  },
+  "map.texttsfx1d": {
+    "source": "Шарды изолированы друг от друга. Ваш код выполняется на каждом отдельно, а крипы могут переходить между ними через особые порталы.",
+    "context": "Карта и шарды",
+    "match": "130-tsfx1d"
+  },
+  "map.learnMore": {
+    "source": "Learn more",
+    "context": "Карта и шарды"
+  },
+  "map.claimableRooms": {
+    "source": "claimable rooms",
+    "context": "Карта и шарды"
+  },
+  "map.activePlayers": {
+    "source": "active players",
+    "context": "Карта и шарды"
+  },
+  "map.s": {
+    "source": "s",
+    "context": "Карта и шарды"
+  },
+  "map.avgTickDuration": {
+    "source": "avg tick duration",
+    "context": "Карта и шарды"
+  },
+  "map.no": {
+    "source": "No",
+    "context": "Карта и шарды"
+  },
+  "map.cpuLimit": {
+    "source": "CPU limit",
+    "context": "Карта и шарды"
+  },
+  "map.cpuAssigned": {
+    "source": "CPU assigned",
+    "context": "Карта и шарды"
+  },
+  "map.reAssignCpu": {
+    "source": "Re-assign CPU",
+    "context": "Карта и шарды"
+  },
+  "map.unusedCpuLeft": {
+    "source": "Unused CPU left:",
+    "context": "Карта и шарды"
+  },
+  "map.saveCpu": {
+    "source": "Save CPU",
+    "context": "Карта и шарды"
+  },
+  "map.2xFasterTicks": {
+    "source": "2x faster ticks",
+    "context": "Карта и шарды"
+  },
+  "map.ticksPerHour": {
+    "source": "ticks per hour",
+    "context": "Карта и шарды"
+  },
+  "map.no_ia9g3e": {
+    "source": "NO",
+    "context": "Карта и шарды"
+  },
+  "map.left": {
+    "source": "left",
+    "context": "Карта и шарды"
+  },
+  "map.30Days": {
+    "source": "/ 30 days",
+    "context": "Карта и шарды"
+  },
+  "map.extend": {
+    "source": "Extend",
+    "context": "Карта и шарды"
+  },
+  "map.unlimitedAccess": {
+    "source": "Unlimited access",
+    "context": "Карта и шарды"
+  },
+  "map.youHaveExceededShardCpuLimit": {
+    "source": "You have exceeded shard CPU limit",
+    "context": "Карта и шарды"
+  },
+  "map.text1vscr4u": {
+    "source": "Шарды изолированы друг от друга. На каждом ваш код выполняется отдельно.",
+    "context": "Карта и шарды",
+    "match": "71-1vscr4u"
+  },
+  "map.text1bgkxqe": {
+    "source": "Крипы могут переходить между ними через особые порталы.",
+    "context": "Карта и шарды",
+    "match": "58-1bgkxqe"
+  },
+  "map.display": {
+    "source": "Display",
+    "context": "Карта и шарды"
+  },
+  "map.forTheLast": {
+    "source": "for the last",
+    "context": "Карта и шарды"
+  },
+  "map.switchToTheOldMap": {
+    "source": "Switch to the old map",
+    "context": "Карта и шарды"
+  },
+  "map.selectYourRoom": {
+    "source": "Select your room",
+    "context": "Карта и шарды"
+  },
+  "map.anotherArea": {
+    "source": "Another area",
+    "context": "Карта и шарды"
+  },
+  "map.randomRoom": {
+    "source": "Random Room",
+    "context": "Карта и шарды"
+  },
+  "map.changeShard": {
+    "source": "Change shard",
+    "context": "Карта и шарды"
+  },
+  "map.searchByRoomOrPlayerName": {
+    "source": "Search by room or player name...",
+    "context": "Карта и шарды"
+  },
+  "map.settings": {
+    "source": "Settings",
+    "context": "Карта и шарды"
+  },
+  "map.preferences": {
+    "source": "Preferences",
+    "context": "Карта и шарды"
+  },
+  "map.showRoomObjects": {
+    "source": "Show room objects",
+    "context": "Карта и шарды"
+  },
+  "map.unitsColor": {
+    "source": "Units color",
+    "context": "Карта и шарды"
+  },
+  "map.showMapVisuals": {
+    "source": "Show map visuals",
+    "context": "Карта и шарды"
+  },
+  "map.respawnAndNoviceAreas": {
+    "source": "Respawn and Novice Areas",
+    "context": "Карта и шарды"
+  },
+  "map.highlight": {
+    "source": "Highlight",
+    "context": "Карта и шарды"
+  },
+  "map.room": {
+    "source": "Room",
+    "context": "Карта и шарды"
+  },
+  "map.safeMode": {
+    "source": "Safe mode",
+    "context": "Карта и шарды"
+  },
+  "map.noviceArea": {
+    "source": "Novice area (",
+    "context": "Карта и шарды"
+  },
+  "map.daysLeft": {
+    "source": "days left)",
+    "context": "Карта и шарды"
+  },
+  "map.respawnArea": {
+    "source": "Respawn area (",
+    "context": "Карта и шарды"
+  },
+  "map.notAvailable": {
+    "source": "Not available",
+    "context": "Карта и шарды"
+  },
+  "map.notAvailable_1ymtsbp": {
+    "source": "Not available (",
+    "context": "Карта и шарды"
+  },
+  "map.owner": {
+    "source": "Owner:",
+    "context": "Карта и шарды"
+  },
+  "map.none": {
+    "source": "None",
+    "context": "Карта и шарды"
+  },
+  "map.reservation": {
+    "source": "Reservation:",
+    "context": "Карта и шарды"
+  },
+  "map.powerEnabled": {
+    "source": "Power enabled:",
+    "context": "Карта и шарды"
+  },
+  "map.mineral": {
+    "source": "Mineral:",
+    "context": "Карта и шарды"
+  },
+  "map.density": {
+    "source": "Density:",
+    "context": "Карта и шарды"
+  },
+  "map.terminalNode": {
+    "source": "Terminal node:",
+    "context": "Карта и шарды"
+  },
+  "map.hits": {
+    "source": "Hits:",
+    "context": "Карта и шарды"
+  },
+  "map.activatesIn": {
+    "source": "Activates in:",
+    "context": "Карта и шарды"
+  },
+  "map.ticks": {
+    "source": "ticks",
+    "context": "Карта и шарды"
+  },
+  "map.by": {
+    "source": "by",
+    "context": "Карта и шарды"
+  },
+  "map.sign": {
+    "source": "Sign:",
+    "context": "Карта и шарды"
+  },
+  "map.switchToTheNewMap": {
+    "source": "Switch to the new map",
+    "context": "Карта и шарды"
+  },
+  "map.left_a91ee3": {
+    "source": "left)",
+    "context": "Карта и шарды"
+  },
+  "map.yes": {
+    "source": "Yes",
+    "context": "Карта и шарды"
+  },
+  "map.toggleUnits": {
+    "source": "Toggle units",
+    "context": "Карта и шарды"
+  },
+  "map.randomRoom_1gdfv1p": {
+    "source": "Random room",
+    "context": "Карта и шарды"
+  },
+  "map.ownerControlLevel": {
+    "source": "Owner control level",
+    "context": "Карта и шарды"
+  },
+  "map.minerals": {
+    "source": "Minerals",
+    "context": "Карта и шарды"
+  },
+  "map.terminalNodes": {
+    "source": "Terminal nodes",
+    "context": "Карта и шарды"
+  },
+  "map.pvpDamage": {
+    "source": "PvP damage",
+    "context": "Карта и шарды"
+  },
+  "map.energyHarvested": {
+    "source": "Energy harvested",
+    "context": "Карта и шарды"
+  },
+  "map.energySpentOnConstruction": {
+    "source": "Energy spent on construction",
+    "context": "Карта и шарды"
+  },
+  "map.energySpent": {
+    "source": "Energy spent",
+    "context": "Карта и шарды"
+  },
+  "map.energySpentOnCreeps": {
+    "source": "Energy spent on creeps",
+    "context": "Карта и шарды"
+  },
+  "map.creepsProduced": {
+    "source": "Creeps produced",
+    "context": "Карта и шарды"
+  },
+  "map.bodyPartsProduced": {
+    "source": "Body parts produced",
+    "context": "Карта и шарды"
+  },
+  "map.creepsLost": {
+    "source": "Creeps lost",
+    "context": "Карта и шарды"
+  },
+  "map.bodyPartsLost": {
+    "source": "Body parts lost",
+    "context": "Карта и шарды"
+  },
+  "map.powerProcessed": {
+    "source": "Power processed",
+    "context": "Карта и шарды"
+  },
+  "map.claimableRooms_fhkhsn": {
+    "source": "Claimable rooms",
+    "context": "Карта и шарды"
+  },
+  "map.powerEnabledRooms": {
+    "source": "Power enabled rooms",
+    "context": "Карта и шарды"
+  },
+  "map.playerBadge": {
+    "source": "Player badge",
+    "context": "Карта и шарды"
+  },
+  "map.myHostile": {
+    "source": "My/Hostile",
+    "context": "Карта и шарды"
+  },
+  "map.1Hour": {
+    "source": "1 hour",
+    "context": "Карта и шарды"
+  },
+  "map.24Hours": {
+    "source": "24 hours",
+    "context": "Карта и шарды"
+  },
+  "map.7Days": {
+    "source": "7 days",
+    "context": "Карта и шарды"
+  },
+  "map.oops": {
+    "source": "Oops!",
+    "context": "Карта и шарды"
+  },
+  "map.respawn": {
+    "source": "Respawn",
+    "context": "Карта и шарды"
+  },
+  "map.activeDamaged": {
+    "source": "Active (damaged)",
+    "context": "Карта и шарды"
+  },
+  "map.active": {
+    "source": "Active",
+    "context": "Карта и шарды"
+  },
+  "map.regrowing": {
+    "source": "Regrowing",
+    "context": "Карта и шарды"
+  },
+  "map.noRoomData": {
+    "source": "no room data",
+    "context": "Карта и шарды"
+  },
+  "map.high": {
+    "source": "High",
+    "context": "Карта и шарды"
+  },
+  "map.moderate": {
+    "source": "Moderate",
+    "context": "Карта и шарды"
+  },
+  "map.low": {
+    "source": "Low",
+    "context": "Карта и шарды"
+  },
+  "map.ultra": {
+    "source": "Ultra",
+    "context": "Карта и шарды"
+  },
+  "map.close": {
+    "source": "Close",
+    "context": "Карта и шарды"
+  },
+  "map.zoomIn": {
+    "source": "Zoom in",
+    "context": "Карта и шарды"
+  },
+  "map.zoomOut": {
+    "source": "Zoom out",
+    "context": "Карта и шарды"
+  },
+  "map.shard": {
+    "source": "Shard",
+    "context": "Карта и шарды"
+  },
+  "map.selectRoom": {
+    "source": "Select room",
+    "context": "Карта и шарды"
+  },
+  "map.selectShard": {
+    "source": "Select shard",
+    "context": "Карта и шарды"
+  },
+  "map.roomRoom": {
+    "source": "Room {room}",
+    "context": "Карта и шарды"
+  },
+  "map.countTicks": {
+    "source": "{count} ticks",
+    "context": "Карта и шарды"
+  },
+  "map.countCpuAssigned": {
+    "source": "{count} CPU assigned",
+    "context": "Карта и шарды"
+  },
+  "map.countDaysLeft": {
+    "source": "{count} days left)",
+    "context": "Карта и шарды"
+  },
+  "map.countBy": {
+    "source": "{count} by",
+    "context": "Карта и шарды"
+  },
+  "editor.clear": {
+    "source": "Clear",
+    "context": "Управление редактором"
+  },
+  "editor.text1ifi051": {
+    "source": "Связь с окном редактора потеряна. Откройте редактор заново.",
+    "context": "Управление редактором",
+    "match": "61-1ifi051"
+  },
+  "editor.hideShowAltEnter": {
+    "source": "Hide/show (Alt+Enter)",
+    "context": "Управление редактором"
+  },
+  "editor.newWindow": {
+    "source": "New window",
+    "context": "Управление редактором"
+  },
+  "editor.script": {
+    "source": "Script",
+    "context": "Управление редактором"
+  },
+  "editor.memory": {
+    "source": "Memory",
+    "context": "Управление редактором"
+  },
+  "editor.memoryRoot": {
+    "source": "Memory root",
+    "context": "Управление редактором"
+  },
+  "editor.clickAgainToConfirm": {
+    "source": "Click again to confirm",
+    "context": "Управление редактором"
+  },
+  "editor.kb": {
+    "source": "KB",
+    "context": "Управление редактором"
+  },
+  "editor.segment": {
+    "source": "SEGMENT #:",
+    "context": "Управление редактором"
+  },
+  "editor.segments": {
+    "source": "Segments",
+    "context": "Управление редактором"
+  },
+  "editor.removeWatch": {
+    "source": "Remove watch",
+    "context": "Управление редактором"
+  },
+  "editor.save": {
+    "source": "Save",
+    "context": "Управление редактором"
+  },
+  "editor.reload": {
+    "source": "Reload",
+    "context": "Управление редактором"
+  },
+  "editor.cancelChanges": {
+    "source": "Cancel changes",
+    "context": "Управление редактором"
+  },
+  "editor.deleteFromMemory": {
+    "source": "Delete from memory",
+    "context": "Управление редактором"
+  },
+  "editor.textap8jx0": {
+    "source": "Путь в Memory, например creeps.John",
+    "context": "Управление редактором",
+    "match": "50-ap8jx0"
+  },
+  "editor.noData": {
+    "source": "NO DATA",
+    "context": "Управление редактором"
+  },
+  "editor.cloneBranch": {
+    "source": "Clone branch",
+    "context": "Управление редактором"
+  },
+  "editor.textoaulst": {
+    "source": "Укажите имя новой ветки, в которую будет скопирована текущая.",
+    "context": "Управление редактором",
+    "match": "77-oaulst"
+  },
+  "editor.cancel": {
+    "source": "Cancel",
+    "context": "Управление редактором"
+  },
+  "editor.ok": {
+    "source": "OK",
+    "context": "Управление редактором"
+  },
+  "editor.branchName": {
+    "source": "Branch name",
+    "context": "Управление редактором"
+  },
+  "editor.text60mncy": {
+    "source": "CPU отключён. Скрипт не выполняется!",
+    "context": "Управление редактором",
+    "match": "55-60mncy"
+  },
+  "editor.unlockCpu": {
+    "source": "Unlock CPU",
+    "context": "Управление редактором"
+  },
+  "editor.binaryDataUploaded": {
+    "source": "Binary data uploaded",
+    "context": "Управление редактором"
+  },
+  "editor.kb_5r1hsz": {
+    "source": "KB)",
+    "context": "Управление редактором"
+  },
+  "editor.noBinaryDataUploaded": {
+    "source": "No binary data uploaded",
+    "context": "Управление редактором"
+  },
+  "editor.uploadFile": {
+    "source": "Upload file",
+    "context": "Управление редактором"
+  },
+  "editor.orDropAFileHere": {
+    "source": "or drop a file here",
+    "context": "Управление редактором"
+  },
+  "editor.learnMore": {
+    "source": "Learn more",
+    "context": "Управление редактором"
+  },
+  "editor.chooseActiveBranch": {
+    "source": "Choose active branch:",
+    "context": "Управление редактором"
+  },
+  "editor.world": {
+    "source": "World",
+    "context": "Управление редактором"
+  },
+  "editor.sim": {
+    "source": "Sim",
+    "context": "Управление редактором"
+  },
+  "editor.branch": {
+    "source": "Branch:",
+    "context": "Управление редактором"
+  },
+  "editor.player": {
+    "source": "Player",
+    "context": "Управление редактором"
+  },
+  "editor.modules": {
+    "source": "Modules",
+    "context": "Управление редактором"
+  },
+  "editor.binary": {
+    "source": "(binary)",
+    "context": "Управление редактором"
+  },
+  "editor.addNormalModule": {
+    "source": "Add normal module",
+    "context": "Управление редактором"
+  },
+  "editor.addBinaryModule": {
+    "source": "Add binary module",
+    "context": "Управление редактором"
+  },
+  "editor.openLocalFolder": {
+    "source": "Open local folder",
+    "context": "Управление редактором"
+  },
+  "editor.deleteBranch": {
+    "source": "Delete branch",
+    "context": "Управление редактором"
+  },
+  "editor.commitCtrlEnter": {
+    "source": "Commit (Ctrl+Enter)",
+    "context": "Управление редактором"
+  },
+  "editor.resetChanges": {
+    "source": "Reset changes",
+    "context": "Управление редактором"
+  },
+  "editor.newModuleName": {
+    "source": "New module name...",
+    "context": "Управление редактором"
+  },
+  "editor.console": {
+    "source": "Console",
+    "context": "Управление редактором"
+  },
+  "editor.commit": {
+    "source": "Commit",
+    "context": "Управление редактором"
+  },
+  "editor.newBranch": {
+    "source": "New branch",
+    "context": "Управление редактором"
+  },
+  "editor.clone": {
+    "source": "Clone",
+    "context": "Управление редактором"
+  },
+  "editor.delete": {
+    "source": "Delete",
+    "context": "Управление редактором"
+  },
+  "editor.saveChanges": {
+    "source": "Save changes",
+    "context": "Управление редактором"
+  },
+  "editor.close": {
+    "source": "Close",
+    "context": "Управление редактором"
+  },
+  "editor.pauseTracking": {
+    "source": "Pause tracking",
+    "context": "Управление редактором"
+  },
+  "editor.resumeTracking": {
+    "source": "Resume tracking",
+    "context": "Управление редактором"
+  },
+  "editor.segmentNumber": {
+    "source": "SEGMENT #: {number}",
+    "context": "Управление редактором"
+  },
+  "editor.countKb": {
+    "source": "{count} KB",
+    "context": "Управление редактором"
+  },
+  "room.cancel": {
+    "source": "Cancel",
+    "context": "Комната"
+  },
+  "room.ok": {
+    "source": "OK",
+    "context": "Комната"
+  },
+  "room.code": {
+    "source": "Code",
+    "context": "Комната"
+  },
+  "room.createCreep": {
+    "source": "Create Creep",
+    "context": "Комната"
+  },
+  "room.name": {
+    "source": "Name:",
+    "context": "Комната"
+  },
+  "room.body": {
+    "source": "Body:",
+    "context": "Комната"
+  },
+  "room.name_4el6o6": {
+    "source": "Name",
+    "context": "Комната"
+  },
+  "room.showMyNames": {
+    "source": "Show my names",
+    "context": "Комната"
+  },
+  "room.creeps": {
+    "source": "Creeps",
+    "context": "Комната"
+  },
+  "room.spawns": {
+    "source": "Spawns",
+    "context": "Комната"
+  },
+  "room.showHostileNames": {
+    "source": "Show hostile names",
+    "context": "Комната"
+  },
+  "room.showFlags": {
+    "source": "Show flags",
+    "context": "Комната"
+  },
+  "room.showFlagsNames": {
+    "source": "Show flags names",
+    "context": "Комната"
+  },
+  "room.showCreepsSpeech": {
+    "source": "Show creeps speech",
+    "context": "Комната"
+  },
+  "room.showVisuals": {
+    "source": "Show visuals",
+    "context": "Комната"
+  },
+  "room.hdResolution": {
+    "source": "HD resolution:",
+    "context": "Комната"
+  },
+  "room.lighting": {
+    "source": "Lighting:",
+    "context": "Комната"
+  },
+  "room.swampTexture": {
+    "source": "Swamp texture:",
+    "context": "Комната"
+  },
+  "room.showMetrics": {
+    "source": "Show metrics",
+    "context": "Комната"
+  },
+  "room.color": {
+    "source": "Color:",
+    "context": "Комната"
+  },
+  "room.secondaryColor": {
+    "source": "Secondary color:",
+    "context": "Комната"
+  },
+  "room.text1uj1tvn": {
+    "source": "Флаг с таким именем уже есть и будет заменён!",
+    "context": "Комната",
+    "match": "63-1uj1tvn"
+  },
+  "room.position": {
+    "source": "Position:",
+    "context": "Комната"
+  },
+  "room.hits": {
+    "source": "Hits:",
+    "context": "Комната"
+  },
+  "room.decayIn": {
+    "source": "Decay in:",
+    "context": "Комната"
+  },
+  "room.notifyMeWhenAttacked": {
+    "source": "Notify me when attacked",
+    "context": "Комната"
+  },
+  "room.constructedWall": {
+    "source": "Constructed Wall",
+    "context": "Комната"
+  },
+  "room.owner": {
+    "source": "Owner:",
+    "context": "Комната"
+  },
+  "room.structure": {
+    "source": "Structure:",
+    "context": "Комната"
+  },
+  "room.progress": {
+    "source": "Progress:",
+    "context": "Комната"
+  },
+  "room.removeConstructionSite": {
+    "source": "Remove construction site",
+    "context": "Комната"
+  },
+  "room.constructionSite": {
+    "source": "Construction Site",
+    "context": "Комната"
+  },
+  "room.viewUserProfile": {
+    "source": "View user profile",
+    "context": "Комната"
+  },
+  "room.store": {
+    "source": "Store",
+    "context": "Комната"
+  },
+  "room.empty": {
+    "source": "Empty",
+    "context": "Комната"
+  },
+  "room.container": {
+    "source": "Container",
+    "context": "Комната"
+  },
+  "room.none": {
+    "source": "None",
+    "context": "Комната"
+  },
+  "room.level": {
+    "source": "Level:",
+    "context": "Комната"
+  },
+  "room.reserved": {
+    "source": "Reserved:",
+    "context": "Комната"
+  },
+  "room.downgradeIn": {
+    "source": "Downgrade in:",
+    "context": "Комната"
+  },
+  "room.upgradeBlocked": {
+    "source": "Upgrade blocked:",
+    "context": "Комната"
+  },
+  "room.safeModesAvailable": {
+    "source": "Safe modes available:",
+    "context": "Комната"
+  },
+  "room.safeModeCooldown": {
+    "source": "Safe mode cooldown:",
+    "context": "Комната"
+  },
+  "room.safeMode": {
+    "source": "Safe mode:",
+    "context": "Комната"
+  },
+  "room.powerEnabled": {
+    "source": "Power enabled:",
+    "context": "Комната"
+  },
+  "room.yes": {
+    "source": "Yes",
+    "context": "Комната"
+  },
+  "room.no": {
+    "source": "No",
+    "context": "Комната"
+  },
+  "room.sign": {
+    "source": "Sign:",
+    "context": "Комната"
+  },
+  "room.increaseLevel": {
+    "source": "Increase level",
+    "context": "Комната"
+  },
+  "room.decreaseLevel": {
+    "source": "Decrease level",
+    "context": "Комната"
+  },
+  "room.activateSafeMode": {
+    "source": "Activate safe mode",
+    "context": "Комната"
+  },
+  "room.roomController": {
+    "source": "Room Controller",
+    "context": "Комната"
+  },
+  "room.textsj3omi": {
+    "source": "Пока активен таймер понижения уровня, повысить уровень контроллера нельзя. Нажмите, чтобы узнать больше.",
+    "context": "Комната",
+    "match": "92-sj3omi"
+  },
+  "room.text1sp6e5t": {
+    "source": "Улучшайте контроллер, чтобы не потерять уровень. Нажмите, чтобы узнать больше.",
+    "context": "Комната",
+    "match": "66-1sp6e5t"
+  },
+  "room.fatigue": {
+    "source": "Fatigue:",
+    "context": "Комната"
+  },
+  "room.timeToLive": {
+    "source": "Time to live:",
+    "context": "Комната"
+  },
+  "room.carry": {
+    "source": "Carry",
+    "context": "Комната"
+  },
+  "room.body_ign4wl": {
+    "source": "Body",
+    "context": "Комната"
+  },
+  "room.decorations": {
+    "source": "Decorations",
+    "context": "Комната"
+  },
+  "room.viewMemory": {
+    "source": "View memory",
+    "context": "Комната"
+  },
+  "room.removeInvader": {
+    "source": "Remove invader",
+    "context": "Комната"
+  },
+  "room.text11cosrt": {
+    "source": "Этого крипа возмутила ваша добыча ресурсов. Его база находится где-то в этом секторе.",
+    "context": "Комната",
+    "match": "101-11cosrt"
+  },
+  "room.learnMore": {
+    "source": "Learn more",
+    "context": "Комната"
+  },
+  "room.creep": {
+    "source": "Creep",
+    "context": "Комната"
+  },
+  "room.deposit": {
+    "source": "Deposit:",
+    "context": "Комната"
+  },
+  "room.cooldown": {
+    "source": "Cooldown:",
+    "context": "Комната"
+  },
+  "room.lastCooldown": {
+    "source": "Last cooldown:",
+    "context": "Комната"
+  },
+  "room.deposit_15lz1at": {
+    "source": "Deposit",
+    "context": "Комната"
+  },
+  "room.type": {
+    "source": "Type:",
+    "context": "Комната"
+  },
+  "room.amount": {
+    "source": "Amount:",
+    "context": "Комната"
+  },
+  "room.text1mt3ko2": {
+    "source": "Доставьте силу в спавн силы, чтобы зачислить её на аккаунт.",
+    "context": "Комната",
+    "match": "62-1mt3ko2"
+  },
+  "room.resource": {
+    "source": "Resource",
+    "context": "Комната"
+  },
+  "room.energy": {
+    "source": "Energy:",
+    "context": "Комната"
+  },
+  "room.extension": {
+    "source": "Extension",
+    "context": "Комната"
+  },
+  "room.public": {
+    "source": "Public",
+    "context": "Комната"
+  },
+  "room.extractor": {
+    "source": "Extractor",
+    "context": "Комната"
+  },
+  "room.factory": {
+    "source": "Factory",
+    "context": "Комната"
+  },
+  "room.changePosition": {
+    "source": "Change position",
+    "context": "Комната"
+  },
+  "room.changeColor": {
+    "source": "Change color",
+    "context": "Комната"
+  },
+  "room.removeFlag": {
+    "source": "Remove flag",
+    "context": "Комната"
+  },
+  "room.flag": {
+    "source": "Flag",
+    "context": "Комната"
+  },
+  "room.deployingIn": {
+    "source": "Deploying in:",
+    "context": "Комната"
+  },
+  "room.spawning": {
+    "source": "Spawning",
+    "context": "Комната"
+  },
+  "room.timeRemaining": {
+    "source": "Time remaining:",
+    "context": "Комната"
+  },
+  "room.directions": {
+    "source": "Directions:",
+    "context": "Комната"
+  },
+  "room.textrj0gnw": {
+    "source": "Это сооружение создаёт расположенная рядом родительская структура.",
+    "context": "Комната",
+    "match": "47-rj0gnw"
+  },
+  "room.texttw7825": {
+    "source": "Пока сооружение существует, оно отправляет захватчиков во все комнаты сектора. Внутри, похоже, есть ценные ресурсы.",
+    "context": "Комната",
+    "match": "143-tw7825"
+  },
+  "room.invaderCore": {
+    "source": "Invader Core",
+    "context": "Комната"
+  },
+  "room.sourceKeeper": {
+    "source": "Source Keeper",
+    "context": "Комната"
+  },
+  "room.spawningIn": {
+    "source": "Spawning in:",
+    "context": "Комната"
+  },
+  "room.sourceKeeperLair": {
+    "source": "Source Keeper Lair",
+    "context": "Комната"
+  },
+  "room.mineral": {
+    "source": "Mineral:",
+    "context": "Комната"
+  },
+  "room.lab": {
+    "source": "Lab",
+    "context": "Комната"
+  },
+  "room.link": {
+    "source": "Link",
+    "context": "Комната"
+  },
+  "room.density": {
+    "source": "Density:",
+    "context": "Комната"
+  },
+  "room.regenerationIn": {
+    "source": "Regeneration in:",
+    "context": "Комната"
+  },
+  "room.text9iaan6": {
+    "source": "Для добычи минерала постройте здесь экстрактор.",
+    "context": "Комната",
+    "match": "53-9iaan6"
+  },
+  "room.mineral_1takif5": {
+    "source": "Mineral",
+    "context": "Комната"
+  },
+  "room.launchRoom": {
+    "source": "Launch room:",
+    "context": "Комната"
+  },
+  "room.landingIn": {
+    "source": "Landing in:",
+    "context": "Комната"
+  },
+  "room.nuke": {
+    "source": "Nuke",
+    "context": "Комната"
+  },
+  "room.ghodium": {
+    "source": "Ghodium:",
+    "context": "Комната"
+  },
+  "room.nuker": {
+    "source": "Nuker",
+    "context": "Комната"
+  },
+  "room.observer": {
+    "source": "Observer",
+    "context": "Комната"
+  },
+  "room.destination": {
+    "source": "Destination:",
+    "context": "Комната"
+  },
+  "room.portalIsStableYet": {
+    "source": "portal is stable yet",
+    "context": "Комната"
+  },
+  "room.portal": {
+    "source": "Portal",
+    "context": "Комната"
+  },
+  "room.powerBank": {
+    "source": "Power Bank",
+    "context": "Комната"
+  },
+  "room.power": {
+    "source": "Power:",
+    "context": "Комната"
+  },
+  "room.text1b3idu5": {
+    "source": "Сооружение ярко светится и разбрасывает искры.",
+    "context": "Комната",
+    "match": "57-1b3idu5"
+  },
+  "room.class": {
+    "source": "Class:",
+    "context": "Комната"
+  },
+  "room.powers": {
+    "source": "Powers",
+    "context": "Комната"
+  },
+  "room.powerCreep": {
+    "source": "Power Creep",
+    "context": "Комната"
+  },
+  "room.powerSpawn": {
+    "source": "Power Spawn",
+    "context": "Комната"
+  },
+  "room.public_8dy5wu": {
+    "source": "Public:",
+    "context": "Комната"
+  },
+  "room.makeNonPublic": {
+    "source": "Make non-public",
+    "context": "Комната"
+  },
+  "room.makePublic": {
+    "source": "Make public",
+    "context": "Комната"
+  },
+  "room.rampart": {
+    "source": "Rampart",
+    "context": "Комната"
+  },
+  "room.road": {
+    "source": "Road",
+    "context": "Комната"
+  },
+  "room.destroyTime": {
+    "source": "Destroy time:",
+    "context": "Комната"
+  },
+  "room.ticksAgo": {
+    "source": "ticks ago",
+    "context": "Комната"
+  },
+  "room.ruin": {
+    "source": "Ruin",
+    "context": "Комната"
+  },
+  "room.source": {
+    "source": "Source",
+    "context": "Комната"
+  },
+  "room.text15syx2s": {
+    "source": "Зарезервируйте комнату или займите её, чтобы восстановить полную ёмкость источника.",
+    "context": "Комната",
+    "match": "58-15syx2s"
+  },
+  "room.spawn": {
+    "source": "Spawn",
+    "context": "Комната"
+  },
+  "room.storage": {
+    "source": "Storage",
+    "context": "Комната"
+  },
+  "room.terminal": {
+    "source": "Terminal",
+    "context": "Комната"
+  },
+  "room.status": {
+    "source": "Status:",
+    "context": "Комната"
+  },
+  "room.active": {
+    "source": "Active",
+    "context": "Комната"
+  },
+  "room.inactive": {
+    "source": "Inactive",
+    "context": "Комната"
+  },
+  "room.relaysTerminalTransfersWhileActive": {
+    "source": "Relays terminal transfers while active.",
+    "context": "Комната"
+  },
+  "room.terminalNode": {
+    "source": "Terminal Node",
+    "context": "Комната"
+  },
+  "room.deathTime": {
+    "source": "Death time:",
+    "context": "Комната"
+  },
+  "room.lastSaying": {
+    "source": "Last saying:",
+    "context": "Комната"
+  },
+  "room.tombstone": {
+    "source": "Tombstone",
+    "context": "Комната"
+  },
+  "room.tower": {
+    "source": "Tower",
+    "context": "Комната"
+  },
+  "room.waitingForData": {
+    "source": "WAITING FOR DATA",
+    "context": "Комната"
+  },
+  "room.tooManyTabsOpened": {
+    "source": "Too many tabs opened",
+    "context": "Комната"
+  },
+  "room.noData": {
+    "source": "NO DATA",
+    "context": "Комната"
+  },
+  "room.tryToChooseAnotherGameTick": {
+    "source": "Try to choose another game tick",
+    "context": "Комната"
+  },
+  "room.usingTheTimelineAtTheTop": {
+    "source": "using the timeline at the top",
+    "context": "Комната"
+  },
+  "room.tick": {
+    "source": "Tick #",
+    "context": "Комната"
+  },
+  "room.speed": {
+    "source": "Speed:",
+    "context": "Комната"
+  },
+  "room.tickS": {
+    "source": "tick/s",
+    "context": "Комната"
+  },
+  "room.share": {
+    "source": "Share",
+    "context": "Комната"
+  },
+  "room.copy": {
+    "source": "Copy",
+    "context": "Комната"
+  },
+  "room.noviceArea": {
+    "source": "Novice area (",
+    "context": "Комната"
+  },
+  "room.left": {
+    "source": "left)",
+    "context": "Комната"
+  },
+  "room.respawnArea": {
+    "source": "Respawn area (",
+    "context": "Комната"
+  },
+  "room.notAvailable": {
+    "source": "Not available",
+    "context": "Комната"
+  },
+  "room.notAvailable_1ymtsbp": {
+    "source": "Not available (",
+    "context": "Комната"
+  },
+  "room.safeMode_3n6nvv": {
+    "source": "Safe mode (",
+    "context": "Комната"
+  },
+  "room.aboutSafeMode": {
+    "source": "about safe mode",
+    "context": "Комната"
+  },
+  "room.viewInInventory": {
+    "source": "View in inventory",
+    "context": "Комната"
+  },
+  "room.save": {
+    "source": "Save",
+    "context": "Комната"
+  },
+  "room.restore": {
+    "source": "Restore",
+    "context": "Комната"
+  },
+  "room.rotate": {
+    "source": "Rotate",
+    "context": "Комната"
+  },
+  "room.overlay": {
+    "source": "Overlay:",
+    "context": "Комната"
+  },
+  "room.rotateCreepOnClick": {
+    "source": "Rotate creep on click",
+    "context": "Комната"
+  },
+  "room.updateObject": {
+    "source": "Update object",
+    "context": "Комната"
+  },
+  "room.autoCreateCreeps": {
+    "source": "Auto create creeps",
+    "context": "Комната"
+  },
+  "room.type_1m2zofh": {
+    "source": "Type",
+    "context": "Комната"
+  },
+  "room.size": {
+    "source": "Size",
+    "context": "Комната"
+  },
+  "room.melee": {
+    "source": "Melee",
+    "context": "Комната"
+  },
+  "room.ranged": {
+    "source": "Ranged",
+    "context": "Комната"
+  },
+  "room.healer": {
+    "source": "Healer",
+    "context": "Комната"
+  },
+  "room.small": {
+    "source": "Small",
+    "context": "Комната"
+  },
+  "room.big": {
+    "source": "Big",
+    "context": "Комната"
+  },
+  "room.boosted": {
+    "source": "Boosted",
+    "context": "Комната"
+  },
+  "room.createAnInvader": {
+    "source": "Create an invader",
+    "context": "Комната"
+  },
+  "room.terrain": {
+    "source": "Terrain:",
+    "context": "Комната"
+  },
+  "room.player1": {
+    "source": "Player 1",
+    "context": "Комната"
+  },
+  "room.player2": {
+    "source": "Player 2",
+    "context": "Комната"
+  },
+  "room.invader": {
+    "source": "Invader",
+    "context": "Комната"
+  },
+  "room.chooseAction": {
+    "source": "Choose action:",
+    "context": "Комната"
+  },
+  "room.controller": {
+    "source": "Controller",
+    "context": "Комната"
+  },
+  "room.cWall": {
+    "source": "C. Wall",
+    "context": "Комната"
+  },
+  "room.keeperLair": {
+    "source": "Keeper Lair",
+    "context": "Комната"
+  },
+  "room.swamp": {
+    "source": "Swamp",
+    "context": "Комната"
+  },
+  "room.wall": {
+    "source": "Wall",
+    "context": "Комната"
+  },
+  "room.erase": {
+    "source": "Erase",
+    "context": "Комната"
+  },
+  "room.textctf2i5": {
+    "source": "Хранит дополнительную энергию для создания более крупных крипов.",
+    "context": "Комната",
+    "match": "82-ctf2i5"
+  },
+  "room.text1q74ik0": {
+    "source": "Снижает затраты на перемещение. Со временем разрушается и требует ремонта.",
+    "context": "Комната",
+    "match": "62-1q74ik0"
+  },
+  "room.text1ejmokk": {
+    "source": "Преграждает путь всем крипам. После строительства требуется ремонт.",
+    "context": "Комната",
+    "match": "66-1ejmokk"
+  },
+  "room.textr21b1r": {
+    "source": "Защищает крипов и сооружения на этой клетке и блокирует проход врагам. Постепенно разрушается и требует ремонта.",
+    "context": "Комната",
+    "match": "111-r21b1r"
+  },
+  "room.text11h77ly": {
+    "source": "Атакует или лечит крипов и ремонтирует сооружения в любой точке комнаты.",
+    "context": "Комната",
+    "match": "70-11h77ly"
+  },
+  "room.text1nevige": {
+    "source": "Вмещает до 2 000 единиц ресурсов. Со временем разрушается и требует ремонта.",
+    "context": "Комната",
+    "match": "72-1nevige"
+  },
+  "room.storesUpTo1000000ResourceUnits": {
+    "source": "Stores up to 1,000,000 resource units.",
+    "context": "Комната"
+  },
+  "room.text1lljmxz": {
+    "source": "Передаёт энергию другому передатчику в этой комнате.",
+    "context": "Комната",
+    "match": "59-1lljmxz"
+  },
+  "room.allowsToMineAMineralDeposit": {
+    "source": "Allows to mine a mineral deposit.",
+    "context": "Комната"
+  },
+  "room.textqm8tfz": {
+    "source": "Создаёт минеральные соединения и усиливает крипов.",
+    "context": "Комната",
+    "match": "45-qm8tfz"
+  },
+  "room.text10vjdec": {
+    "source": "Отправляет любые ресурсы в терминал другой комнаты.",
+    "context": "Комната",
+    "match": "50-10vjdec"
+  },
+  "room.producesTradeCommodities": {
+    "source": "Produces trade commodities.",
+    "context": "Комната"
+  },
+  "room.text2ik29u": {
+    "source": "Создаёт крипов, используя энергию спавнов и расширений комнаты.",
+    "context": "Комната",
+    "match": "71-2ik29u"
+  },
+  "room.text1pe0ouy": {
+    "source": "Позволяет скрипту видеть удалённую комнату.",
+    "context": "Комната",
+    "match": "57-1pe0ouy"
+  },
+  "room.text1xvc1rg": {
+    "source": "Создаёт силовых крипов с уникальными способностями.",
+    "context": "Комната",
+    "match": "47-1xvc1rg"
+  },
+  "room.textsffgbm": {
+    "source": "Запускает ядерную ракету в удалённую комнату и наносит огромный урон в зоне попадания.",
+    "context": "Комната",
+    "match": "74-sffgbm"
+  },
+  "room.available": {
+    "source": "Available",
+    "context": "Комната"
+  },
+  "room.available_1pbceue": {
+    "source": "Available:",
+    "context": "Комната"
+  },
+  "room.noController": {
+    "source": "No controller",
+    "context": "Комната"
+  },
+  "room.required": {
+    "source": "required",
+    "context": "Комната"
+  },
+  "room.available0": {
+    "source": "Available: 0",
+    "context": "Комната"
+  },
+  "room.clickAgainToConfirm": {
+    "source": "Click again to confirm",
+    "context": "Комната"
+  },
+  "room.destroyThisStructure": {
+    "source": "Destroy this structure",
+    "context": "Комната"
+  },
+  "room.effects": {
+    "source": "Effects",
+    "context": "Комната"
+  },
+  "room.viewPan": {
+    "source": "View / Pan",
+    "context": "Комната"
+  },
+  "room.placeSpawn": {
+    "source": "Place spawn",
+    "context": "Комната"
+  },
+  "room.view": {
+    "source": "View",
+    "context": "Комната"
+  },
+  "room.createFlag": {
+    "source": "Create Flag",
+    "context": "Комната"
+  },
+  "room.construct": {
+    "source": "Construct",
+    "context": "Комната"
+  },
+  "room.customize": {
+    "source": "Customize",
+    "context": "Комната"
+  },
+  "room.tutorial": {
+    "source": "Tutorial",
+    "context": "Комната"
+  },
+  "room.exitHistoryView": {
+    "source": "Exit history view",
+    "context": "Комната"
+  },
+  "room.exit": {
+    "source": "Exit",
+    "context": "Комната"
+  },
+  "room.world": {
+    "source": "World",
+    "context": "Комната"
+  },
+  "room.roomOverview": {
+    "source": "Room overview",
+    "context": "Комната"
+  },
+  "room.replayRoomHistory": {
+    "source": "Replay room history",
+    "context": "Комната"
+  },
+  "room.displayOptions": {
+    "source": "Display options",
+    "context": "Комната"
+  },
+  "room.hideSidePanel": {
+    "source": "Hide side panel",
+    "context": "Комната"
+  },
+  "room.100Ticks": {
+    "source": "-100 ticks",
+    "context": "Комната"
+  },
+  "room.previousTick": {
+    "source": "Previous tick",
+    "context": "Комната"
+  },
+  "room.playPause": {
+    "source": "Play / Pause",
+    "context": "Комната"
+  },
+  "room.nextTick": {
+    "source": "Next tick",
+    "context": "Комната"
+  },
+  "room.100Ticks_16txjhf": {
+    "source": "+100 ticks",
+    "context": "Комната"
+  },
+  "room.decreaseSpeed": {
+    "source": "Decrease speed",
+    "context": "Комната"
+  },
+  "room.increaseSpeed": {
+    "source": "Increase speed",
+    "context": "Комната"
+  },
+  "room.worldMap": {
+    "source": "World Map",
+    "context": "Комната"
+  },
+  "room.debug": {
+    "source": "Debug",
+    "context": "Комната"
+  },
+  "room.invasion": {
+    "source": "Invasion",
+    "context": "Комната"
+  },
+  "room.cursor": {
+    "source": "Cursor",
+    "context": "Комната"
+  },
+  "room.playerControl": {
+    "source": "Player Control",
+    "context": "Комната"
+  },
+  "room.roomIsNotAvailableYet": {
+    "source": "Room is not available yet",
+    "context": "Комната"
+  },
+  "room.chooseLocation": {
+    "source": "Choose location",
+    "context": "Комната"
+  },
+  "room.history": {
+    "source": "History",
+    "context": "Комната"
+  },
+  "room.plain": {
+    "source": "Plain",
+    "context": "Комната"
+  },
+  "room.plain_1mr1k6f": {
+    "source": "plain",
+    "context": "Комната"
+  },
+  "room.swamp_3t7e33": {
+    "source": "swamp",
+    "context": "Комната"
+  },
+  "room.wall_1adlted": {
+    "source": "wall",
+    "context": "Комната"
+  },
+  "room.terrain_1am2g8e": {
+    "source": "Terrain",
+    "context": "Комната"
+  },
+  "room.energy_6fa7xx": {
+    "source": "Energy",
+    "context": "Комната"
+  },
+  "room.room": {
+    "source": "Room",
+    "context": "Комната"
+  },
+  "room.enterName": {
+    "source": "Enter name:",
+    "context": "Комната"
+  },
+  "room.delete": {
+    "source": "Delete",
+    "context": "Комната"
+  },
+  "room.close": {
+    "source": "Close",
+    "context": "Комната"
+  },
+  "room.power_1jamndy": {
+    "source": "Power",
+    "context": "Комната"
+  },
+  "room.hydrogen": {
+    "source": "Hydrogen",
+    "context": "Комната"
+  },
+  "room.oxygen": {
+    "source": "Oxygen",
+    "context": "Комната"
+  },
+  "room.utrium": {
+    "source": "Utrium",
+    "context": "Комната"
+  },
+  "room.lemergium": {
+    "source": "Lemergium",
+    "context": "Комната"
+  },
+  "room.keanium": {
+    "source": "Keanium",
+    "context": "Комната"
+  },
+  "room.zynthium": {
+    "source": "Zynthium",
+    "context": "Комната"
+  },
+  "room.catalyst": {
+    "source": "Catalyst",
+    "context": "Комната"
+  },
+  "room.ghodium_c117ji": {
+    "source": "Ghodium",
+    "context": "Комната"
+  },
+  "room.ops": {
+    "source": "Ops",
+    "context": "Комната"
+  },
+  "room.battery": {
+    "source": "Battery",
+    "context": "Комната"
+  },
+  "room.silicon": {
+    "source": "Silicon",
+    "context": "Комната"
+  },
+  "room.metal": {
+    "source": "Metal",
+    "context": "Комната"
+  },
+  "room.biomass": {
+    "source": "Biomass",
+    "context": "Комната"
+  },
+  "room.mist": {
+    "source": "Mist",
+    "context": "Комната"
+  },
+  "room.high": {
+    "source": "High",
+    "context": "Комната"
+  },
+  "room.moderate": {
+    "source": "Moderate",
+    "context": "Комната"
+  },
+  "room.low": {
+    "source": "Low",
+    "context": "Комната"
+  },
+  "room.ultra": {
+    "source": "Ultra",
+    "context": "Комната"
+  },
+  "room.activate": {
+    "source": "Activate",
+    "context": "Комната"
+  },
+  "room.attack": {
+    "source": "Attack",
+    "context": "Комната"
+  },
+  "room.heal": {
+    "source": "Heal",
+    "context": "Комната"
+  },
+  "room.move": {
+    "source": "Move",
+    "context": "Комната"
+  },
+  "room.repair": {
+    "source": "Repair",
+    "context": "Комната"
+  },
+  "room.build": {
+    "source": "Build",
+    "context": "Комната"
+  },
+  "room.harvest": {
+    "source": "Harvest",
+    "context": "Комната"
+  },
+  "room.pause": {
+    "source": "Pause",
+    "context": "Комната"
+  },
+  "room.play": {
+    "source": "Play",
+    "context": "Комната"
+  },
+  "room.resume": {
+    "source": "Resume",
+    "context": "Комната"
+  },
+  "room.restart": {
+    "source": "Restart",
+    "context": "Комната"
+  },
+  "room.zoomIn": {
+    "source": "Zoom in",
+    "context": "Комната"
+  },
+  "room.zoomOut": {
+    "source": "Zoom out",
+    "context": "Комната"
+  },
+  "room.showSidePanel": {
+    "source": "Show side panel",
+    "context": "Комната"
+  },
+  "room.suicide": {
+    "source": "Suicide",
+    "context": "Комната"
+  },
+  "room.unclaim": {
+    "source": "Unclaim",
+    "context": "Комната"
+  },
+  "room.noData_y1y3f2": {
+    "source": "No data",
+    "context": "Комната"
+  },
+  "room.stop": {
+    "source": "Stop",
+    "context": "Комната"
+  },
+  "room.remove": {
+    "source": "Remove",
+    "context": "Комната"
+  },
+  "room.spawnName": {
+    "source": "Spawn name",
+    "context": "Комната"
+  },
+  "room.safeMode_msgg0r": {
+    "source": "Safe mode",
+    "context": "Комната"
+  },
+  "room.notEnoughEnergy": {
+    "source": "Not enough energy",
+    "context": "Комната"
+  },
+  "room.hydrogen_1k9fb2t": {
+    "source": "hydrogen",
+    "context": "Комната"
+  },
+  "room.oxygen_1axwe5t": {
+    "source": "oxygen",
+    "context": "Комната"
+  },
+  "room.utrium_blz3y3": {
+    "source": "utrium",
+    "context": "Комната"
+  },
+  "room.lemergium_1t0b90": {
+    "source": "lemergium",
+    "context": "Комната"
+  },
+  "room.keanium_vltkcn": {
+    "source": "keanium",
+    "context": "Комната"
+  },
+  "room.zynthium_du4aqz": {
+    "source": "zynthium",
+    "context": "Комната"
+  },
+  "room.catalyst_ylfpcu": {
+    "source": "catalyst",
+    "context": "Комната"
+  },
+  "room.hydroxide": {
+    "source": "hydroxide",
+    "context": "Комната"
+  },
+  "room.zynthiumKeanite": {
+    "source": "zynthium keanite",
+    "context": "Комната"
+  },
+  "room.utriumLemergite": {
+    "source": "utrium lemergite",
+    "context": "Комната"
+  },
+  "room.ghodium_1xk3kcu": {
+    "source": "ghodium",
+    "context": "Комната"
+  },
+  "room.utriumHydride": {
+    "source": "utrium hydride",
+    "context": "Комната"
+  },
+  "room.utriumOxide": {
+    "source": "utrium oxide",
+    "context": "Комната"
+  },
+  "room.keaniumHydride": {
+    "source": "keanium hydride",
+    "context": "Комната"
+  },
+  "room.keaniumOxide": {
+    "source": "keanium oxide",
+    "context": "Комната"
+  },
+  "room.lemergiumHydride": {
+    "source": "lemergium hydride",
+    "context": "Комната"
+  },
+  "room.lemergiumOxide": {
+    "source": "lemergium oxide",
+    "context": "Комната"
+  },
+  "room.zynthiumHydride": {
+    "source": "zynthium hydride",
+    "context": "Комната"
+  },
+  "room.zynthiumOxide": {
+    "source": "zynthium oxide",
+    "context": "Комната"
+  },
+  "room.ghodiumHydride": {
+    "source": "ghodium hydride",
+    "context": "Комната"
+  },
+  "room.ghodiumOxide": {
+    "source": "ghodium oxide",
+    "context": "Комната"
+  },
+  "room.utriumAcid": {
+    "source": "utrium acid",
+    "context": "Комната"
+  },
+  "room.utriumAlkalide": {
+    "source": "utrium alkalide",
+    "context": "Комната"
+  },
+  "room.keaniumAcid": {
+    "source": "keanium acid",
+    "context": "Комната"
+  },
+  "room.keaniumAlkalide": {
+    "source": "keanium alkalide",
+    "context": "Комната"
+  },
+  "room.lemergiumAcid": {
+    "source": "lemergium acid",
+    "context": "Комната"
+  },
+  "room.lemergiumAlkalide": {
+    "source": "lemergium alkalide",
+    "context": "Комната"
+  },
+  "room.zynthiumAcid": {
+    "source": "zynthium acid",
+    "context": "Комната"
+  },
+  "room.zynthiumAlkalide": {
+    "source": "zynthium alkalide",
+    "context": "Комната"
+  },
+  "room.ghodiumAcid": {
+    "source": "ghodium acid",
+    "context": "Комната"
+  },
+  "room.ghodiumAlkalide": {
+    "source": "ghodium alkalide",
+    "context": "Комната"
+  },
+  "room.catalyzedUtriumAcid": {
+    "source": "catalyzed utrium acid",
+    "context": "Комната"
+  },
+  "room.catalyzedUtriumAlkalide": {
+    "source": "catalyzed utrium alkalide",
+    "context": "Комната"
+  },
+  "room.catalyzedKeaniumAcid": {
+    "source": "catalyzed keanium acid",
+    "context": "Комната"
+  },
+  "room.catalyzedKeaniumAlkalide": {
+    "source": "catalyzed keanium alkalide",
+    "context": "Комната"
+  },
+  "room.catalyzedLemergiumAcid": {
+    "source": "catalyzed lemergium acid",
+    "context": "Комната"
+  },
+  "room.catalyzedLemergiumAlkalide": {
+    "source": "catalyzed lemergium alkalide",
+    "context": "Комната"
+  },
+  "room.catalyzedZynthiumAcid": {
+    "source": "catalyzed zynthium acid",
+    "context": "Комната"
+  },
+  "room.catalyzedZynthiumAlkalide": {
+    "source": "catalyzed zynthium alkalide",
+    "context": "Комната"
+  },
+  "room.catalyzedGhodiumAcid": {
+    "source": "catalyzed ghodium acid",
+    "context": "Комната"
+  },
+  "room.catalyzedGhodiumAlkalide": {
+    "source": "catalyzed ghodium alkalide",
+    "context": "Комната"
+  },
+  "room.ops_1f39w2j": {
+    "source": "ops",
+    "context": "Комната"
+  },
+  "room.silicon_ucqgbq": {
+    "source": "silicon",
+    "context": "Комната"
+  },
+  "room.metal_1nqygnw": {
+    "source": "metal",
+    "context": "Комната"
+  },
+  "room.biomass_dks62t": {
+    "source": "biomass",
+    "context": "Комната"
+  },
+  "room.mist_tailik": {
+    "source": "mist",
+    "context": "Комната"
+  },
+  "room.utriumBar": {
+    "source": "utrium bar",
+    "context": "Комната"
+  },
+  "room.lemergiumBar": {
+    "source": "lemergium bar",
+    "context": "Комната"
+  },
+  "room.zynthiumBar": {
+    "source": "zynthium bar",
+    "context": "Комната"
+  },
+  "room.keaniumBar": {
+    "source": "keanium bar",
+    "context": "Комната"
+  },
+  "room.ghodiumMelt": {
+    "source": "ghodium melt",
+    "context": "Комната"
+  },
+  "room.oxidant": {
+    "source": "oxidant",
+    "context": "Комната"
+  },
+  "room.reductant": {
+    "source": "reductant",
+    "context": "Комната"
+  },
+  "room.purifier": {
+    "source": "purifier",
+    "context": "Комната"
+  },
+  "room.battery_1yba8i6": {
+    "source": "battery",
+    "context": "Комната"
+  },
+  "room.composite": {
+    "source": "composite",
+    "context": "Комната"
+  },
+  "room.crystal": {
+    "source": "crystal",
+    "context": "Комната"
+  },
+  "room.liquid": {
+    "source": "liquid",
+    "context": "Комната"
+  },
+  "room.wire": {
+    "source": "wire",
+    "context": "Комната"
+  },
+  "room.switch": {
+    "source": "switch",
+    "context": "Комната"
+  },
+  "room.transistor": {
+    "source": "transistor",
+    "context": "Комната"
+  },
+  "room.microchip": {
+    "source": "microchip",
+    "context": "Комната"
+  },
+  "room.circuit": {
+    "source": "circuit",
+    "context": "Комната"
+  },
+  "room.device": {
+    "source": "device",
+    "context": "Комната"
+  },
+  "room.cell": {
+    "source": "cell",
+    "context": "Комната"
+  },
+  "room.phlegm": {
+    "source": "phlegm",
+    "context": "Комната"
+  },
+  "room.tissue": {
+    "source": "tissue",
+    "context": "Комната"
+  },
+  "room.muscle": {
+    "source": "muscle",
+    "context": "Комната"
+  },
+  "room.organoid": {
+    "source": "organoid",
+    "context": "Комната"
+  },
+  "room.organism": {
+    "source": "organism",
+    "context": "Комната"
+  },
+  "room.alloy": {
+    "source": "alloy",
+    "context": "Комната"
+  },
+  "room.tube": {
+    "source": "tube",
+    "context": "Комната"
+  },
+  "room.fixtures": {
+    "source": "fixtures",
+    "context": "Комната"
+  },
+  "room.frame": {
+    "source": "frame",
+    "context": "Комната"
+  },
+  "room.hydraulics": {
+    "source": "hydraulics",
+    "context": "Комната"
+  },
+  "room.machine": {
+    "source": "machine",
+    "context": "Комната"
+  },
+  "room.condensate": {
+    "source": "condensate",
+    "context": "Комната"
+  },
+  "room.concentrate": {
+    "source": "concentrate",
+    "context": "Комната"
+  },
+  "room.extract": {
+    "source": "extract",
+    "context": "Комната"
+  },
+  "room.spirit": {
+    "source": "spirit",
+    "context": "Комната"
+  },
+  "room.emanation": {
+    "source": "emanation",
+    "context": "Комната"
+  },
+  "room.essence": {
+    "source": "essence",
+    "context": "Комната"
+  },
+  "room.energy_blicgl": {
+    "source": "energy",
+    "context": "Комната"
+  },
+  "room.power_1w2boli": {
+    "source": "power",
+    "context": "Комната"
+  },
+  "room.subscriptionToken": {
+    "source": "subscription token",
+    "context": "Комната"
+  },
+  "room.availableCount": {
+    "source": "Available: {count}",
+    "context": "Комната"
+  },
+  "room.rclLevelRequired": {
+    "source": "RCL {level} required",
+    "context": "Комната"
+  },
+  "room.tickTick": {
+    "source": "Tick #{tick}",
+    "context": "Комната"
+  },
+  "room.roomRoom": {
+    "source": "room {room}",
+    "context": "Комната"
+  },
+  "room.countTicksAgo": {
+    "source": "{count} ticks ago",
+    "context": "Комната"
+  },
+  "room.tickRate": {
+    "source": "{count} tick/s",
+    "context": "Комната"
+  },
+  "room.countTicks": {
+    "source": "{count} ticks",
+    "context": "Комната"
+  },
+  "lesson.textddtoyq": {
+    "source": "Добро пожаловать в Screeps!",
+    "context": "Обучение, раздел 1, фрагмент 1",
+    "match": "19-ddtoyq"
+  },
+  "lesson.textpa5k24": {
+    "source": "Пройдите обучение, чтобы шаг за шагом изучить основы игры. Вернуться к нему можно и позже, но советуем пройти его до начала настоящей игры.",
+    "context": "Обучение, раздел 1, фрагмент 2",
+    "match": "161-pa5k24"
+  },
+  "lesson.text1yhpd65": {
+    "source": "Если игра работает медленно, попробуйте открыть её в Chrome.",
+    "context": "Обучение, раздел 1, фрагмент 3",
+    "match": "100-1yhpd65"
+  },
+  "lesson.text1bhf0du": {
+    "source": "Screeps — игра для программистов. Если вы ещё не пишете на JavaScript, пройдите этот",
+    "context": "Обучение, раздел 1, фрагмент 4",
+    "match": "94-1bhf0du"
+  },
+  "lesson.text1mazak0": {
+    "source": "бесплатный интерактивный курс",
+    "context": "Обучение, раздел 1, фрагмент 5",
+    "match": "23-1mazak0"
+  },
+  "lesson.back": {
+    "source": "Back",
+    "context": "Обучение, раздел 1, фрагмент 6"
+  },
+  "lesson.start": {
+    "source": "Start",
+    "context": "Обучение, раздел 1, фрагмент 7"
+  },
+  "lesson.text6zycwn": {
+    "source": "Скройте панель редактора сочетанием",
+    "context": "Обучение, раздел 1, фрагмент 8",
+    "match": "26-6zycwn"
+  },
+  "lesson.textld5fhj": {
+    "source": "и выберите своего крипа инструментом «Осмотр».",
+    "context": "Обучение, раздел 1, фрагмент 10",
+    "match": "57-ld5fhj"
+  },
+  "lesson.gotIt": {
+    "source": "Got it",
+    "context": "Обучение, раздел 1, фрагмент 11"
+  },
+  "lesson.text6uzuut": {
+    "source": "Здесь показаны характеристики выбранного объекта. О том, что они означают и для чего нужны части тела, читайте в документации.",
+    "context": "Обучение, раздел 1, фрагмент 12",
+    "match": "168-6uzuut"
+  },
+  "lesson.next": {
+    "source": "Next",
+    "context": "Обучение, раздел 1, фрагмент 13"
+  },
+  "lesson.text1bfe0mr": {
+    "source": "Пора дать крипу работу! Жёлтый квадрат — источник энергии, ценного ресурса. Добывать энергию могут крипы хотя бы с одной частью тела",
+    "context": "Обучение, раздел 1, фрагмент 14",
+    "match": "150-1bfe0mr"
+  },
+  "lesson.text2pyf96": {
+    "source": ", а переносить её к спавну — крипы с частями тела",
+    "context": "Обучение, раздел 1, фрагмент 15",
+    "match": "54-2pyf96"
+  },
+  "lesson.parts": {
+    "source": "parts.",
+    "context": "Обучение, раздел 1, фрагмент 16"
+  },
+  "lesson.text936amj": {
+    "source": "Чтобы крип работал постоянно, одной команды в консоли недостаточно. Перейдём на вкладку «Скрипт».",
+    "context": "Обучение, раздел 1, фрагмент 17",
+    "match": "180-936amj"
+  },
+  "lesson.text1e9pytw": {
+    "source": "Нажмите вкладку «Скрипт».",
+    "context": "Обучение, раздел 1, фрагмент 18",
+    "match": "23-1e9pytw"
+  },
+  "lesson.text168lnux": {
+    "source": "Здесь вы пишете скрипты, которые выполняются в цикле каждый игровой тик. В настоящей игре они управляют крипами, даже когда вы не в сети. В симуляции это правило не действует.",
+    "context": "Обучение, раздел 1, фрагмент 19",
+    "match": "268-168lnux"
+  },
+  "lesson.text7s3k6x": {
+    "source": "Чтобы отправить скрипт на выполнение, нажмите эту кнопку или",
+    "context": "Обучение, раздел 1, фрагмент 20",
+    "match": "64-7s3k6x"
+  },
+  "lesson.text1kbhpjp": {
+    "source": "Для каждого раздела обучения создаётся своя ветка кода. Позже вы сможете просматривать эти ветки и использовать их в своих скриптах.",
+    "context": "Обучение, раздел 1, фрагмент 22",
+    "match": "135-1kbhpjp"
+  },
+  "lesson.documentation": {
+    "source": "Documentation:",
+    "context": "Обучение, раздел 1, фрагмент 23"
+  },
+  "lesson.scriptingBasics": {
+    "source": "Scripting basics",
+    "context": "Обучение, раздел 1, фрагмент 24"
+  },
+  "lesson.text6pj1q3": {
+    "source": "Чтобы отправить крипа на добычу, используйте методы из документации ниже. Команды будут выполняться каждый тик. Метод",
+    "context": "Обучение, раздел 1, фрагмент 25",
+    "match": "152-6pj1q3"
+  },
+  "lesson.text1g7g8e2": {
+    "source": "работает, только когда крип находится рядом с источником.",
+    "context": "Обучение, раздел 1, фрагмент 26",
+    "match": "64-1g7g8e2"
+  },
+  "lesson.text5czpxg": {
+    "source": "Обратиться к крипу по имени можно так:",
+    "context": "Обучение, раздел 1, фрагмент 27",
+    "match": "48-5czpxg"
+  },
+  "lesson.useThe": {
+    "source": ". Use the",
+    "context": "Обучение, раздел 1, фрагмент 28"
+  },
+  "lesson.texth5rj5d": {
+    "source": "как аргумент методу",
+    "context": "Обучение, раздел 1, фрагмент 29",
+    "match": "30-h5rj5d"
+  },
+  "lesson.method": {
+    "source": "method.",
+    "context": "Обучение, раздел 1, фрагмент 30"
+  },
+  "lesson.texttf7n7s": {
+    "source": "Напишите код на вкладке «Скрипт», чтобы крип начал добывать энергию.",
+    "context": "Обучение, раздел 1, фрагмент 31",
+    "match": "69-tf7n7s"
+  },
+  "lesson.texti3j7rg": {
+    "source": "Жёлтое бурлящее пятно внутри крипа означает, что он начал добывать энергию.",
+    "context": "Обучение, раздел 1, фрагмент 32",
+    "match": "100-i3j7rg"
+  },
+  "lesson.text1f8ir5y": {
+    "source": "Для передачи энергии спавну используйте метод",
+    "context": "Обучение, раздел 1, фрагмент 33",
+    "match": "79-1f8ir5y"
+  },
+  "lesson.text11574cy": {
+    "source": ". Крип должен находиться рядом со спавном, поэтому ему придётся вернуться.",
+    "context": "Обучение, раздел 1, фрагмент 34",
+    "match": "112-11574cy"
+  },
+  "lesson.text1cc0wvy": {
+    "source": "Добавьте в программу проверку",
+    "context": "Обучение, раздел 1, фрагмент 35",
+    "match": "42-1cc0wvy"
+  },
+  "lesson.text1e2avgy": {
+    "source": ", и крип сможет сам ходить за энергией, передавать её спавну и возвращаться к источнику.",
+    "context": "Обучение, раздел 1, фрагмент 36",
+    "match": "118-1e2avgy"
+  },
+  "lesson.text15u4b8d": {
+    "source": "Дополните программу, чтобы крип передавал добытую энергию спавну и возвращался к работе.",
+    "context": "Обучение, раздел 1, фрагмент 37",
+    "match": "103-15u4b8d"
+  },
+  "lesson.text1idix90": {
+    "source": "Отлично! Крип будет добывать энергию до конца жизни. Большинство крипов живут 1 500 тиков, затем стареют и погибают. В обучении старение отключено.",
+    "context": "Обучение, раздел 1, фрагмент 38",
+    "match": "198-1idix90"
+  },
+  "lesson.text1pkr5z0": {
+    "source": "Создадим второго рабочего в помощь первому. Нужно ещё 200 единиц энергии. Возможно, придётся подождать, пока добытчик их соберёт. Метод",
+    "context": "Обучение, раздел 1, фрагмент 39",
+    "match": "168-1pkr5z0"
+  },
+  "lesson.text12lpu40": {
+    "source": "до этого момента будет возвращать ошибку",
+    "context": "Обучение, раздел 1, фрагмент 40",
+    "match": "32-12lpu40"
+  },
+  "lesson.6UntilThen": {
+    "source": "(-6) until then.",
+    "context": "Обучение, раздел 1, фрагмент 41"
+  },
+  "lesson.text166ez71": {
+    "source": "Напомним, что для однократного выполнения кода достаточно ввести его на вкладке «Консоль».",
+    "context": "Обучение, раздел 1, фрагмент 42",
+    "match": "65-166ez71"
+  },
+  "lesson.textotgq7x": {
+    "source": "Создайте второго крипа с телом",
+    "context": "Обучение, раздел 1, фрагмент 43",
+    "match": "34-otgq7x"
+  },
+  "lesson.andName": {
+    "source": "and name",
+    "context": "Обучение, раздел 1, фрагмент 44"
+  },
+  "lesson.text5z2ibo": {
+    "source": "Второй крип готов, но не сдвинется с места, пока мы не добавим его в программу.",
+    "context": "Обучение, раздел 1, фрагмент 45",
+    "match": "82-5z2ibo"
+  },
+  "lesson.text1muzsco": {
+    "source": "Можно скопировать весь скрипт для второго крипа, но лучше использовать цикл",
+    "context": "Обучение, раздел 1, фрагмент 46",
+    "match": "128-1muzsco"
+  },
+  "lesson.textu981tm": {
+    "source": "для перебора всех крипов в",
+    "context": "Обучение, раздел 1, фрагмент 47",
+    "match": "31-u981tm"
+  },
+  "lesson.text1a0ske7": {
+    "source": "Распространите программу на обоих крипов.",
+    "context": "Обучение, раздел 1, фрагмент 48",
+    "match": "39-1a0ske7"
+  },
+  "lesson.textj3kf5v": {
+    "source": "Справочник JavaScript:",
+    "context": "Обучение, раздел 1, фрагмент 49",
+    "match": "21-j3kf5v"
+  },
+  "lesson.forInLoops": {
+    "source": "for...in loops",
+    "context": "Обучение, раздел 1, фрагмент 50"
+  },
+  "lesson.text117fl5v": {
+    "source": "Если вы случайно закроете подсказку, её всегда можно открыть снова этой кнопкой.",
+    "context": "Обучение, раздел 1, фрагмент 51",
+    "match": "117-117fl5v"
+  },
+  "lesson.text1m0e7kn": {
+    "source": "Теперь улучшим код. Вынесем поведение рабочих в отдельный",
+    "context": "Обучение, раздел 1, фрагмент 52",
+    "match": "78-1m0e7kn"
+  },
+  "lesson.module": {
+    "source": "module",
+    "context": "Обучение, раздел 1, фрагмент 53"
+  },
+  "lesson.text19ks0ht": {
+    "source": ". Создайте модуль с именем",
+    "context": "Обучение, раздел 1, фрагмент 54",
+    "match": "24-19ks0ht"
+  },
+  "lesson.texttpnh8t": {
+    "source": "в разделе «Модули» слева от редактора. Определите функцию",
+    "context": "Обучение, раздел 1, фрагмент 55",
+    "match": "82-tpnh8t"
+  },
+  "lesson.text1w5p1fs": {
+    "source": "внутри объекта",
+    "context": "Обучение, раздел 1, фрагмент 56",
+    "match": "19-1w5p1fs"
+  },
+  "lesson.textjk4an4": {
+    "source": "и опишите в ней поведение крипа.",
+    "context": "Обучение, раздел 1, фрагмент 57",
+    "match": "38-jk4an4"
+  },
+  "lesson.createA": {
+    "source": "Create a",
+    "context": "Обучение, раздел 1, фрагмент 58"
+  },
+  "lesson.module_9ribih": {
+    "source": "module.",
+    "context": "Обучение, раздел 1, фрагмент 59"
+  },
+  "lesson.text1gpq0dq": {
+    "source": "Организация кода с помощью модулей",
+    "context": "Обучение, раздел 1, фрагмент 60",
+    "match": "32-1gpq0dq"
+  },
+  "lesson.textqy72vj": {
+    "source": "Теперь в главном модуле можно оставить только цикл и вызов нового модуля с помощью метода",
+    "context": "Обучение, раздел 1, фрагмент 62",
+    "match": "107-qy72vj"
+  },
+  "lesson.includeThe": {
+    "source": "Include the",
+    "context": "Обучение, раздел 1, фрагмент 63"
+  },
+  "lesson.text9ctu2": {
+    "source": "в главном модуле.",
+    "context": "Обучение, раздел 1, фрагмент 64",
+    "match": "26-9ctu2"
+  },
+  "lesson.text6wxgdu": {
+    "source": "Так гораздо лучше!",
+    "context": "Обучение, раздел 1, фрагмент 66",
+    "match": "21-6wxgdu"
+  },
+  "lesson.texte0v3gb": {
+    "source": "Добавляя роли и модули, вы сможете управлять множеством крипов. В следующем разделе мы создадим новую роль.",
+    "context": "Обучение, раздел 1, фрагмент 67",
+    "match": "170-e0v3gb"
+  },
+  "lesson.stay": {
+    "source": "Stay",
+    "context": "Обучение, раздел 1, фрагмент 68"
+  },
+  "lesson.nextSection": {
+    "source": "Next section",
+    "context": "Обучение, раздел 1, фрагмент 69"
+  },
+  "lesson.text1ban3hi": {
+    "source": "Начнём. Это игровое поле называется комнатой. В настоящей игре комнаты соединены выходами. В симуляции вам доступна только одна комната.",
+    "context": "Обучение, раздел 1, фрагмент 70",
+    "match": "179-1ban3hi"
+  },
+  "lesson.text1jes74c": {
+    "source": "В центре экрана находится ваш первый спавн — центр колонии.",
+    "context": "Обучение, раздел 1, фрагмент 71",
+    "match": "79-1jes74c"
+  },
+  "lesson.gameWorld": {
+    "source": "Game world",
+    "context": "Обучение, раздел 1, фрагмент 72"
+  },
+  "lesson.text3bztmj": {
+    "source": "Вы управляете игрой с помощью кода на панели внизу экрана.",
+    "context": "Обучение, раздел 1, фрагмент 73",
+    "match": "66-3bztmj"
+  },
+  "lesson.text1q8u77e": {
+    "source": "Нажмите вкладку «Консоль».",
+    "context": "Обучение, раздел 1, фрагмент 74",
+    "match": "24-1q8u77e"
+  },
+  "lesson.textndw7fm": {
+    "source": "В это поле можно ввести код для однократного выполнения.",
+    "context": "Обучение, раздел 1, фрагмент 75",
+    "match": "56-ndw7fm"
+  },
+  "lesson.text1r1ri2e": {
+    "source": "Введите что-нибудь и нажмите Enter.",
+    "context": "Обучение, раздел 1, фрагмент 76",
+    "match": "44-1r1ri2e"
+  },
+  "lesson.textsryod3": {
+    "source": "Результат команды или сообщение об ошибке появится в консоли ниже. Вывод также дублируется в консоли браузера (",
+    "context": "Обучение, раздел 1, фрагмент 77",
+    "match": "127-sryod3"
+  },
+  "lesson.text1u6qa9y": {
+    "source": "), где можно раскрывать объекты для отладки. Чтобы открыть или закрыть нижнюю панель, нажмите",
+    "context": "Обучение, раздел 1, фрагмент 79",
+    "match": "106-1u6qa9y"
+  },
+  "lesson.text9rwja7": {
+    "source": "Теперь напишем что-нибудь полезное.",
+    "context": "Обучение, раздел 1, фрагмент 80",
+    "match": "31-9rwja7"
+  },
+  "lesson.text1n1ktw4": {
+    "source": "Спавн создаёт новых юнитов — крипов — с помощью метода",
+    "context": "Обучение, раздел 1, фрагмент 81",
+    "match": "58-1n1ktw4"
+  },
+  "lesson.text1wp4x8z": {
+    "source": ". Его использование описано в",
+    "context": "Обучение, раздел 1, фрагмент 82",
+    "match": "42-1wp4x8z"
+  },
+  "lesson.documentation_k4r1j5": {
+    "source": "documentation",
+    "context": "Обучение, раздел 1, фрагмент 83"
+  },
+  "lesson.text1b36wic": {
+    "source": ". У каждого крипа есть имя и набор частей тела, определяющих его способности.",
+    "context": "Обучение, раздел 1, фрагмент 84",
+    "match": "75-1b36wic"
+  },
+  "lesson.textksl5r": {
+    "source": "Обратиться к спавну по имени можно так:",
+    "context": "Обучение, раздел 1, фрагмент 85",
+    "match": "57-ksl5r"
+  },
+  "lesson.text1esgx5t": {
+    "source": "Создайте рабочего крипа с массивом частей тела",
+    "context": "Обучение, раздел 1, фрагмент 86",
+    "match": "41-1esgx5t"
+  },
+  "lesson.text10phe4e": {
+    "source": "(в обучении важно точное имя!). Введите код в консоль самостоятельно или скопируйте подсказку ниже.",
+    "context": "Обучение, раздел 1, фрагмент 87",
+    "match": "120-10phe4e"
+  },
+  "lesson.yourColony": {
+    "source": "Your colony",
+    "context": "Обучение, раздел 1, фрагмент 88"
+  },
+  "lesson.creeps": {
+    "source": "Creeps",
+    "context": "Обучение, раздел 1, фрагмент 89"
+  },
+  "lesson.gameObject": {
+    "source": "Game object",
+    "context": "Обучение, раздел 1, фрагмент 90"
+  },
+  "lesson.text1inaoeq": {
+    "source": "Отлично! Теперь вы управляете крипом с именем «Harvester1».",
+    "context": "Обучение, раздел 1, фрагмент 91",
+    "match": "76-1inaoeq"
+  },
+  "lesson.text1uub88i": {
+    "source": "Инструмент «Осмотр» показывает характеристики крипа или другого объекта.",
+    "context": "Обучение, раздел 1, фрагмент 92",
+    "match": "100-1uub88i"
+  },
+  "lesson.text1pk159d": {
+    "source": "В этом разделе мы познакомимся с ключевым стратегическим объектом комнаты — это",
+    "context": "Обучение, раздел 2, фрагмент 1",
+    "match": "78-1pk159d"
+  },
+  "lesson.roomController": {
+    "source": "Room Controller",
+    "context": "Обучение, раздел 2, фрагмент 2"
+  },
+  "lesson.text6c6nsd": {
+    "source": ". Владение этим неразрушимым сооружением позволяет строить в комнате. Чем выше уровень контроллера, тем больше сооружений доступно.",
+    "context": "Обучение, раздел 2, фрагмент 3",
+    "match": "153-6c6nsd"
+  },
+  "lesson.text1rk0bqv": {
+    "source": "Чтобы повысить уровень контроллера, нам понадобится ещё один рабочий. Назовём его «Upgrader1». Позже мы автоматизируем создание крипов, а сейчас введём команду в консоль вручную.",
+    "context": "Обучение, раздел 2, фрагмент 5",
+    "match": "223-1rk0bqv"
+  },
+  "lesson.text1ay7zx7": {
+    "source": "Создайте крипа с телом",
+    "context": "Обучение, раздел 2, фрагмент 6",
+    "match": "27-1ay7zx7"
+  },
+  "lesson.andTheName": {
+    "source": "and the name",
+    "context": "Обучение, раздел 2, фрагмент 7"
+  },
+  "lesson.control": {
+    "source": "Control",
+    "context": "Обучение, раздел 2, фрагмент 9"
+  },
+  "lesson.text14kt2ik": {
+    "source": "Крип «Upgrader1» отправился выполнять ту же задачу, что и добытчик. Нам нужно разделить их роли.",
+    "context": "Обучение, раздел 2, фрагмент 11",
+    "match": "128-14kt2ik"
+  },
+  "lesson.text15i4cvm": {
+    "source": "Для этого используем свойство",
+    "context": "Обучение, раздел 2, фрагмент 12",
+    "match": "34-15i4cvm"
+  },
+  "lesson.text6y3vr3": {
+    "source": "каждого крипа. В нём можно хранить произвольные данные. Так мы назначим крипам разные роли.",
+    "context": "Обучение, раздел 2, фрагмент 13",
+    "match": "143-6y3vr3"
+  },
+  "lesson.texts28d5f": {
+    "source": "Все сохранённые данные доступны через глобальный объект",
+    "context": "Обучение, раздел 2, фрагмент 14",
+    "match": "51-s28d5f"
+  },
+  "lesson.textclcv66": {
+    "source": ". Используйте его по своему усмотрению.",
+    "context": "Обучение, раздел 2, фрагмент 15",
+    "match": "40-clcv66"
+  },
+  "lesson.writeAProperty": {
+    "source": "Write a property",
+    "context": "Обучение, раздел 2, фрагмент 16"
+  },
+  "lesson.texts4evr5": {
+    "source": "в память добытчика, а",
+    "context": "Обучение, раздел 2, фрагмент 17",
+    "match": "42-s4evr5"
+  },
+  "lesson.text1v94y5j": {
+    "source": "— в память улучшателя через консоль.",
+    "context": "Обучение, раздел 2, фрагмент 18",
+    "match": "53-1v94y5j"
+  },
+  "lesson.memoryObject": {
+    "source": "Memory object",
+    "context": "Обучение, раздел 2, фрагмент 19"
+  },
+  "lesson.text1xi84t1": {
+    "source": "Память крипов можно проверить на панели сведений о крипе слева или на вкладке «Память».",
+    "context": "Обучение, раздел 2, фрагмент 20",
+    "match": "107-1xi84t1"
+  },
+  "lesson.texto23oci": {
+    "source": "Теперь зададим поведение нового крипа. Оба крипа должны добывать энергию, но крип с ролью",
+    "context": "Обучение, раздел 2, фрагмент 21",
+    "match": "110-o23oci"
+  },
+  "lesson.text1ak0hpu": {
+    "source": "должен доставлять её спавну, а крип с ролью",
+    "context": "Обучение, раздел 2, фрагмент 22",
+    "match": "59-1ak0hpu"
+  },
+  "lesson.text1xawg6c": {
+    "source": "— идти к контроллеру и применять к нему функцию",
+    "context": "Обучение, раздел 2, фрагмент 23",
+    "match": "50-1xawg6c"
+  },
+  "lesson.text1aytfdi": {
+    "source": ". Получить объект контроллера можно через свойство",
+    "context": "Обучение, раздел 2, фрагмент 24",
+    "match": "61-1aytfdi"
+  },
+  "lesson.property": {
+    "source": "property).",
+    "context": "Обучение, раздел 2, фрагмент 25"
+  },
+  "lesson.text1qtte71": {
+    "source": "Для этого создадим модуль с именем",
+    "context": "Обучение, раздел 2, фрагмент 26",
+    "match": "53-1qtte71"
+  },
+  "lesson.textrfzbc8": {
+    "source": "Создайте модуль",
+    "context": "Обучение, раздел 2, фрагмент 27",
+    "match": "19-rfzbc8"
+  },
+  "lesson.text1kl79sd": {
+    "source": "с логикой поведения нового крипа.",
+    "context": "Обучение, раздел 2, фрагмент 28",
+    "match": "42-1kl79sd"
+  },
+  "lesson.textffe5sm": {
+    "source": "Сейчас в главном модуле все крипы выполняют одну роль. Подключите новый модуль и разделите поведение по значению свойства",
+    "context": "Обучение, раздел 2, фрагмент 30",
+    "match": "127-ffe5sm"
+  },
+  "lesson.text6a3gt1": {
+    "source": ", заданного ранее.",
+    "context": "Обучение, раздел 2, фрагмент 31",
+    "match": "29-6a3gt1"
+  },
+  "lesson.textbprslr": {
+    "source": "Примените логику модуля",
+    "context": "Обучение, раздел 2, фрагмент 32",
+    "match": "31-bprslr"
+  },
+  "lesson.texthvbnxv": {
+    "source": "к крипу с ролью",
+    "context": "Обучение, раздел 2, фрагмент 33",
+    "match": "26-hvbnxv"
+  },
+  "lesson.textsy31mt": {
+    "source": "и проверьте результат.",
+    "context": "Обучение, раздел 2, фрагмент 34",
+    "match": "27-sy31mt"
+  },
+  "lesson.textzirtmb": {
+    "source": "Отлично, вы повысили уровень контроллера!",
+    "context": "Обучение, раздел 2, фрагмент 36",
+    "match": "49-zirtmb"
+  },
+  "lesson.important": {
+    "source": "Important:",
+    "context": "Обучение, раздел 2, фрагмент 37"
+  },
+  "lesson.text2ozohy": {
+    "source": "Если не улучшать контроллер 20 000 тиков, он потеряет один уровень. На уровне 0 вы потеряете комнату и другой игрок сможет её занять. Следите, чтобы хотя бы один крип регулярно вызывал функцию",
+    "context": "Обучение, раздел 2, фрагмент 38",
+    "match": "269-2ozohy"
+  },
+  "lesson.text1wlr3j7": {
+    "source": "Улучшив контроллер, вы открыли стены, укрепления и расширения. О стенах и укреплениях поговорим в следующем разделе, а пока займёмся расширениями.",
+    "context": "Обучение, раздел 3, фрагмент 1",
+    "match": "192-1wlr3j7"
+  },
+  "lesson.extensions": {
+    "source": "Extensions",
+    "context": "Обучение, раздел 3, фрагмент 2"
+  },
+  "lesson.text1kysele": {
+    "source": "нужны для создания крупных крипов. Крип с одной частью тела каждого типа работает медленно. Добавив несколько частей",
+    "context": "Обучение, раздел 3, фрагмент 3",
+    "match": "112-1kysele"
+  },
+  "lesson.text15d9j4h": {
+    "source": ", вы пропорционально ускорите его работу.",
+    "context": "Обучение, раздел 3, фрагмент 4",
+    "match": "41-15d9j4h"
+  },
+  "lesson.textj0eu62": {
+    "source": "Такой крип стоит дорого, а спавн вмещает лишь 300 единиц энергии. Для создания более дорогих крипов нужны расширения.",
+    "context": "Обучение, раздел 3, фрагмент 5",
+    "match": "161-j0eu62"
+  },
+  "lesson.texttv3muk": {
+    "source": "Отлично, все сооружения заполнены энергией. Пора создать крупного крипа!",
+    "context": "Обучение, раздел 3, фрагмент 7",
+    "match": "88-tv3muk"
+  },
+  "lesson.text821i8r": {
+    "source": "Всего в спавне и расширениях 550 единиц энергии. Этого хватит на крипа с телом",
+    "context": "Обучение, раздел 3, фрагмент 8",
+    "match": "107-821i8r"
+  },
+  "lesson.text1e3iali": {
+    "source": ". Он будет работать вчетверо быстрее обычного рабочего. Чтобы компенсировать вес тела, добавим ещё одну часть",
+    "context": "Обучение, раздел 3, фрагмент 9",
+    "match": "108-1e3iali"
+  },
+  "lesson.textxg78d9": {
+    "source": ". Но даже двух частей мало для скорости небольшого крипа. Для этого нужны четыре части",
+    "context": "Обучение, раздел 3, фрагмент 10",
+    "match": "115-xg78d9"
+  },
+  "lesson.text1099b9j": {
+    "source": "или дорога.",
+    "context": "Обучение, раздел 3, фрагмент 11",
+    "match": "19-1099b9j"
+  },
+  "lesson.theName": {
+    "source": ", the name",
+    "context": "Обучение, раздел 3, фрагмент 13"
+  },
+  "lesson.and": {
+    "source": ", and",
+    "context": "Обучение, раздел 3, фрагмент 14"
+  },
+  "lesson.role": {
+    "source": "role.",
+    "context": "Обучение, раздел 3, фрагмент 15"
+  },
+  "lesson.text84ih0w": {
+    "source": "На создание крипа ушла вся энергия спавна и расширений.",
+    "context": "Обучение, раздел 3, фрагмент 17",
+    "match": "78-84ih0w"
+  },
+  "lesson.text1y1388p": {
+    "source": "Выберем крипа и посмотрим, как он работает.",
+    "context": "Обучение, раздел 3, фрагмент 18",
+    "match": "45-1y1388p"
+  },
+  "lesson.text1ix0fsg": {
+    "source": "Нажмите на крипа Harvester2.",
+    "context": "Обучение, раздел 3, фрагмент 19",
+    "match": "30-1ix0fsg"
+  },
+  "lesson.text1asp5e5": {
+    "source": "На панели справа видно, что этот крип добывает 8 единиц энергии за тик. Несколько таких крипов успеют опустошить источник до его восстановления и обеспечат колонии максимальную добычу.",
+    "context": "Обучение, раздел 3, фрагмент 20",
+    "match": "210-1asp5e5"
+  },
+  "lesson.text6ucq4k": {
+    "source": "Повышайте уровень контроллера, стройте расширения и создавайте более мощных крипов. Заменив множество мелких крипов несколькими крупными, вы также снизите затраты CPU на управление. Это особенно важно в сетевой игре.",
+    "context": "Обучение, раздел 3, фрагмент 21",
+    "match": "324-6ucq4k"
+  },
+  "lesson.text1eju0vk": {
+    "source": "В следующем разделе мы автоматизируем создание крипов.",
+    "context": "Обучение, раздел 3, фрагмент 22",
+    "match": "94-1eju0vk"
+  },
+  "lesson.text3q8wy": {
+    "source": "На втором уровне контроллера можно построить",
+    "context": "Обучение, раздел 3, фрагмент 25",
+    "match": "31-3q8wy"
+  },
+  "lesson.5Extensions": {
+    "source": "5 extensions",
+    "context": "Обучение, раздел 3, фрагмент 26"
+  },
+  "lesson.textkplqwi": {
+    "source": ". С каждым уровнем их число растёт.",
+    "context": "Обучение, раздел 3, фрагмент 27",
+    "match": "70-kplqwi"
+  },
+  "lesson.textr5nfph": {
+    "source": "Спавн может использовать расширения в любой точке комнаты независимо от расстояния. Для удобства мы уже разместили стройплощадки.",
+    "context": "Обучение, раздел 3, фрагмент 28",
+    "match": "198-r5nfph"
+  },
+  "lesson.text1l62d5w": {
+    "source": "Создадим крипа для строительства. Действуем как раньше, но на этот раз зададим",
+    "context": "Обучение, раздел 3, фрагмент 29",
+    "match": "150-1l62d5w"
+  },
+  "lesson.text12domdr": {
+    "source": "нового крипа прямо в методе",
+    "context": "Обучение, раздел 3, фрагмент 30",
+    "match": "37-12domdr"
+  },
+  "lesson.text14n1uxm": {
+    "source": ", передав третьим аргументом.",
+    "context": "Обучение, раздел 3, фрагмент 31",
+    "match": "36-14n1uxm"
+  },
+  "lesson.asItsMemory": {
+    "source": "as its memory.",
+    "context": "Обучение, раздел 3, фрагмент 32"
+  },
+  "lesson.text1hdkxrm": {
+    "source": "Новый крип не начнёт работать, пока мы не зададим поведение для роли",
+    "context": "Обучение, раздел 3, фрагмент 34",
+    "match": "66-1hdkxrm"
+  },
+  "lesson.text57y8jg": {
+    "source": "Как и раньше, вынесем роль в отдельный модуль",
+    "context": "Обучение, раздел 3, фрагмент 35",
+    "match": "54-57y8jg"
+  },
+  "lesson.textqjh249": {
+    "source": ". Для строительства используйте метод",
+    "context": "Обучение, раздел 3, фрагмент 36",
+    "match": "52-qjh249"
+  },
+  "lesson.text1pp2awt": {
+    "source": "на стройплощадках, которые можно найти с помощью",
+    "context": "Обучение, раздел 3, фрагмент 37",
+    "match": "39-1pp2awt"
+  },
+  "lesson.text1df8w4": {
+    "source": ". Нужную для строительства энергию крип может добывать самостоятельно.",
+    "context": "Обучение, раздел 3, фрагмент 38",
+    "match": "72-1df8w4"
+  },
+  "lesson.text1q38yrt": {
+    "source": "Чтобы крип расходовал весь груз и не бегал впустую, добавим логическую переменную",
+    "context": "Обучение, раздел 3, фрагмент 39",
+    "match": "147-1q38yrt"
+  },
+  "lesson.text3ehy1f": {
+    "source": ". Она подскажет, когда пора сменить задачу. Чтобы видеть намерения крипа, добавим вызов",
+    "context": "Обучение, раздел 3, фрагмент 40",
+    "match": "66-3ehy1f"
+  },
+  "lesson.callAnd": {
+    "source": "call and",
+    "context": "Обучение, раздел 3, фрагмент 41"
+  },
+  "lesson.optionToThe": {
+    "source": "option to the",
+    "context": "Обучение, раздел 3, фрагмент 42"
+  },
+  "lesson.text1bdyhbq": {
+    "source": ".",
+    "context": "Обучение, раздел 3, фрагмент 43",
+    "match": "43-1bdyhbq"
+  },
+  "lesson.text1eblj1u": {
+    "source": "Создайте модуль",
+    "context": "Обучение, раздел 3, фрагмент 44",
+    "match": "17-1eblj1u"
+  },
+  "lesson.text1hguozp": {
+    "source": "с логикой поведения нового крипа.",
+    "context": "Обучение, раздел 3, фрагмент 45",
+    "match": "38-1hguozp"
+  },
+  "lesson.textnfc901": {
+    "source": "Вызовем новую роль в главном модуле и дождёмся результата.",
+    "context": "Обучение, раздел 3, фрагмент 47",
+    "match": "79-nfc901"
+  },
+  "lesson.text12kptfd": {
+    "source": "Используя модуль",
+    "context": "Обучение, раздел 3, фрагмент 48",
+    "match": "19-12kptfd"
+  },
+  "lesson.textrsg0sa": {
+    "source": "для нового крипа, постройте все пять расширений.",
+    "context": "Обучение, раздел 3, фрагмент 49",
+    "match": "41-rsg0sa"
+  },
+  "lesson.texten7czp": {
+    "source": "Расширения построены. Теперь научимся их использовать.",
+    "context": "Обучение, раздел 3, фрагмент 51",
+    "match": "67-en7czp"
+  },
+  "lesson.textb1tvhy": {
+    "source": "Научите добытчиков носить энергию и в спавн, и в расширения. Для этого можно использовать объект",
+    "context": "Обучение, раздел 3, фрагмент 52",
+    "match": "155-b1tvhy"
+  },
+  "lesson.text1qesxzp": {
+    "source": "или искать сооружения в комнате с помощью",
+    "context": "Обучение, раздел 3, фрагмент 53",
+    "match": "49-1qesxzp"
+  },
+  "lesson.text12q6hbh": {
+    "source": ". В обоих случаях отфильтруйте объекты по условию",
+    "context": "Обучение, раздел 3, фрагмент 54",
+    "match": "75-12q6hbh"
+  },
+  "lesson.text16kqyxq": {
+    "source": "(или по условию",
+    "context": "Обучение, раздел 3, фрагмент 55",
+    "match": "19-16kqyxq"
+  },
+  "lesson.text1od6rv6": {
+    "source": ") и проверьте, сколько энергии в них помещается.",
+    "context": "Обучение, раздел 3, фрагмент 56",
+    "match": "49-1od6rv6"
+  },
+  "lesson.text1p4qcid": {
+    "source": "Доработайте логику модуля",
+    "context": "Обучение, раздел 3, фрагмент 57",
+    "match": "30-1p4qcid"
+  },
+  "lesson.textoaflms": {
+    "source": "Чтобы узнать общее количество доступной энергии в комнате, используйте свойство",
+    "context": "Обучение, раздел 3, фрагмент 59",
+    "match": "72-oaflms"
+  },
+  "lesson.text1guef51": {
+    "source": ". Выведем его значение в консоль, чтобы следить за заполнением расширений.",
+    "context": "Обучение, раздел 3, фрагмент 60",
+    "match": "111-1guef51"
+  },
+  "lesson.text1t4fcr4": {
+    "source": "Заполните энергией все пять расширений и спавн.",
+    "context": "Обучение, раздел 3, фрагмент 61",
+    "match": "52-1t4fcr4"
+  },
+  "lesson.text5g60xh": {
+    "source": "До сих пор мы создавали крипов через консоль. Делать это постоянно неудобно. Вся идея Screeps в том, чтобы колония управляла собой сама. Научим спавн самостоятельно создавать крипов в комнате.",
+    "context": "Обучение, раздел 4, фрагмент 1",
+    "match": "255-5g60xh"
+  },
+  "lesson.text18kbaqr": {
+    "source": "Это сложная тема. Многие игроки месяцами совершенствуют код автоматического создания крипов. Начнём с простого примера и разберём основные принципы.",
+    "context": "Обучение, раздел 4, фрагмент 2",
+    "match": "202-18kbaqr"
+  },
+  "lesson.textkc8cl5": {
+    "source": "Старые крипы погибают от возраста и по другим причинам, им нужна замена. Игра не сообщает отдельным событием о гибели конкретного крипа. Проще всего подсчитывать крипов нужного типа и создавать новых, когда их становится слишком мало.",
+    "context": "Обучение, раздел 4, фрагмент 4",
+    "match": "289-kc8cl5"
+  },
+  "lesson.text18a01ek": {
+    "source": "Подсчитать крипов нужного типа можно разными способами. Один из них — отфильтровать",
+    "context": "Обучение, раздел 4, фрагмент 5",
+    "match": "99-18a01ek"
+  },
+  "lesson.text16jq1yd": {
+    "source": "с помощью функции",
+    "context": "Обучение, раздел 4, фрагмент 6",
+    "match": "20-16jq1yd"
+  },
+  "lesson.text16o342": {
+    "source": "по роли в памяти крипа. Попробуем сделать это и вывести результат в консоль.",
+    "context": "Обучение, раздел 4, фрагмент 7",
+    "match": "114-16o342"
+  },
+  "lesson.text1ylrd5f": {
+    "source": "Выведите количество крипов с ролью",
+    "context": "Обучение, раздел 4, фрагмент 8",
+    "match": "52-1ylrd5f"
+  },
+  "lesson.text1rq5a7h": {
+    "source": "в консоль.",
+    "context": "Обучение, раздел 4, фрагмент 9",
+    "match": "17-1rq5a7h"
+  },
+  "lesson.text37yzzf": {
+    "source": "Допустим, нам всегда нужно хотя бы два добытчика. Проще всего вызывать",
+    "context": "Обучение, раздел 4, фрагмент 13",
+    "match": "104-37yzzf"
+  },
+  "lesson.text14w47d": {
+    "source": "каждый раз, когда их меньше двух. Имя можно не указывать, тогда оно присвоится автоматически. Не забудьте задать роль.",
+    "context": "Обучение, раздел 4, фрагмент 14",
+    "match": "168-14w47d"
+  },
+  "lesson.text408ha2": {
+    "source": "Чтобы видеть, какой крип создаётся, добавим вызов",
+    "context": "Обучение, раздел 4, фрагмент 15",
+    "match": "24-408ha2"
+  },
+  "lesson.text5fq9lz": {
+    "source": ".",
+    "context": "Обучение, раздел 4, фрагмент 16",
+    "match": "55-5fq9lz"
+  },
+  "lesson.textkvuhv2": {
+    "source": "Добавьте логику для",
+    "context": "Обучение, раздел 4, фрагмент 17",
+    "match": "17-kvuhv2"
+  },
+  "lesson.textz5qy0": {
+    "source": "в главный модуль.",
+    "context": "Обучение, раздел 4, фрагмент 18",
+    "match": "20-z5qy0"
+  },
+  "lesson.text1mxmw6p": {
+    "source": "Смоделируем гибель одного из добытчиков. Отдайте крипу команду",
+    "context": "Обучение, раздел 4, фрагмент 19",
+    "match": "98-1mxmw6p"
+  },
+  "lesson.text1qq9s7o": {
+    "source": "через консоль или панель свойств справа.",
+    "context": "Обучение, раздел 4, фрагмент 20",
+    "match": "66-1qq9s7o"
+  },
+  "lesson.textfdg4gs": {
+    "source": "Отдайте одному из добытчиков команду suicide.",
+    "context": "Обучение, раздел 4, фрагмент 21",
+    "match": "35-fdg4gs"
+  },
+  "lesson.textcqbzm5": {
+    "source": "В консоли видно, что как только добытчиков стало меньше двух, спавн сразу начал создавать нового крипа с новым именем.",
+    "context": "Обучение, раздел 4, фрагмент 22",
+    "match": "127-cqbzm5"
+  },
+  "lesson.text1xwgfj2": {
+    "source": "Память погибших крипов сохраняется для повторного использования. Если каждый раз давать крипам случайные имена, память может переполниться. Очищайте её в начале каждого тика до выполнения кода создания крипов.",
+    "context": "Обучение, раздел 4, фрагмент 23",
+    "match": "267-1xwgfj2"
+  },
+  "lesson.text1hahr53": {
+    "source": "Добавьте код очистки памяти.",
+    "context": "Обучение, раздел 4, фрагмент 24",
+    "match": "29-1hahr53"
+  },
+  "lesson.text12utn4l": {
+    "source": "Теперь данные погибших крипов удаляются, и мы экономим память.",
+    "context": "Обучение, раздел 4, фрагмент 25",
+    "match": "81-12utn4l"
+  },
+  "lesson.text1wr3req": {
+    "source": "Поддерживать нужное количество крипов можно и без замены погибших. Для этого есть метод",
+    "context": "Обучение, раздел 4, фрагмент 26",
+    "match": "132-1wr3req"
+  },
+  "lesson.text1dkq5cp": {
+    "source": ". В обучении старение крипов отключено, поэтому рекомендуем изучить этот метод самостоятельно.",
+    "context": "Обучение, раздел 4, фрагмент 27",
+    "match": "109-1dkq5cp"
+  },
+  "lesson.text1kbxpgr": {
+    "source": "В мире Screeps на вашу территорию могут претендовать другие игроки. Время от времени в комнату также вторгаются нейтральные крипы под управлением компьютера. Чтобы колония развивалась, позаботьтесь о её защите.",
+    "context": "Обучение, раздел 5, фрагмент 1",
+    "match": "248-1kbxpgr"
+  },
+  "lesson.text1cxwxp9": {
+    "source": "Защита комнаты",
+    "context": "Обучение, раздел 5, фрагмент 3",
+    "match": "19-1cxwxp9"
+  },
+  "lesson.text1oq77mj": {
+    "source": "Повреждённые сооружения могут ремонтировать и крипы, и башни. Попробуем поручить это башне. Нам понадобится метод",
+    "context": "Обучение, раздел 5, фрагмент 5",
+    "match": "118-1oq77mj"
+  },
+  "lesson.text11cvgat": {
+    "source": ". Ещё нам нужны метод",
+    "context": "Обучение, раздел 5, фрагмент 6",
+    "match": "31-11cvgat"
+  },
+  "lesson.textg0qtkx": {
+    "source": "и фильтр для поиска повреждённых стен.",
+    "context": "Обучение, раздел 5, фрагмент 7",
+    "match": "41-g0qtkx"
+  },
+  "lesson.textg36lno": {
+    "source": "Стены не принадлежат игрокам, поэтому для их поиска нужна константа",
+    "context": "Обучение, раздел 5, фрагмент 8",
+    "match": "84-g36lno"
+  },
+  "lesson.ratherThan": {
+    "source": "rather than",
+    "context": "Обучение, раздел 5, фрагмент 9"
+  },
+  "lesson.text1tseytk": {
+    "source": "Отремонтируйте все повреждённые стены.",
+    "context": "Обучение, раздел 5, фрагмент 10",
+    "match": "29-1tseytk"
+  },
+  "lesson.text12cuu5a": {
+    "source": "Все повреждения после нападения устранены!",
+    "context": "Обучение, раздел 5, фрагмент 13",
+    "match": "49-12cuu5a"
+  },
+  "lesson.textopm9e5": {
+    "source": "Поздравляем, вы прошли обучение! У вас достаточно знаний и кода для сетевой игры. Выберите комнату, основайте колонию и начните борьбу за господство в мире Screeps!",
+    "context": "Обучение, раздел 5, фрагмент 14",
+    "match": "229-opm9e5"
+  },
+  "lesson.textv73bzn": {
+    "source": "Если вам хочется разобраться в тонкостях игры или задать вопрос, загляните сюда:",
+    "context": "Обучение, раздел 5, фрагмент 15",
+    "match": "110-v73bzn"
+  },
+  "lesson.documentation_59iejl": {
+    "source": "Documentation",
+    "context": "Обучение, раздел 5, фрагмент 16"
+  },
+  "lesson.forum": {
+    "source": "Forum",
+    "context": "Обучение, раздел 5, фрагмент 17"
+  },
+  "lesson.discordServer": {
+    "source": "Discord server",
+    "context": "Обучение, раздел 5, фрагмент 18"
+  },
+  "lesson.text1x8ysme": {
+    "source": "Удачи в программировании!",
+    "context": "Обучение, раздел 5, фрагмент 19",
+    "match": "19-1x8ysme"
+  },
+  "lesson.finish": {
+    "source": "Finish",
+    "context": "Обучение, раздел 5, фрагмент 21"
+  },
+  "lesson.text87rvwh": {
+    "source": "Через левый вход в комнату проник вражеский крип и напал на колонию. Стены пока его сдерживают, но рано или поздно рухнут. Нужно действовать.",
+    "context": "Обучение, раздел 5, фрагмент 22",
+    "match": "203-87rvwh"
+  },
+  "lesson.textcp96b": {
+    "source": "Самый надёжный способ остановить атаку — включить в комнате",
+    "context": "Обучение, раздел 5, фрагмент 23",
+    "match": "54-cp96b"
+  },
+  "lesson.safeMode": {
+    "source": "Safe Mode",
+    "context": "Обучение, раздел 5, фрагмент 24"
+  },
+  "lesson.textjusn8n": {
+    "source": ". В этом режиме чужие крипы не смогут применять в комнате вредоносные методы, а вы по-прежнему сможете защищаться.",
+    "context": "Обучение, раздел 5, фрагмент 25",
+    "match": "138-jusn8n"
+  },
+  "lesson.textyhncrc": {
+    "source": "Безопасный режим включается через контроллер комнаты, если у него остались активации. Используем одну из них.",
+    "context": "Обучение, раздел 5, фрагмент 26",
+    "match": "152-yhncrc"
+  },
+  "lesson.text1vioroq": {
+    "source": "Включите безопасный режим.",
+    "context": "Обучение, раздел 5, фрагмент 27",
+    "match": "19-1vioroq"
+  },
+  "lesson.textb6zvu4": {
+    "source": "Вражеский крип перестал атаковать стену, потому что его методы заблокированы. Включайте безопасный режим, когда оборона перестаёт справляться.",
+    "context": "Обучение, раздел 5, фрагмент 28",
+    "match": "159-b6zvu4"
+  },
+  "lesson.text1306vvi": {
+    "source": "Теперь избавимся от незваных гостей.",
+    "context": "Обучение, раздел 5, фрагмент 29",
+    "match": "48-1306vvi"
+  },
+  "lesson.text1nqnqll": {
+    "source": "Проще всего защищать комнату с помощью башен. Они расходуют энергию и могут атаковать или лечить любого крипа в комнате. Эффект зависит от расстояния до цели.",
+    "context": "Обучение, раздел 5, фрагмент 30",
+    "match": "203-1nqnqll"
+  },
+  "lesson.text8apbp2": {
+    "source": "Сначала заложим фундамент башни. Выберите любое место внутри стен и разместите стройплощадку кнопкой «Строить» на верхней панели.",
+    "context": "Обучение, раздел 5, фрагмент 31",
+    "match": "202-8apbp2"
+  },
+  "lesson.textzhutm6": {
+    "source": "Разместите стройплощадку башни вручную или с помощью кода ниже.",
+    "context": "Обучение, раздел 5, фрагмент 32",
+    "match": "77-zhutm6"
+  },
+  "lesson.text1ekldoc": {
+    "source": "Крип Builder1 сразу приступил к строительству. Дождёмся завершения.",
+    "context": "Обучение, раздел 5, фрагмент 33",
+    "match": "90-1ekldoc"
+  },
+  "lesson.textdxp4a": {
+    "source": "Башне нужна энергия. Научим добытчиков доставлять её и к башне. Для этого добавьте константу",
+    "context": "Обучение, раздел 5, фрагмент 34",
+    "match": "151-dxp4a"
+  },
+  "lesson.textnz5hac": {
+    "source": "в фильтр сооружений, которым добытчик доставляет энергию.",
+    "context": "Обучение, раздел 5, фрагмент 35",
+    "match": "55-nz5hac"
+  },
+  "lesson.add": {
+    "source": "Add",
+    "context": "Обучение, раздел 5, фрагмент 36"
+  },
+  "lesson.toTheModule": {
+    "source": "to the module",
+    "context": "Обучение, раздел 5, фрагмент 37"
+  },
+  "lesson.textt03jwa": {
+    "source": "и дождитесь, когда в башне появится энергия.",
+    "context": "Обучение, раздел 5, фрагмент 38",
+    "match": "47-t03jwa"
+  },
+  "lesson.texte6u6d7": {
+    "source": "Отлично, башня готова!",
+    "context": "Обучение, раздел 5, фрагмент 40",
+    "match": "38-e6u6d7"
+  },
+  "lesson.textw4ihwt": {
+    "source": "У башни есть несколько методов, похожих на методы крипа:",
+    "context": "Обучение, раздел 5, фрагмент 41",
+    "match": "50-w4ihwt"
+  },
+  "lesson.text19jlch5": {
+    "source": ". Каждое действие стоит 10 единиц энергии. Примените",
+    "context": "Обучение, раздел 5, фрагмент 43",
+    "match": "52-19jlch5"
+  },
+  "lesson.text1anstia": {
+    "source": "к ближайшему обнаруженному противнику. Помните о расстоянии: при тех же затратах энергии эффект может быть в несколько раз сильнее!",
+    "context": "Обучение, раздел 5, фрагмент 44",
+    "match": "147-1anstia"
+  },
+  "lesson.textxola58": {
+    "source": "Чтобы получить объект башни напрямую, используйте её ID с панели справа и метод",
+    "context": "Обучение, раздел 5, фрагмент 45",
+    "match": "87-xola58"
+  },
+  "lesson.text187bo36": {
+    "source": "Уничтожьте вражеского крипа с помощью башни.",
+    "context": "Обучение, раздел 5, фрагмент 46",
+    "match": "51-187bo36"
+  },
+  "lesson.text1nlrh9n": {
+    "source": "Враг повержен, и колония может вздохнуть спокойно. За время атаки захватчик успел повредить несколько стен. Настроим автоматический ремонт.",
+    "context": "Обучение, раздел 5, фрагмент 47",
+    "match": "164-1nlrh9n"
+  },
+  "dialog.yesIHave": {
+    "source": "Yes, I have",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.goToTutorial": {
+    "source": "Go to Tutorial",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.text13ep1ek": {
+    "source": "В этой комнате только один источник энергии. По мере развития колонии её может не хватить. Для первой колонии рекомендуем комнату с двумя источниками.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "195-13ep1ek"
+  },
+  "dialog.text1b1qrcn": {
+    "source": "Разместить спавн в этой комнате?",
+    "context": "Подтверждения и размещение спавна",
+    "match": "52-1b1qrcn"
+  },
+  "dialog.warning": {
+    "source": "Warning!️",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.text8oo415": {
+    "source": "Вы собираетесь обосноваться за пределами зоны новичков!",
+    "context": "Подтверждения и размещение спавна",
+    "match": "53-8oo415"
+  },
+  "dialog.noviceArea": {
+    "source": "Novice Area",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.texteitkqu": {
+    "source": "защищает начинающих от столкновений с более опытными игроками. Если вы ещё не освоились в игре, за пределами этой зоны вы можете стать лёгкой добычей.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "233-eitkqu"
+  },
+  "dialog.textr8lpej": {
+    "source": "Основать колонию здесь?",
+    "context": "Подтверждения и размещение спавна",
+    "match": "48-r8lpej"
+  },
+  "dialog.proceed": {
+    "source": "Proceed",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.goToNoviceArea": {
+    "source": "Go to Novice Area",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.text183lv2x": {
+    "source": "В этом секторе планируется новая зона новичков или возрождения. Если вы займёте комнату, в будущем она может стать частью такой зоны.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "144-183lv2x"
+  },
+  "dialog.warning_zjkagf": {
+    "source": "Warning:",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.congratulations": {
+    "source": "Congratulations!",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.text8yo7ph": {
+    "source": "Это ваша первая комната и первый спавн. Отсюда начнётся ваше освоение мира Screeps.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "114-8yo7ph"
+  },
+  "dialog.texttxanw1": {
+    "source": "В честь основания колонии мы включили",
+    "context": "Подтверждения и размещение спавна",
+    "match": "46-txanw1"
+  },
+  "dialog.safeMode": {
+    "source": "safe mode",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.text33a8v0": {
+    "source": "в вашей комнате. Чужие крипы не смогут применять здесь вредоносные методы. Защита действует 20 000 тиков (около 15 часов в зависимости от длины тика). Используйте это время, чтобы освоиться и",
+    "context": "Подтверждения и размещение спавна",
+    "match": "244-33a8v0"
+  },
+  "dialog.setUpYourOwnDefenses": {
+    "source": "set up your own defenses",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.goodLuckAndHaveFunScripting": {
+    "source": "Good luck and have fun scripting!",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.textsziob8": {
+    "source": "Перед игрой в постоянном мире рекомендуем пройти пошаговое обучение основам игры. Вы уже прошли обучение?",
+    "context": "Подтверждения и размещение спавна",
+    "match": "191-sziob8"
+  },
+  "dialog.enterName": {
+    "source": "Enter name:",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.name": {
+    "source": "Name",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.cancel": {
+    "source": "Cancel",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.ok": {
+    "source": "OK",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.yes": {
+    "source": "Yes",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.no": {
+    "source": "No",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.getAccess": {
+    "source": "Get Access",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.text1cds1xh": {
+    "source": "Основать колонию здесь?",
+    "context": "Подтверждения и размещение спавна",
+    "match": "45-1cds1xh"
+  },
+  "dialog.textonggw5": {
+    "source": "предназначен для игроков без подписки. Лимит CPU здесь ограничен. Использовать весь ваш CPU на этом шарде не получится.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "111-onggw5"
+  },
+  "dialog.textpwlj0u": {
+    "source": "У вас нет доступа к захвату комнат на этом шарде.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "51-pwlj0u"
+  },
+  "dialog.respawn": {
+    "source": "Respawn",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.close": {
+    "source": "Close",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.continue": {
+    "source": "Continue",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.warning_xln2lm": {
+    "source": "Warning!",
+    "context": "Подтверждения и размещение спавна"
+  },
+  "dialog.textasqpk3": {
+    "source": "Здесь пока нельзя основать колонию. Выберите другую комнату.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "74-asqpk3"
+  },
+  "dialog.text47wm9r": {
+    "source": "Комната находится в зоне новичков. Здесь могут начать игру только игроки с GCL ниже 4. Выберите другую комнату.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "122-47wm9r"
+  },
+  "dialog.texttaycr0": {
+    "source": "У вас нет доступа к размещению спавна в этом сезонном мире.",
+    "context": "Подтверждения и размещение спавна",
+    "match": "52-taycr0"
+  },
+  "tip.construct": {
+    "source": "Construct",
+    "context": "Кнопка выбора строительства"
   }
 }

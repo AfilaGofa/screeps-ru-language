@@ -14,12 +14,15 @@ function start(keys, files) {
     try { localStorage.setItem(storage,code); } catch {}
     menu.render(code,translate('menu.language'));
     adapters.refresh();
+    screens.refresh();
   });
   menu.render(code,translate('menu.language'));
   const adapters = attachAdapters(keys,translate,menu.box);
+  const screens = attachScreens(keys,translate);
   window[handle] = {stop() {
     code = 'en';
     menu.close();
+    screens.close();
     adapters.close();
     try { localStorage.removeItem(storage); } catch {}
     delete window[handle];

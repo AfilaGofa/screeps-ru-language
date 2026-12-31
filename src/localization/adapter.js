@@ -38,7 +38,7 @@ function attachAdapters(keys, translate, selector) {
           sources.set(node,{source,output});
           if (node.data !== output) node.data = output;
           if (output !== source && region === 'app-menu') {
-            const container = element.closest('footer') || element.closest('.menu__item');
+            const container = element.closest('footer');
             if (container) wrapped.add(container);
           }
         }

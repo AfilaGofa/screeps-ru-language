@@ -1,7 +1,7 @@
 // Pure catalog. The package builder encloses all modules in one private scope.
 function createCatalog(keys, files, warn = () => {}) {
   const validObject = x => x !== null && typeof x === 'object' && !Array.isArray(x);
-  const label = x => typeof x === 'string' && x.length <= 160 && x.trim() &&
+  const label = x => typeof x === 'string' && x.length <= 2048 && x.trim() &&
     !/[\u0000-\u001f\u007f\ufffd\u202a-\u202e\u2066-\u2069]/u.test(x);
   const params = s => (s.match(/\{[\w.]+\}|%[sd]/g) || []).sort().join('|');
   const languages = new Map([['en', {name:'English', translations:{}}]]);
