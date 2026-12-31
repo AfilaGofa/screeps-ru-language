@@ -1,8 +1,8 @@
-rem /* Screeps RU - Windows launcher
 @echo off
 setlocal EnableExtensions DisableDelayedExpansion
 chcp 65001 >nul
 title Screeps - Russian Language
+if not exist "%~dp0installer\build.cjs" goto incomplete
 set "game=%~1"
 if defined game goto start
 set "steam="
@@ -27,9 +27,13 @@ set "runtime=%game%\server\resources\node.exe"
 if not exist "%runtime%" goto missing
 "%SystemRoot%\System32\certutil.exe" -hashfile "%runtime%" SHA256 | "%SystemRoot%\System32\findstr.exe" /i /x "63c259c81e5d472b5f11c8d506070130cb04a1ecf84b80377a34ed6ec9048088" >nul
 if errorlevel 1 goto unsupported
-"%runtime%" "%~f0"
+"%runtime%" "%~dp0installer\build.cjs"
 if errorlevel 1 goto failed
 exit /b 0
+:incomplete
+echo Не хватает файлов установщика. Полностью распакуйте ZIP в новую папку.
+echo Запустите Install.bat из этой папки.
+goto stop
 :missing
 echo Компонент Node.js из поставки Screeps не найден.
 goto manual
@@ -47,6 +51,3 @@ echo Установка отменена.
 echo Изменения не внесены.
 pause
 exit /b 0
-*/
-var rem; // The first line is a CMD comment and a harmless JS variable reference.
-require('./installer/engine.cjs')(require('./installer/build.cjs').assets(),require('./installer/archive.cjs'));
