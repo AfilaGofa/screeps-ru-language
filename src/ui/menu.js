@@ -26,7 +26,14 @@ function createMenu(catalog, change) {
     action();
   }
   window.addEventListener('click',activate,true);
-  box.append(choices);
+  const svg='http://www.w3.org/2000/svg';
+  const dust=document.createElementNS(svg,'svg');
+  dust.setAttribute('class','__dust');
+  dust.setAttribute('aria-hidden','true');
+  const use=document.createElementNS(svg,'use');
+  use.setAttribute('href','#symbol-menu-dust');
+  dust.append(use);
+  box.append(dust,choices);
   open(false);
   box.onkeydown = event => {
     if (event.key === 'Escape') { open(false); toggle.focus(); }

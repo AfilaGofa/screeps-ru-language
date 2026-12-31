@@ -58,14 +58,26 @@ function attachAdapters(keys, translate, selector) {
       if (output !== current) nav.setAttribute('aria-label',output);
     }
     const row = anchor?.closest('li') || anchor;
-    if (row && row.nextSibling !== selector) row.after(selector);
+    if (row && row.nextSibling !== selector) {
+      // Angular emulated styles apply only to elements with the menu's scope.
+      const scope=anchor.getAttributeNames().find(name=>name.startsWith('_ngcontent-'));
+      for (const el of [selector,...selector.querySelectorAll('button,svg')]) {
+        for(const name of el.getAttributeNames()) if(name.startsWith('_ngcontent-')) el.removeAttribute(name);
+        if(scope) el.setAttribute(scope,'');
+      }
+      row.after(selector);
+    }
     if (!row && root.contains(selector)) selector.remove();
   }
-  function discover() {
+  function discover(node) {
     for (const [root, watcher] of roots) {
       if (!root.isConnected) { watcher.disconnect(); roots.delete(root); }
     }
-    for (const root of document.querySelectorAll('app-menu,.simulation')) {
+    if (node?.nodeType!==1) return;
+    const match='app-menu,.simulation';
+    const panels=[...node.querySelectorAll(match)];
+    if(node.matches(match)) panels.unshift(node);
+    for (const root of panels) {
       if (roots.has(root)) continue;
       const watcher = new MutationObserver(() => render(root));
       roots.set(root,watcher);
@@ -73,13 +85,18 @@ function attachAdapters(keys, translate, selector) {
       watcher.observe(root,{childList:true,subtree:true,characterData:true});
     }
   }
-  discover();
-  // Only look for mounted/unmounted panels outside our two observed regions.
-  const scan = setInterval(discover, 1000);
+  discover(document.documentElement);
+  const scan=new MutationObserver(records=>{
+    for(const record of records) {
+      for(const node of record.addedNodes) if(node.nodeType===1 && node.isConnected) discover(node);
+    }
+    for(const [root,watcher] of roots) if(!root.isConnected){watcher.disconnect();roots.delete(root);}
+  });
+  scan.observe(document.documentElement,{childList:true,subtree:true});
   return {
     refresh() { roots.forEach((_,root) => render(root)); },
     close() {
-      clearInterval(scan);
+      scan.disconnect();
       roots.forEach(watcher => watcher.disconnect());
       this.refresh();
       selector.remove();

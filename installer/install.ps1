@@ -13,6 +13,7 @@ function Show-ScreepsStatus($Folder) {
         Write-Host "Steam Build: $($status.Build)    Версия клиента: $($status.Version)"
         if ($status.Managed) { Write-Host 'Русификатор установлен. Доступно повторное применение.' }
         elseif ($status.Known) { Write-Host 'Исходный клиент. Можно установить русификатор.' }
+        elseif ([IO.File]::Exists("$Folder/languages/ru.json")) { Write-Host 'Установка не распознана. Для проверки прежней копии выберите 1.' }
         else { Write-Host 'Неизвестная версия, изменённый пакет или обновление. Установка недоступна.' }
     } catch { Write-Host "Проверка не выполнена. $($_.Exception.Message)" }
 }
@@ -32,6 +33,12 @@ while ($true) {
     switch ($choice) {
         '1' {
             try {
+                $state = Get-ScreepsStatus $folder
+                if (!$state.Known -and [IO.File]::Exists("$folder/languages/ru.json")) {
+                    $previous = (Read-Host 'Укажите прежнюю папку русификатора с каталогом backups (Enter для отмены)').Trim().Trim('"')
+                    if (!$previous) { continue }
+                    Import-ScreepsBackup $folder $previous
+                }
                 Update-ScreepsLanguage $folder
             } catch { Write-Host "Установка остановлена. $($_.Exception.Message)" }
         }

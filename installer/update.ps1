@@ -1,4 +1,33 @@
-﻿# Accept only a verified original or a recorded installation.
+﻿# Import only the original and the matching receipt, never scripts from the old directory.
+function Import-ScreepsBackup([string]$Folder,[string]$Previous) {
+    if (!$Previous) { throw 'Не указана папка предыдущей версии.' }
+    $state = Get-ScreepsStatus $Folder
+    $expected = Get-Content -Raw -Encoding UTF8 "$PSScriptRoot/compatibility.json" | ConvertFrom-Json
+    if ($state.Known -or $state.Build -ne $expected.steamBuild -or $state.Version -ne $expected.packageVersion -or
+        [IO.File]::Exists("$Folder/package.nw.new")) { throw 'Проверьте совместимость клиента.' }
+    $source = Join-Path $Previous "backups/$($expected.sha256)"
+    $original = Join-Path $source 'package.nw'
+    if ((Get-FileHash -LiteralPath $original -ErrorAction Stop).Hash -ne $expected.sha256) { throw 'Неверная копия оригинала.' }
+    $hash = (Get-FileHash -LiteralPath "$Folder/languages/ru.json" -ErrorAction Stop).Hash
+    foreach ($job in Get-ChildItem -LiteralPath $source -Directory -Filter 'local-*') {
+        $path = Join-Path $job.FullName 'installation.json'
+        if (![IO.File]::Exists($path)) { continue }
+        $record = [IO.File]::ReadAllText($path) | ConvertFrom-Json
+        if ($record.original -ne $expected.sha256 -or $record.installed -ne $state.Hash -or $record.ru -ne $hash) { continue }
+        $null = Get-PrivateDirectory 'backups'
+        $dest = Get-PrivateDirectory "backups/$($expected.sha256)"
+        $backup = Join-Path $dest 'package.nw'
+        if (![IO.File]::Exists($backup)) { [IO.File]::Copy($original,$backup) }
+        if ((Get-FileHash -LiteralPath $backup).Hash -ne $expected.sha256) { throw 'Копия не совпадает с оригиналом.' }
+        $history = Get-PrivateDirectory "backups/$($expected.sha256)/local-$([guid]::NewGuid().ToString('N'))"
+        $receipt = @{original=$expected.sha256; installed=$state.Hash; ru=$hash; build=$state.Build; version=$state.Version}
+        [IO.File]::WriteAllText("$history/installation.json",($receipt | ConvertTo-Json),[Text.UTF8Encoding]::new($false))
+        return
+    }
+    throw 'В выбранной папке нет записи для этой установки. Проверьте прежнюю папку и файлы игры.'
+}
+
+# Accept only a verified original or a recorded installation.
 function Update-ScreepsLanguage([string]$Folder) {
     Confirm-TrialClosed
     $state = Get-ScreepsStatus $Folder

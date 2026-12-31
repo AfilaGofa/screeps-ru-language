@@ -4,6 +4,18 @@ function createCatalog(keys, files, warn = () => {}) {
   const label = x => typeof x === 'string' && x.length <= 2048 && x.trim() &&
     !/[\u0000-\u001f\u007f\ufffd\u202a-\u202e\u2066-\u2069]/u.test(x);
   const params = s => (s.match(/\{[\w.]+\}|%[sd]/g) || []).sort().join('|');
+  const plurals = new Map();
+  function plural(code, value, count) {
+    if (!plurals.has(code)) {
+      try { plurals.set(code,new Intl.PluralRules(code)); }
+      catch { plurals.set(code,null); }
+    }
+    const form = plurals.get(code)?.select(count) || 'other';
+    return value.replace(/\[([^\]]+)\]/g, (_,body)=>{
+      const forms=Object.fromEntries(body.split('|').map(pair=>pair.split('=')));
+      return forms[form] ?? forms.other;
+    });
+  }
   const languages = new Map([['en', {name:'English', translations:{}}]]);
   for (const [file, read] of files) {
     try {
@@ -18,8 +30,12 @@ function createCatalog(keys, files, warn = () => {}) {
         throw Error('Invalid language metadata or structure');
       }
       for (const [id, value] of Object.entries(translations)) {
-        if (!Object.hasOwn(keys,id) || !label(value) || params(value) !== params(keys[id].source)) {
+        if (!Object.hasOwn(keys,id) || (!label(value) && !(keys[id].optional && value === '')) || params(value) !== params(keys[id].source)) {
           throw Error('Invalid translation key, text or placeholders');
+        }
+        if (keys[id].plural && /[\[\]]/.test(value) &&
+            !/^[^\[\]]*\[(?:(?:zero|one|two|few|many)=[^|=\[\]]+\|)*other=[^|=\[\]]+\][^\[\]]*$/.test(value)) {
+          throw Error('Invalid plural forms');
         }
       }
       languages.set(meta.code, {name:meta.name, translations});
@@ -29,8 +45,11 @@ function createCatalog(keys, files, warn = () => {}) {
   }
   return {
     languages,
-    text(code, id, original) {
-      return languages.get(code)?.translations[id] ?? original;
+    text(code, id, original, count) {
+      if (keys[id]?.fixed) return original;
+      const value=languages.get(code)?.translations[id];
+      if (value === undefined) return original;
+      return keys[id]?.plural && Number.isFinite(count) ? plural(code,value,count) : value;
     }
   };
 }
